@@ -358,8 +358,10 @@ function newsCard(MARKET_DATA, tab, n, atrData, quoteSnapshots, atrMtfData, spot
     quote, atrMtf: activeMtf, marketOpen: quote && quote.marketOpen
   });
   const priceLine = mtf.readyCount > 0
-    ? '🧮 MTF ATR14: ' + mtf.readyCount + '/9 available (Entry/SL/TP on the intraday chart)'
-    : (headlineFresh ? null : '🧮 MTF ATR14: n/a — stale/undated headline (no price targets)');
+    ? '🧮 MTF ATR14: ' + mtf.readyCount + '/' + mtf.total + ' available (Entry/SL/TP on the intraday chart)'
+    : headlineFresh
+      ? '🧮 MTF ATR14: 0/' + mtf.total + ' available — no verified price targets'
+      : '🧮 MTF ATR14: n/a — stale/undated headline (no price targets)';
   const caption = [
     `<b>${esc(tab.label)}</b> — ${n.impact === 'bearish' ? '🔴 BEARISH' : n.impact === 'bullish' ? '🟢 BULLISH' : '⚪ NEUTRAL'} · ${esc(focusSym)} · ${IMPACT_TIER_LABEL[impactTier(n.impactPct)]} · ${movementLabel(n.impactPct)}`,
     orderCallLine(n.signal) + '  <i>(' + reasoning + ')</i>',
