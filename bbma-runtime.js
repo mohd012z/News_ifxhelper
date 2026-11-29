@@ -207,25 +207,16 @@ function ingest(p,at){
 window.BBMARuntime={ingest:ingest,snapshot:function(){return window.BBMA_RUNTIME||null;},frames:frames,loadRealHistory:loadRealHistory,realTfs:realTfs,seedReal:function(tf,bars){var ok=seedFromReal(tf,bars);if(ok){try{publish();}catch(e){}}return ok;}};
 window.addEventListener('xau-live-tick',function(e){var d=e.detail||{};ingest(d.price,d.at);});
 
+/* Key-free quote polling; no overlapping requests or synthetic timestamps. */
+var quotePending=false;
 setInterval(function(){
-  try{
-    if(!window.LiveFeed||!window.LiveFeed.prices)return;
-    var s=window.LiveFeed.prices(),p=s&&s.metals&&(s.metals.XAU||s.metals['XAU/USD']);
-    if(p&&p!==lastPrice)/* no provider timestamp: do not ingest */
-  }catch(e){}
-},2000);
-
-/* Real-time gold tick feed: key-free gold-api.com polled every 1s and merged
- * straight into the open TF candles (ingest buckets in-place / rolls a new bar).
- * This is what keeps the LAST candle moving in real time without any provider
- * key in the client (Twelve Data WS stays optional / server-side only). */
-setInterval(function(){
-  try{
-    fetch('https://api.gold-api.com/price/XAU',{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(j){
-      var p=j&&j.price;
-      if(isFinite(p)&&p>0&&p!==lastPrice)ingest(p,j.updatedAt);
-    }).catch(function(){});
-  }catch(e){}
+  if(quotePending || document.hidden)return;
+  quotePending=true;
+  fetchWithTimeout('https://api.gold-api.com/price/XAU',4000)
+    .then(function(r){return r.ok?r.json():null;})
+    .then(function(j){if(j)ingest(j.price,j.updatedAt);})
+    .catch(function(){})
+    .finally(function(){quotePending=false;});
 },5000);
 
 publish();
