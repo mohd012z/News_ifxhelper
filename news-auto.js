@@ -35,7 +35,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -66,7 +66,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -97,7 +97,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -128,7 +128,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -159,7 +159,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -190,7 +190,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -221,7 +221,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -252,7 +252,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -283,7 +283,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -314,7 +314,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -345,7 +345,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -376,7 +376,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -407,7 +407,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -438,7 +438,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -469,7 +469,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -500,7 +500,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -531,7 +531,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -562,7 +562,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -593,7 +593,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -624,7 +624,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -655,7 +655,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -686,7 +686,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -717,7 +717,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -748,7 +748,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     }
@@ -781,7 +781,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -812,7 +812,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -843,7 +843,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -874,7 +874,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -905,7 +905,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -936,7 +936,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -967,7 +967,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -998,7 +998,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1029,7 +1029,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1060,7 +1060,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1091,7 +1091,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1122,7 +1122,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1153,7 +1153,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1184,7 +1184,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1215,7 +1215,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1246,7 +1246,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1277,7 +1277,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1308,7 +1308,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1339,7 +1339,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1370,7 +1370,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1407,6 +1407,37 @@ window.NEWS_AUTO = {
     },
     {
       "date": "2026-11-30",
+      "timeMyt": "Mon, 2026-11-30 17:32",
+      "timeGmt": "Mon, 2026-11-30 09:32",
+      "displayTime": null,
+      "dateOnly": false,
+      "event": "[GBP] Net Lending to Individuals m/m",
+      "currency": "GBP",
+      "country": "United Kingdom",
+      "importance": "low",
+      "actual": null,
+      "forecast": "5.6B",
+      "previous": "5.8B",
+      "release": {
+        "state": "RELEASE_PENDING",
+        "actualNumeric": null,
+        "forecastNumeric": 5600000000,
+        "surpriseRaw": null,
+        "surprisePct": null
+      },
+      "note": "Forecast 5.6B - Prev 5.8B",
+      "focusTf": "Context",
+      "play": "Upcoming/pending - scenario context only until an actual result is available.",
+      "reminderLeadMin": 5,
+      "sourceHorizon": "this-week",
+      "source": "ForexFactory calendar heartbeat JSON",
+      "sourceClass": "CALENDAR_HEARTBEAT_JSON",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
+      "url": "https://www.forexfactory.com/calendar",
+      "auto": true
+    },
+    {
+      "date": "2026-11-30",
       "timeMyt": "Mon, 2026-11-30 18:00",
       "timeGmt": "Mon, 2026-11-30 10:00",
       "displayTime": null,
@@ -1432,7 +1463,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1463,7 +1494,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1494,7 +1525,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1525,7 +1556,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1556,7 +1587,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1587,7 +1618,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1618,7 +1649,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1649,7 +1680,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1680,7 +1711,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1711,7 +1742,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1742,7 +1773,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1773,7 +1804,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1804,7 +1835,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1835,7 +1866,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1866,7 +1897,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1897,7 +1928,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1928,7 +1959,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1959,7 +1990,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1990,7 +2021,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2021,7 +2052,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2052,7 +2083,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2083,7 +2114,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2114,7 +2145,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2145,7 +2176,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2176,7 +2207,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2207,7 +2238,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2238,7 +2269,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2269,7 +2300,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2300,7 +2331,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2331,7 +2362,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2362,7 +2393,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2393,7 +2424,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2424,7 +2455,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2455,7 +2486,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2486,7 +2517,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2517,7 +2548,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2548,7 +2579,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2579,7 +2610,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2610,7 +2641,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2641,7 +2672,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2672,7 +2703,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2703,7 +2734,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2734,7 +2765,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2765,7 +2796,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2796,7 +2827,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2827,7 +2858,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2858,7 +2889,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2889,7 +2920,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2920,7 +2951,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2951,7 +2982,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2982,7 +3013,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3013,7 +3044,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3044,7 +3075,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3075,7 +3106,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3106,7 +3137,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3137,7 +3168,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3168,7 +3199,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3199,7 +3230,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3230,7 +3261,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3261,7 +3292,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3292,7 +3323,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3323,7 +3354,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3354,7 +3385,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3385,7 +3416,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3416,7 +3447,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3447,7 +3478,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3478,7 +3509,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3509,7 +3540,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3540,7 +3571,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3571,7 +3602,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3602,7 +3633,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3633,7 +3664,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3664,7 +3695,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3695,7 +3726,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3726,7 +3757,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3757,7 +3788,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3788,7 +3819,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3819,7 +3850,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3850,7 +3881,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3881,7 +3912,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3912,7 +3943,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3943,7 +3974,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3974,7 +4005,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -4005,7 +4036,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -4036,7 +4067,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar heartbeat JSON",
       "sourceClass": "CALENDAR_HEARTBEAT_JSON",
-      "fetchedAt": "2026-11-29T17:24:26.307Z",
+      "fetchedAt": "2026-11-30T15:46:47.047Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     }
@@ -9975,7 +10006,7 @@ window.NEWS_AUTO = {
     "observationModel": "M1/M5/M15/M30/H1/H4/D1/W1/MN1",
     "note": "Observed post-evidence price reactions only; no directional accuracy claim."
   },
-  "calendarGeneratedAt": "2026-11-29T17:24:26.307Z"
+  "calendarGeneratedAt": "2026-11-30T15:46:47.047Z"
 };
 
 /* Merges window.NEWS_AUTO into window.MARKET_DATA in place, de-duplicating by url/title.
