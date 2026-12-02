@@ -8,7 +8,7 @@
  */
 (function(){'use strict';
 var TFS={M5:300000,M15:900000,M30:1800000,H1:3600000,H4:14400000,D1:86400000,W1:604800000,MN1:2592000000};
-var frames={},lastPrice=null,lastAt=null,max=240,realTfs={};
+var frames={},lastPrice=null,lastAt=null,max=300,realTfs={};
 
 function bucket(t,ms){return Math.floor(t/ms)*ms;}
 
