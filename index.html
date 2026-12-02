@@ -252,6 +252,7 @@
     .bottomnav{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;background:color-mix(in srgb,var(--panel) 96%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:6px calc(4px + var(--sal)) calc(6px + var(--sab)) calc(4px + var(--sar));gap:2px;justify-content:center}
     .bottomnav button{flex:0 1 120px;min-width:58px;border:0;background:transparent;color:var(--muted);font-size:10px;font-weight:700;letter-spacing:.03em;padding:7px 4px;border-radius:9px;display:flex;flex-direction:column;align-items:center;gap:3px;cursor:pointer}
     .bottomnav button .ic{font-size:16px;line-height:1}
+    @media(max-width:480px){.bottomnav button{min-width:46px;font-size:9px;padding-left:2px;padding-right:2px;letter-spacing:0}}
     .bottomnav button.active{color:var(--accent);background:color-mix(in srgb,var(--accent) 14%,transparent)}
 
     @media (max-width:1150px){.hero,.layout,.grid2,.grid3,.grid4,.flow,.alerts{grid-template-columns:1fr}.calc,.out{grid-template-columns:1fr 1fr}}
@@ -647,15 +648,15 @@
         <div class="grid2" style="margin-top:12px" id="range-methods"></div>
       </section>
 
-      <section class="card" style="margin-top:10px" data-sec="charts">
-        <div class="k">BBMA Full Chart &middot; XAU/USD</div>
-        <div class="note">Real Dukascopy history + live tick (all timeframes). Zoom: pinch / ctrl+wheel &middot; Pan: drag (view is preserved &mdash; use <b>Fit view</b> to re-fit) &middot; Draw: pick a tool, then click. S/D: red = unmitigated supply, green = unmitigated demand.</div>
+      <section id="fv-chart-card" class="card hidden" style="margin-top:10px" data-sec="charts highway">
+        <div class="k" id="fv-chart-title">BBMA Full Chart &middot; XAU/USD</div>
+        <div class="note" id="fv-chart-description">History may be unverified. Pinch to zoom, drag to pan. Choose overlays from Indicators.</div>
         <div id="fv-toolbar" class="fv-toolbar" style="margin-top:8px"></div>
         <div class="fv-chart-wrap" style="margin-top:8px">
           <div id="fv-fs-bar" class="fv-fs-bar"></div>
           <div id="fv-chart" class="fv-chart"></div>
         </div>
-        <div class="fv-foot"><span class="note" id="fv-ew-count"></span><span class="note" id="fv-smc-count"></span><span class="note" id="fv-zone-count"></span><span class="note" id="fv-hint"></span></div>
+        <div class="fv-foot"><span class="note" id="fv-ew-count"></span><span class="note" id="fv-smc-count"></span><span class="note" id="fv-zone-count"></span><span class="note" id="fv-highway-status" role="status" aria-live="polite"></span><span class="note" id="fv-hint"></span></div>
       </section>
 
       <section class="card" style="margin-top:10px" data-sec="charts">
@@ -710,6 +711,7 @@
     <button data-filter="pairs"><span class="ic">&#128176;</span>Pairs</button>
     <button data-filter="analysis"><span class="ic">&#129518;</span>Analysis</button>
     <button data-filter="charts"><span class="ic">&#128200;</span>Charts</button>
+    <button data-filter="highway" aria-label="Highway chart"><span class="ic" aria-hidden="true">&#128739;</span>Highway</button>
     <button data-filter="live"><span class="ic">&#128225;</span>Live</button>
   </nav>
 
