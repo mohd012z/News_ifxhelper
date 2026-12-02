@@ -65,7 +65,8 @@
     'Momentum RSI': { bb: true, lwma: false, ema50: false, sd: false, vwap: false, ema200: false, sma20: false, rsi: true, macd: false, smc: false, ew: false },
     'MACD': { bb: true, lwma: false, ema50: false, sd: false, vwap: false, ema200: false, sma20: false, rsi: false, macd: true, smc: false, ew: false },
     'SMC': { bb: true, lwma: true, ema50: true, sd: false, vwap: false, ema200: false, sma20: false, rsi: false, macd: false, smc: true, ew: true },
-    'Full': { bb: true, lwma: true, ema50: true, sd: true, vwap: true, ema200: true, sma20: true, rsi: true, macd: true, smc: true, ew: true }
+    'Highway': { highway: true },
+    'Full': { highway: true, bb: true, lwma: true, ema50: true, sd: true, vwap: true, ema200: true, sma20: true, rsi: true, macd: true, smc: true, ew: true }
   };
 
   function lwc() {
@@ -140,6 +141,57 @@
     }
   }
 
+  // Highway research overlay: latest historical fit, not BB or a forecast.
+  // HIGHWAY_MATH_START
+  function highwayChannel(bars, tf) {
+  // Source MQ4 uses p+1 samples and a degree-4 regression. Fit only the
+  // latest closed, explicitly verified spot history; never shorten the window.
+  var periods = {M1:120,M5:244,M15:155,M30:121,H1:157,H4:155,D1:121,W1:61,MN1:61};
+  var p=periods[tf], n=p+1, empty=function(reason){return {reason:reason,points:[]};};
+  if(!p)return empty('UNSUPPORTED_TF');
+  var end=bars.length;
+  if(end && bars[end-1]._highwayClosed===false)end--;
+  if(end<n)return empty('NEED_'+n+'_CLOSED_BARS');
+  var a=bars.slice(end-n,end), feed=a[0]._highwayFeed;
+  if(!feed || a.some(function(b,i){return b._highwayClosed!==true || b._highwayFeed!==feed ||
+      !Number.isFinite(b.time)||!Number.isFinite(b.open)||!Number.isFinite(b.high)||
+      !Number.isFinite(b.low)||!Number.isFinite(b.close)||b.low<=0||
+      b.low>Math.min(b.open,b.close)||b.high<Math.max(b.open,b.close)||
+      (i>0 && b.time<=a[i-1].time);}))return empty('UNVERIFIED_OR_INVALID_HISTORY');
+  // Modified Gram-Schmidt QR on centered/scaled bar indices, not raw timestamps.
+  var mean=a.reduce(function(s,b){return s+b.close;},0)/n;
+  var q=[],r=Array.from({length:5},function(){return [0,0,0,0,0];}),y=a.map(function(b){return b.close-mean;});
+  var dot=function(u,v){return u.reduce(function(s,x,i){return s+x*v[i];},0);};
+  for(var k=0;k<5;k++){
+    var v=a.map(function(_,i){return Math.pow(2*i/(n-1)-1,k);});
+    for(var j=0;j<k;j++){r[j][k]=dot(q[j],v);v=v.map(function(x,i){return x-r[j][k]*q[j][i];});}
+    r[k][k]=Math.sqrt(dot(v,v));
+    if(!Number.isFinite(r[k][k])||r[k][k]<1e-10)return empty('SINGULAR_FIT');
+    q[k]=v.map(function(x){return x/r[k][k];});
+  }
+  var c=[0,0,0,0,0];
+  for(var k=4;k>=0;k--){var z=dot(q[k],y);for(var j=k+1;j<5;j++)z-=r[k][j]*c[j];c[k]=z/r[k][k];}
+  var fit=a.map(function(_,i){var x=2*i/(n-1)-1;return mean+c.reduce(function(s,v,j){return s+v*Math.pow(x,j);},0);});
+  var sigma=Math.sqrt(a.reduce(function(s,b,i){return s+Math.pow(b.close-fit[i],2);},0)/n);
+  var points=a.map(function(b,i){var m=fit[i];return {time:b.time,highwayMid:m,highwayU1:m+1.95*sigma,highwayL1:m-1.95*sigma,highwayU2:m+2.618*sigma,highwayL2:m-2.618*sigma,highwayU3:m+3.46*sigma,highwayL3:m-3.46*sigma};});
+  if(!Number.isFinite(sigma)||points.some(function(b){return Object.keys(b).some(function(k){return !Number.isFinite(b[k]);});}))return empty('NONFINITE_FIT');
+  return {reason:'READY_HISTORICAL_FIT',points:points};
+}
+  // HIGHWAY_MATH_END
+
+  var HIGHWAY_KEYS = ['highwayMid','highwayU1','highwayL1','highwayU2','highwayL2','highwayU3','highwayL3'];
+  function applyHighway() {
+    var result = state.ind.highway ? highwayChannel(state._bars, state.tf) : {reason:'OFF',points:[]};
+    state.highwayStatus = result.reason;
+    HIGHWAY_KEYS.forEach(function(k){
+      var series=state.overlays[k]; if(!series)return;
+      series.setData(result.points.map(function(p){return {time:p.time,value:p[k]};}));
+      series.applyOptions({visible:!!state.ind.highway && result.points.length>0});
+    });
+    var el=document.getElementById('fv-highway-status');
+    if(el)el.textContent=state.ind.highway?'Highway: '+result.reason+' · historical fit only':'';
+  }
+
   // ---- state ------------------------------------------------------------------
   var state = {
     container: null, chart: null, candles: null, overlays: {},
@@ -148,6 +200,7 @@
     macdHist: null, macdLine: null, macdSig: null, smcSeries: null, rsiPane: null, macdPane: null, ewSeries: null,
     tf: 'H1', tool: null, pending: null, fullscreen: false, indPanel: false, drawPanel: false,
     ind: { bb: true, lwma: true, ema50: true, sd: true, vwap: false, ema200: false, sma20: false, rsi: false, macd: false, smc: false, ew: true },
+    highwayStatus: 'OFF',
     template: 'BBMA Oma',
     drawings: {},
     _bars: [], _zones: [], lastKey: null
@@ -774,6 +827,12 @@
     state.overlays.lwmaH10 = ov(COLORS.lwmaH10, 2);
     state.overlays.lwmaL5 = ov(COLORS.lwmaL5);
     state.overlays.lwmaL10 = ov(COLORS.lwmaL10, 2);
+    // Highway center and three symmetric residual bands, on the candle pane.
+    HIGHWAY_KEYS.forEach(function(k,i){
+      var colors=['#f7cf53','#e6d24b','#e6d24b','#35d7e6','#ff596d','#547cff','#547cff'];
+      state.overlays[k]=ov(colors[i], i===0?2:0);
+      state.overlays[k].applyOptions({visible:false,priceLineVisible:false});
+    });
     // NOTE: addCustomSeries is a method on the CHART INSTANCE, not on the global
     // LightweightCharts namespace — gating on `L.addCustomSeries` was always false and
     // silently dropped every custom layer (S/D zones + drawings + SMC). Gate on the
@@ -800,7 +859,11 @@
       var c = raw[i];
       var sec = toSec(c.time != null ? c.time : c.t);
       if (sec == null) continue;
-      out.push({ time: sec, open: +c.open, high: +c.high, low: +c.low, close: +c.close, _ms: sec * 1000 });
+      var verified = c.provenance === 'VERIFIED' && c.symbol === 'XAU/USD' && c.instrumentType === 'SPOT' &&
+        typeof c.provider === 'string' && c.provider && typeof c.feedId === 'string' && c.feedId &&
+        typeof c.priceBasis === 'string' && c.priceBasis;
+      out.push({ time: sec, open: +c.open, high: +c.high, low: +c.low, close: +c.close, _ms: sec * 1000,
+        _highwayClosed: c.closed, _highwayFeed: verified ? JSON.stringify([c.provider,c.feedId,c.priceBasis]) : null });
     }
     var clean = [];
     for (var j = 0; j < out.length; j++) {
@@ -839,6 +902,7 @@
   function feed() {
     var bars = barsFor(state.tf);
     if (!bars.length) {
+      state._bars = []; applyHighway();
       state.container.innerHTML = '<div class="bbx-empty" style="padding:18px">CHART_WAITING · ' + state.tf + ' history loading…</div>';
       return;
     }
@@ -928,6 +992,7 @@
   }
   function applyOverlays() {
     OVERLAY_KEYS.forEach(setOverlayPts);
+    applyHighway();
     setOscillators();
   }
   function updateZoneCount() {
@@ -937,6 +1002,11 @@
       state._zones.forEach(function (z) { if (z.kind === 'SUPPLY') s++; else d++; });
       el.textContent = 'S/D: ' + s + ' supply · ' + d + ' demand (unmitigated)';
     }
+    var highwayEl = document.getElementById('fv-highway-status');
+    if (!highwayEl && el && el.parentNode) {
+      highwayEl=document.createElement('span'); highwayEl.id='fv-highway-status'; el.parentNode.appendChild(highwayEl);
+    }
+    if(highwayEl)highwayEl.textContent=state.ind.highway?'Highway: '+state.highwayStatus+' · historical fit only':'';
     var sm = document.getElementById('fv-smc-count');
     if (sm) {
       if (state.ind.smc && smcState.data) {
@@ -980,6 +1050,7 @@
           if (Number.isFinite(last[k])) { try { state.overlays[k].update({ time: last.time, value: last[k] }); } catch (e) { } }
         });
       } catch (e) { feed(); }
+      applyHighway();
       state.lastKey = key;
       return;
     }
@@ -1244,14 +1315,14 @@
   // "Ind N" opens a checkbox panel — every indicator toggles on/off individually;
   // any individual change flips the preset select to Custom. "Draw" lists the
   // drawing tools. In fullscreen the same controls move to a floating top bar.
-  var IND_DEFS = [['bb', 'BB(20,2)'], ['lwma', 'LWMA H/L 5/10'], ['ema50', 'EMA50'], ['ema200', 'EMA200'], ['sma20', 'SMA20'], ['vwap', 'VWAP'], ['rsi', 'RSI14'], ['macd', 'MACD'], ['sd', 'S/D zones'], ['smc', 'SMC'], ['ew', 'Elliott Wave']];
+  var IND_DEFS = [['bb', 'BB(20,2)'], ['lwma', 'LWMA H/L 5/10'], ['ema50', 'EMA50'], ['ema200', 'EMA200'], ['sma20', 'SMA20'], ['vwap', 'VWAP'], ['rsi', 'RSI14'], ['macd', 'MACD'], ['sd', 'S/D zones'], ['smc', 'SMC'], ['ew', 'Elliott Wave'], ['highway', 'Highway · regression']];
   var DRAW_DEFS = [['trend', 'Trendline'], ['hline', 'Horizontal line'], ['rect', 'Rectangle'], ['text', 'Text']];
 
   function onIndToggle(key) {
     state.ind[key] = !state.ind[key];
     state.template = ''; // a manual toggle overrides the active preset
     buildToolbar();
-    if (key === 'sd' || key === 'smc' || key === 'ew' || key === 'rsi' || key === 'macd') feed();
+    if (key === 'sd' || key === 'smc' || key === 'ew' || key === 'rsi' || key === 'macd' || key === 'highway') feed();
     else applyOverlays();
   }
   function onToolSelect(tool) {
@@ -1352,7 +1423,7 @@
     wrap.id = 'fv-ind-panel';
     var hd = document.createElement('div');
     hd.className = 'fv-panel-hd';
-    hd.textContent = 'Indicators — tap to switch on/off';
+    hd.textContent = 'Indicators — tap to switch on/off' + (state.ind.highway ? ' · Highway: ' + state.highwayStatus : '');
     wrap.appendChild(hd);
     IND_DEFS.forEach(function (kv) {
       var row = document.createElement('label');
