@@ -1027,7 +1027,9 @@ function fvSelectProfile(profiles,from,to,current) {
     return out;
   }
 
+  function refreshPriceMeta(){var meta=document.getElementById('fv-price-meta');if(meta&&window.BBMARuntime&&window.BBMARuntime.chartStatus)meta.textContent=window.BBMARuntime.chartStatus(state.tf);}
   function feed() {
+    refreshPriceMeta();
     var bars = barsFor(state.tf);
     if (!bars.length) {
       state._bars = []; state._zones=[]; zoneState.zones=[]; smcState.data=null; ewState.data=null;
@@ -1173,13 +1175,14 @@ function fvSelectProfile(profiles,from,to,current) {
   // ---- live updates -----------------------------------------------------------------
   function onRuntimeUpdated() {
     if(!activeRoute||!state.container||!state.container.isConnected||!state.container.clientWidth)return;
+    refreshPriceMeta();
     if(!state.chart){if(barsFor(state.tf).length)render();return;}
     var bars = barsFor(state.tf);
     if (!bars.length) { feed(); return; }
     var key = runtimeKey(bars);
     if (key === state.lastKey) return;
     if (state._bars.length && bars[bars.length - 1].time === state._bars[state._bars.length - 1].time &&
-        bars.length === state._bars.length) {
+        bars.length === state._bars.length && bars.slice(0,-1).every(function(b,i){var p=state._bars[i];return b.time===p.time&&b.open===p.open&&b.high===p.high&&b.low===p.low&&b.close===p.close&&b._highwayClosed===p._highwayClosed&&b._highwayFeed===p._highwayFeed;})) {
       computeOverlays(bars);
       state._bars = bars;
       var last = bars[bars.length - 1];
