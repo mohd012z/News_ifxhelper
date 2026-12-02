@@ -8,7 +8,7 @@
  */
 (function(){'use strict';
 var TFS={M5:300000,M15:900000,M30:1800000,H1:3600000,H4:14400000,D1:86400000,W1:604800000,MN1:2592000000};
-var frames={},lastPrice=null,lastAt=null,max=300,realTfs={};
+var frames={},lastPrice=null,lastAt=null,max=300,realTfs={},historyMeta={},historyPending={},quoteSource=null;
 
 function bucket(t,ms){return Math.floor(t/ms)*ms;}
 
@@ -68,32 +68,51 @@ function yahooDirect(tf){
     })
     .catch(function(){return null;});
 }
-function workerCandles(tf){
-  // Only meaningful when served from the CF worker (same-origin /api/candles).
-  try{
-    if(!/workers\.dev$/.test(location.hostname))return Promise.resolve(null);
-  }catch(e){}
-  return fetchWithTimeout(location.origin+'/api/candles?tf='+tf,9000)
-    .then(function(r){return r.ok?r.json():null;})
-    .then(function(doc){return doc&&doc.ok?doc.bars:null;})
-    .catch(function(){return null;})
-    .then(function(bars){
-      if(bars)return bars;
-      // Pages fallback: public CORS passthrough to the same Yahoo v8 source.
-      return yahooDirect(tf).then(function(db){
-        if(!db)return null;
-        // The direct source may not be aligned to the app's UTC buckets
-        // (H4/D1/W1), so re-bucket on the client to the canonical base.
-        return (tf==='H4'||tf==='W1')?rebucket(db,TFS[tf]):db.slice(-max);
-      });
-    });
+// LIVE_CONTRACT_START
+function normalizeHistory(tf,doc,now) {
+  if(!doc||doc.ok!==true||doc.tf!==tf||!Array.isArray(doc.bars)||!doc.bars.length)return null;
+  var rows=[],prior=-Infinity;
+  for(var i=0;i<doc.bars.length;i++){
+    var b=doc.bars[i];
+    if(!b||![b.t,b.o,b.h,b.l,b.c].every(Number.isFinite)||b.t<=prior||b.t>now||b.l<=0||b.h<b.l||b.o<b.l||b.o>b.h||b.c<b.l||b.c>b.h)return null;
+    prior=b.t;
+    rows.push({_b:b.t,time:new Date(b.t).toISOString(),open:b.o,high:b.h,low:b.l,close:b.c,source:'UNVERIFIED_HISTORY'});
+  }
+  return {rows:rows.slice(-300),source:String(doc.source||'unknown'),symbol:String(doc.symbol||'UNKNOWN'),lastBarTime:prior};
 }
-function loadRealHistory(){
-  Object.keys(TFS).forEach(function(tf){
-    workerCandles(tf).then(function(bars){
-      if(seedFromReal(tf,bars)){try{publish();}catch(e){}}
-    }).catch(function(){});
-  });
+function quoteStatus(price,at,source,now){
+  var age=now-Date.parse(at);
+  if(!Number.isFinite(price)||price<=0||!Number.isFinite(age)||age<0)return 'Quote unavailable';
+  return 'Indicative '+price.toFixed(2)+' USD · '+(age<=60000?'RECENT':'STALE')+' · '+source+' · '+new Date(at).toISOString();
+}
+// LIVE_CONTRACT_END
+function chartStatus(tf){
+  var q=quoteStatus(lastPrice,lastAt,quoteSource,Date.now()),m=historyMeta[tf];
+  return q+' | '+tf+' OHLC: '+(m?m.symbol+' · '+m.source+' · last bar '+new Date(m.lastBarTime).toISOString()+' · '+(m.error?'REFRESH FAILED · ':'')+'UNVERIFIED':'unavailable');
+}
+function workerCandles(tf){
+  return fetchWithTimeout(location.origin+'/api/candles?tf='+encodeURIComponent(tf),9000)
+    .then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});
+}
+function refreshHistory(tf){
+  if(historyPending[tf])return Promise.resolve(false);
+  historyPending[tf]=true;
+  return workerCandles(tf).then(function(doc){
+    var n=normalizeHistory(tf,doc,Date.now());
+    if(!n){if(historyMeta[tf])historyMeta[tf].error=true;publish();return false;}
+    var prior=historyMeta[tf];
+    if(prior&&n.lastBarTime<prior.lastBarTime){prior.error=true;publish();return false;}
+    frames[tf]=n.rows;historyMeta[tf]={source:n.source,symbol:n.symbol,lastBarTime:n.lastBarTime,error:false};realTfs[tf]=true;
+    publish();return true;
+  }).finally(function(){historyPending[tf]=false;});
+}
+function loadRealHistory(){return Promise.all(Object.keys(TFS).map(refreshHistory));}
+function refreshActiveHistory(){
+  if(document.hidden)return;
+  var nav=document.querySelector('#bottomnav button.active'),route=nav&&nav.dataset.filter;
+  var tf=route==='bbma'?(document.querySelector('#bbma-tfs .on')||{}).dataset: null;
+  tf=route==='bbma'?(tf&&tf.tf):((route==='charts'||route==='highway')&&window.BBMAFullView?window.BBMAFullView.tf:null);
+  if(tf&&TFS[tf])refreshHistory(tf);
 }
 
 function add(tf,p,t){
@@ -193,19 +212,20 @@ function publish(){
   try{window.dispatchEvent(new CustomEvent('bbma-runtime-updated',{detail:out}));document.dispatchEvent(new CustomEvent('bbma-runtime-updated',{detail:out}));}catch(e){}
 }
 
-function ingest(p,at){
+function ingest(p,at,source){
   p=Number(p);
   if(!isFinite(p)||p<=0)return;
   var t=at?new Date(at).getTime():NaN;
   if(!isFinite(t)||t>Date.now()|| (lastAt&&t<Date.parse(lastAt)))return;
   lastPrice=p;
   lastAt=new Date(t).toISOString();
+  quoteSource=source||'unverified quote event';
   // Quote-only until instrument and candle provenance are verified.
   publish();
 }
 
-window.BBMARuntime={ingest:ingest,snapshot:function(){return window.BBMA_RUNTIME||null;},frames:frames,loadRealHistory:loadRealHistory,realTfs:realTfs,seedReal:function(tf,bars){var ok=seedFromReal(tf,bars);if(ok){try{publish();}catch(e){}}return ok;}};
-window.addEventListener('xau-live-tick',function(e){var d=e.detail||{};ingest(d.price,d.at);});
+window.BBMARuntime={ingest:ingest,snapshot:function(){return window.BBMA_RUNTIME||null;},frames:frames,loadRealHistory:loadRealHistory,refreshHistory:refreshHistory,chartStatus:chartStatus,realTfs:realTfs,seedReal:function(tf,bars){var ok=seedFromReal(tf,bars);if(ok){try{publish();}catch(e){}}return ok;}};
+window.addEventListener('xau-live-tick',function(e){var d=e.detail||{};if(d.symbol==='XAU/USD'||d.symbol==='XAUUSD'||d.symbol==='XAU')ingest(d.price,d.at,'unverified quote event');});
 
 /* Key-free quote polling; no overlapping requests or synthetic timestamps. */
 var quotePending=false;
@@ -214,7 +234,7 @@ setInterval(function(){
   quotePending=true;
   fetchWithTimeout('https://api.gold-api.com/price/XAU',4000)
     .then(function(r){return r.ok?r.json():null;})
-    .then(function(j){if(j)ingest(j.price,j.updatedAt);})
+    .then(function(j){if(j&&(j.symbol==='XAU'||j.symbol==='XAUUSD'||j.symbol==='XAU/USD'))ingest(j.price,j.updatedAt,'Gold API');})
     .catch(function(){})
     .finally(function(){quotePending=false;});
 },5000);
@@ -222,4 +242,7 @@ setInterval(function(){
 publish();
 // Pull real OHLC history for every TF (async; each arrival re-publishes).
 try{loadRealHistory();}catch(e){}
+setInterval(refreshActiveHistory,60000);
+window.addEventListener('xau-route-changed',function(){setTimeout(refreshActiveHistory,100);});
+document.addEventListener('visibilitychange',function(){if(!document.hidden)refreshActiveHistory();});
 })();
