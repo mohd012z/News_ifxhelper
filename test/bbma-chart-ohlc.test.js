@@ -130,3 +130,26 @@ assert(full.includes('switchChartRoute(r)'));
 assert(full.includes("STORE_KEY+'-highway'"));
 assert(full.includes("if(!state.chart){if(barsFor(state.tf).length)render();return;}"));
 console.log('Highway tab profile: 9 checks passed');
+
+const liveSource=runtime.split('// LIVE_CONTRACT_START')[1].split('// LIVE_CONTRACT_END')[0];
+const live=vm.runInNewContext(liveSource+'\n({norm:normalizeHistory,quote:quoteStatus})');
+function liveChecks(norm,quote){
+ const now=Date.parse("2026-12-02T12:00:00Z"), bar={t:now-300000,o:4000,h:4010,l:3990,c:4005}, doc={ok:true,tf:"M5",symbol:"XAU/USD",source:"fixture",bars:[bar]};
+ let c=0;function ok(v,m){if(!v)throw Error(m);c++;}
+ ok(norm("M5",doc,now).rows[0].source==="UNVERIFIED_HISTORY","no provenance promotion");
+ ok(!norm("H1",doc,now),"wrong TF");
+ ok(!norm("M5",{...doc,bars:[bar,bar]},now),"duplicate");
+ ok(!norm("M5",{...doc,bars:[{...bar,t:now+1}]},now),"future");
+ ok(!norm("M5",{...doc,bars:[{...bar,c:4020}]},now),"OHLC geometry");
+ ok(!norm("M5",{...doc,bars:[{...bar,o:null}]},now),"null");
+ ok(quote(4005,new Date(now-5000).toISOString(),"fixture",now).includes("RECENT"),"recent");
+ ok(quote(4005,new Date(now-120000).toISOString(),"fixture",now).includes("STALE"),"stale");
+ ok(quote(4005,new Date(now+1000).toISOString(),"fixture",now)==="Quote unavailable","future quote");
+ ok(quote(null,null,"fixture",now)==="Quote unavailable","no quote");
+ return c;
+}
+assert.strictEqual(liveChecks(live.norm,live.quote),10);
+assert(html.includes('--market-chart-height:460px')&&html.includes('--market-chart-height:760px'));
+assert(s.includes('height:var(--market-chart-height,460px)'));
+assert(runtime.includes('setInterval(refreshActiveHistory,60000)'));
+console.log('Shared chart dimensions and live source contract checks passed');
