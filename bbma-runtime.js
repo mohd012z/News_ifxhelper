@@ -90,8 +90,10 @@ function quoteStatus(price,at,source,now){
 }
 // LIVE_CONTRACT_END
 function chartStatus(tf){
-  var q=quoteStatus(lastPrice,lastAt,quoteSource,Date.now()),m=historyMeta[tf];
-  return q+' | '+tf+' OHLC: '+(m?m.symbol+' · '+m.source+' · last bar '+new Date(m.lastBarTime).toISOString()+' · '+(m.error?'REFRESH FAILED · ':'')+(m.sourceValidated?'SOURCE VALIDATED · session completeness pending':'UNVERIFIED'):'unavailable');
+  var now=Date.now(),q=quoteStatus(lastPrice,lastAt,quoteSource,now),m=historyMeta[tf];
+  var age=m?Math.max(0,now-m.lastBarTime):null;
+  var timing=m?(age>2*TFS[tf]?'DELAYED / SESSION CLOSED':'LATEST BAR AVAILABLE'):'UNAVAILABLE';
+  return q+' | '+tf+' OHLC: '+(m?m.symbol+' · '+m.source+' · last bar '+new Date(m.lastBarTime).toISOString()+' · '+timing+' · '+(m.error?'REFRESH FAILED · ':'')+(m.sourceValidated?'SOURCE VALIDATED · session completeness pending':'UNVERIFIED'):'unavailable');
 }
 function workerCandles(tf){
   return fetchWithTimeout(location.origin+'/api/candles?tf='+encodeURIComponent(tf),9000)
