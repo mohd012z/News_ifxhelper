@@ -153,3 +153,27 @@ assert(html.includes('--market-chart-height:460px')&&html.includes('--market-cha
 assert(s.includes('height:var(--market-chart-height,460px)'));
 assert(runtime.includes('setInterval(refreshActiveHistory,60000)'));
 console.log('Shared chart dimensions and live source contract checks passed');
+
+const mergeSource=builder.split('// SPOT_MERGE_START')[1].split('// SPOT_MERGE_END')[0];
+const mergeProvider=vm.runInNewContext(mergeSource+'\nmergeProviderBars');
+function mergeChecks(fn){
+ let n=0;function ok(x,m){if(!x)throw Error(m);n++;}
+ const p=300000, now=4*p, bar=(t,c)=>({t,o:c,h:c+1,l:c-1,c});
+ const rows=fn([bar(p,100),bar(2*p,102)],[bar(2*p,103),bar(3*p,104),bar(4*p,105)],now,p);
+ ok(rows.length===4,'merge unique');ok(rows[1].c===103,'same provider correction');ok(rows[2].closed===true&&!rows[3].closed,'latest open');ok(rows.every((r,i)=>!i||r.t>rows[i-1].t),'ordered');
+ let rejected=false;try{fn([bar(p,100)],[bar(5*p,100)],now,p);}catch(e){rejected=true;}ok(rejected,'future rejected');
+ rejected=false;try{fn([bar(p,100),bar(p,100)],[],now,p);}catch(e){rejected=true;}ok(rejected,'duplicate rejected');return n;
+}
+function sourceChecks(norm){
+ const now=Date.parse('2026-12-02T12:00:00Z'),p=300000,bar=(t,closed)=>({t,o:4000,h:4010,l:3990,c:4005,closed});
+ const doc={ok:true,tf:'M5',symbol:'XAU/USD',schemaVersion:3,provider:'DUKASCOPY',feedId:'dukascopy:xauusd:bid',priceBasis:'BID',instrumentType:'SPOT',source:'dukascopy xauusd (bid, spot) @ fixture',generatedAt:new Date(now).toISOString(),bars:[bar(now-p,true),bar(now,false)]};
+ let n=0;function ok(x,m){if(!x)throw Error(m);n++;}
+ let res=norm('M5',doc,now);ok(res.sourceValidated&&res.rows[0].closed===true&&res.rows[1].closed===false,'validated source/closed');
+ ok(!norm('M5',{...doc,symbol:'GC=F'},now).sourceValidated,'futures denied');ok(!norm('M5',{...doc,schemaVersion:2},now).sourceValidated,'legacy denied');
+ ok(!norm('M5',{...doc,bars:[bar(now-p,true),bar(now,true)]},now).sourceValidated,'newest closed denied');
+ ok(!norm('M5',{...doc,priceBasis:'MID'},now).sourceValidated,'basis denied');
+ return n;
+}
+assert.strictEqual(mergeChecks(mergeProvider),6);
+assert.strictEqual(sourceChecks(live.norm),5);
+assert(runtime.includes('setInterval(pollQuote,30000)'));
