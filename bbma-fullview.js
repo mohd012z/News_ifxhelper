@@ -953,7 +953,7 @@
       fitForTF(false);
       state.lastFitKey = fitKey;
     }
-    state.lastKey = bars.length + ':' + bars[bars.length - 1].time + ':' + bars[bars.length - 1].close;
+    state.lastKey = runtimeKey(bars);
   }
   function setOverlayPts(key) {
     if (!state.overlays[key]) return;
@@ -1032,12 +1032,17 @@
     } else ewEl.textContent = '';
   }
 
+  function runtimeKey(bars) {
+    // Include history revisions and provenance changes, even if the last quote is unchanged.
+    return state.tf + ':' + JSON.stringify(bars.map(function(b){return [b.time,b.open,b.high,b.low,b.close,b._highwayClosed,b._highwayFeed];}));
+  }
+
   // ---- live updates -----------------------------------------------------------------
   function onRuntimeUpdated() {
     if (!state.chart || !state.container || !state.container.isConnected) return;
     var bars = barsFor(state.tf);
-    if (!bars.length) return;
-    var key = bars.length + ':' + bars[bars.length - 1].time + ':' + bars[bars.length - 1].close;
+    if (!bars.length) { state._bars=[]; applyHighway(); state.lastKey=null; return; }
+    var key = runtimeKey(bars);
     if (key === state.lastKey) return;
     if (state._bars.length && bars[bars.length - 1].time === state._bars[state._bars.length - 1].time &&
         bars.length === state._bars.length) {
