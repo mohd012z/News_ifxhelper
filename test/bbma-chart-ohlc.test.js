@@ -91,3 +91,11 @@ function extraChecks(scalp,harm,conf,reg){
 }
 assert.strictEqual(extraChecks(extra.scalp,extra.harm,extra.conf,highway),18);
 console.log('Highway scalp/harmonic: 18 checks passed');
+
+// M5 history capacity across all layers; no futures splice into spot snapshot.
+const builder=fs.readFileSync('build-candles.js','utf8'), worker=fs.readFileSync('worker/index.mjs','utf8'), runtime=fs.readFileSync('bbma-runtime.js','utf8');
+assert(builder.includes("M5: { tf: 'm5', fromDays: 7, limit: 300 }"));
+assert(!builder.includes('fetchYahooBars'),'spot builder cannot append futures');
+assert(!builder.includes('prev.bars'),'cannot reuse old mixed snapshot as spot');
+assert(worker.includes('const TF_LIMIT = { M5: 300,'));
+assert(runtime.includes('max=300,realTfs={}'));
