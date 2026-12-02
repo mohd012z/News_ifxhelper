@@ -200,9 +200,9 @@ async function liveCalendar() {
 // the GitHub/jsDelivr CDN proxy = no rate limits, no 429s, ~200ms.
 // Fallback: live keyless Yahoo v8 GC=F (rate-limited; last-ditch only).
 // The app's live-tick merge completes the freshest bar on top of either source.
-const TF_LIMIT = { M5: 240, M15: 240, M30: 240, H1: 240, H4: 240, D1: 240, W1: 240, MN1: 240 };
+const TF_LIMIT = { M5: 300, M15: 240, M30: 240, H1: 240, H4: 240, D1: 240, W1: 240, MN1: 240 };
 const TF_YAHOO = {
-  M5: { interval: "5m", range: "1mo", baseMs: 300000, limit: 240 },
+  M5: { interval: "5m", range: "1mo", baseMs: 300000, limit: 300 },
   M15: { interval: "15m", range: "2mo", baseMs: 900000, limit: 240 },
   M30: { interval: "30m", range: "3mo", baseMs: 1800000, limit: 240 },
   H1: { interval: "60m", range: "1y", baseMs: 3600000, limit: 240 },
@@ -234,7 +234,8 @@ function candlePayload(tf, bars, source, generatedAt, lastPrice) {
   const last = bars[bars.length - 1];
   return {
     ok: true, tf,
-    symbol: "XAU/USD", label: "Dukascopy spot (XAU/USD)",
+    symbol: source.startsWith("yahoo GC=F") ? "GC=F" : "XAU/USD",
+    label: source.startsWith("yahoo GC=F") ? "Gold futures proxy (unverified for spot)" : "Gold history (unverified provenance)",
     fetchedAt: new Date().toISOString(),
     generatedAt: generatedAt || null,
     source,
