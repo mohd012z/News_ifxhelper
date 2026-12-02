@@ -72,13 +72,16 @@ function yahooDirect(tf){
 function normalizeHistory(tf,doc,now) {
   if(!doc||doc.ok!==true||doc.tf!==tf||!Array.isArray(doc.bars)||!doc.bars.length)return null;
   var rows=[],prior=-Infinity;
+  var ms={M5:300000,M15:900000,M30:1800000,H1:3600000,H4:14400000}[tf];
+  var native=!!ms&&doc.schemaVersion===3&&doc.symbol==='XAU/USD'&&doc.provider==='DUKASCOPY'&&doc.feedId==='dukascopy:xauusd:bid'&&doc.priceBasis==='BID'&&doc.instrumentType==='SPOT'&&typeof doc.source==='string'&&doc.source.startsWith('dukascopy xauusd (bid, spot) @ ')&&Number.isFinite(Date.parse(doc.generatedAt))&&Date.parse(doc.generatedAt)<=now;
   for(var i=0;i<doc.bars.length;i++){
     var b=doc.bars[i];
     if(!b||![b.t,b.o,b.h,b.l,b.c].every(Number.isFinite)||b.t<=prior||b.t>now||b.l<=0||b.h<b.l||b.o<b.l||b.o>b.h||b.c<b.l||b.c>b.h)return null;
     prior=b.t;
-    rows.push({_b:b.t,time:new Date(b.t).toISOString(),open:b.o,high:b.h,low:b.l,close:b.c,source:'UNVERIFIED_HISTORY'});
+    var attested=native&&b.t%ms===0&&typeof b.closed==='boolean'&&b.t<=Date.parse(doc.generatedAt)&&(!b.closed||(i<doc.bars.length-1&&b.t+ms<=Date.parse(doc.generatedAt)));
+    rows.push({_b:b.t,time:new Date(b.t).toISOString(),open:b.o,high:b.h,low:b.l,close:b.c,source:attested?'DUKASCOPY_SOURCE_VALIDATED':'UNVERIFIED_HISTORY',provenance:attested?'SOURCE_VALIDATED':'UNVERIFIED',symbol:attested?'XAU/USD':String(doc.symbol||'UNKNOWN'),instrumentType:attested?'SPOT':null,provider:attested?'DUKASCOPY':null,feedId:attested?doc.feedId:null,priceBasis:attested?'BID':null,closed:attested?b.closed:null});
   }
-  return {rows:rows.slice(-300),source:String(doc.source||'unknown'),symbol:String(doc.symbol||'UNKNOWN'),lastBarTime:prior};
+  return {rows:rows.slice(-300),source:String(doc.source||'unknown'),symbol:String(doc.symbol||'UNKNOWN'),lastBarTime:prior,sourceValidated:rows.every(function(b){return b.provenance==='SOURCE_VALIDATED';})};
 }
 function quoteStatus(price,at,source,now){
   var age=now-Date.parse(at);
@@ -88,7 +91,7 @@ function quoteStatus(price,at,source,now){
 // LIVE_CONTRACT_END
 function chartStatus(tf){
   var q=quoteStatus(lastPrice,lastAt,quoteSource,Date.now()),m=historyMeta[tf];
-  return q+' | '+tf+' OHLC: '+(m?m.symbol+' · '+m.source+' · last bar '+new Date(m.lastBarTime).toISOString()+' · '+(m.error?'REFRESH FAILED · ':'')+'UNVERIFIED':'unavailable');
+  return q+' | '+tf+' OHLC: '+(m?m.symbol+' · '+m.source+' · last bar '+new Date(m.lastBarTime).toISOString()+' · '+(m.error?'REFRESH FAILED · ':'')+(m.sourceValidated?'SOURCE VALIDATED · session completeness pending':'UNVERIFIED'):'unavailable');
 }
 function workerCandles(tf){
   return fetchWithTimeout(location.origin+'/api/candles?tf='+encodeURIComponent(tf),9000)
@@ -102,7 +105,7 @@ function refreshHistory(tf){
     if(!n){if(historyMeta[tf])historyMeta[tf].error=true;publish();return false;}
     var prior=historyMeta[tf];
     if(prior&&n.lastBarTime<prior.lastBarTime){prior.error=true;publish();return false;}
-    frames[tf]=n.rows;historyMeta[tf]={source:n.source,symbol:n.symbol,lastBarTime:n.lastBarTime,error:false};realTfs[tf]=true;
+    frames[tf]=n.rows;historyMeta[tf]={source:n.source,symbol:n.symbol,lastBarTime:n.lastBarTime,sourceValidated:n.sourceValidated,error:false};realTfs[tf]=true;
     publish();return true;
   }).finally(function(){historyPending[tf]=false;});
 }
@@ -227,9 +230,9 @@ function ingest(p,at,source){
 window.BBMARuntime={ingest:ingest,snapshot:function(){return window.BBMA_RUNTIME||null;},frames:frames,loadRealHistory:loadRealHistory,refreshHistory:refreshHistory,chartStatus:chartStatus,realTfs:realTfs,seedReal:function(tf,bars){var ok=seedFromReal(tf,bars);if(ok){try{publish();}catch(e){}}return ok;}};
 window.addEventListener('xau-live-tick',function(e){var d=e.detail||{};if(d.symbol==='XAU/USD'||d.symbol==='XAUUSD'||d.symbol==='XAU')ingest(d.price,d.at,'unverified quote event');});
 
-/* Key-free quote polling; no overlapping requests or synthetic timestamps. */
+/* Key-free quote polling; provider updates every 30 seconds. */
 var quotePending=false;
-setInterval(function(){
+function pollQuote(){
   if(quotePending || document.hidden)return;
   quotePending=true;
   fetchWithTimeout('https://api.gold-api.com/price/XAU',4000)
@@ -237,7 +240,9 @@ setInterval(function(){
     .then(function(j){if(j&&(j.symbol==='XAU'||j.symbol==='XAUUSD'||j.symbol==='XAU/USD'))ingest(j.price,j.updatedAt,'Gold API');})
     .catch(function(){})
     .finally(function(){quotePending=false;});
-},5000);
+}
+setInterval(pollQuote,30000);
+pollQuote();
 
 publish();
 // Pull real OHLC history for every TF (async; each arrival re-publishes).
