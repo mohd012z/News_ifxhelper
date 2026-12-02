@@ -17,7 +17,7 @@
   var COLORS = {
     up: '#31df8b', down: '#ff596d',
     bbUpper: '#28a9ff', bbLower: '#28a9ff', bbMiddle: '#ffc928', ema50: '#c05cff',
-    bg: '#071522', text: '#8da9bd', grid: '#0d2438',
+    bg: '#0b1220', text: '#d7e2f4', grid: '#18233a',
   };
   var OVERLAYS = [
     { key: 'bbUpper', color: COLORS.bbUpper },
@@ -80,7 +80,7 @@
       // remove() is irreversible; clear the container so a fresh instance can be created.
       try { state.chart.remove(); } catch (e) { /* ignore */ }
     }
-    state.chart = state.candles = null; state.overlays = {}; state.markers = null; state.fitted = false;
+    state.chart = state.candles = null; state.overlays = {}; state.markers = null; state.fitted = false; state.tf=null; state.bars=[]; state.dataKey=null;
     if (state.container) { state.container.innerHTML = ''; }
   }
 
@@ -94,9 +94,9 @@
     try {
       state.chart = L.createChart(container, {
         autoSize: true,
-        layout: { background: { color: COLORS.bg }, textColor: COLORS.text, attributionLogo: true, fontSize: 10 },
+        layout: { background: { color: COLORS.bg }, textColor: COLORS.text, attributionLogo: true, fontSize: 11 },
         grid: { vertLines: { color: COLORS.grid }, horzLines: { color: COLORS.grid } },
-        timeScale: { timeVisible: true, secondsVisible: false, rightOffset: 2, barSpacing: 7, minBarSpacing: 0.2, maxBarSpacing: 40 },
+        timeScale: { timeVisible: true, secondsVisible: false, rightOffset: 3, barSpacing: 8, minBarSpacing: 0.2, maxBarSpacing: 60 },
         rightPriceScale: { borderColor: COLORS.grid },
         crosshair: { mode: 1 }, // Magnet — snaps to OHLC for FX precision
         handleScroll: true,    // wheel/drag zoom+pan
@@ -139,15 +139,19 @@
     return state.chart;
   }
 
-  function feedData(container, rawCandles) {
+  function feedData(container, rawCandles, tf) {
     // Build LWC bars + overlay points.
     var bars = [];
     for (var i = 0; i < rawCandles.length; i++) {
       var b = toBar(rawCandles[i]);
-      if (b) { b._sec = b.time; b._raw = rawCandles[i]; bars.push(b); }
+      if (b && (!bars.length || b.time>bars[bars.length-1].time)) { b._sec = b.time; b._raw = rawCandles[i]; bars.push(b); }
     }
     if (!bars.length) return false;
-    state.bars = bars;
+    var key=JSON.stringify(bars.map(function(b){return [b.time,b.open,b.high,b.low,b.close];}));
+    var changedTF=state.tf!==tf, first=!state.bars.length;
+    if(!changedTF&&state.dataKey===key)return true;
+    var scale=state.chart.timeScale(),range=!changedTF&&!first&&scale.getVisibleRange?scale.getVisibleRange():null;
+    state.tf=tf;state.dataKey=key;state.bars = bars;
     computeBands(bars); // populate bbUpper/bbMiddle/bbLower/ema50 (runtime candles don't carry them)
     state.candles.setData(bars.map(function (b) { return { time: b.time, open: b.open, high: b.high, low: b.low, close: b.close }; }));
     OVERLAYS.forEach(function (o) {
@@ -156,7 +160,7 @@
     });
     // Show all bars (fit); the user pinches/drags to zoom. A fixed right-offset
     // window overshoots past the last bar and collapses the visible range.
-    try { state.chart.timeScale().fitContent(); } catch (e) { /* ignore */ }
+    try { if(range)scale.setVisibleRange(range);else scale.fitContent(); } catch (e) { /* ignore */ }
     return true;
   }
   // Live path: advance the last bar in place (no visible-range reset).
@@ -177,7 +181,7 @@
 
   /* Public: render a fresh dataset (TF switch / new data). Keeps one chart instance. */
   window.BBMAChart = {
-    render: function (container, rawCandles) {
+    render: function (container, rawCandles, tf) {
       if (!container) return false;
       if (!rawCandles || !rawCandles.length) {
         if (state.chart) teardown();
@@ -186,7 +190,7 @@
       }
       var ok = ensureChart(container);
       if (!ok) return false; // caller falls back to legacy SVG
-      return feedData(container, rawCandles);
+      return feedData(container, rawCandles, tf);
     },
     updateLive: updateLive,
     hasLwc: function () { return !!lwc(); },
