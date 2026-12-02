@@ -987,7 +987,7 @@ function fvSelectProfile(profiles,from,to,current) {
       var c = raw[i];
       var sec = toSec(c.time != null ? c.time : c.t);
       if (sec == null) continue;
-      var verified = c.provenance === 'VERIFIED' && c.symbol === 'XAU/USD' && c.instrumentType === 'SPOT' &&
+      var verified = (c.provenance === 'VERIFIED' || (c.provenance === 'SOURCE_VALIDATED' && c.provider === 'DUKASCOPY' && c.feedId === 'dukascopy:xauusd:bid' && c.priceBasis === 'BID')) && c.symbol === 'XAU/USD' && c.instrumentType === 'SPOT' &&
         typeof c.provider === 'string' && c.provider && typeof c.feedId === 'string' && c.feedId &&
         typeof c.priceBasis === 'string' && c.priceBasis;
       out.push({ time: sec, open: +c.open, high: +c.high, low: +c.low, close: +c.close, _ms: sec * 1000,
@@ -1743,7 +1743,7 @@ function fvSelectProfile(profiles,from,to,current) {
     }
     var title=document.getElementById('fv-chart-title'),desc=document.getElementById('fv-chart-description');
     if(title)title.textContent=next==='highway'?'Highway Chart · XAU/USD':'BBMA Full Chart · XAU/USD';
-    if(desc)desc.textContent=next==='highway'?'Highway research · verified closed history required · choose regression, scalp or XABC from Indicators.':'History may be unverified. Pinch to zoom, drag to pan. Choose overlays from Indicators.';
+    if(desc)desc.textContent=next==='highway'?'Highway research · verified or source-validated closed spot history · session completeness pending · choose indicators.':'History may be unverified. Pinch to zoom, drag to pan. Choose overlays from Indicators.';
     setTimeout(function(){if(activeRoute===next)render();},60);
   }
   function render() {
