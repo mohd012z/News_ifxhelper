@@ -283,6 +283,22 @@ function highwayConfluence(bars,regression) {
     if(el)el.textContent=state.highwaySummary;
   }
 
+  // FV_PROFILE_START
+function fvProfile(route) {
+  var ind={bb:false,lwma:false,ema50:false,sd:false,vwap:false,ema200:false,sma20:false,rsi:false,macd:false,smc:false,ew:false,highway:false,highwayScalp:false,highwayHarmonicScalp:false,highwayHarmonicSwing:false};
+  if(route==='highway')ind.highway=true;
+  return {tf:'H1',template:route==='highway'?'Highway':'Clean',ind:ind,predict:false,drawings:{}};
+}
+function fvSelectProfile(profiles,from,to,current) {
+  if(from===to)return current;
+  profiles[from]={tf:current.tf,template:current.template,ind:Object.assign({},current.ind),predict:!!current.predict,drawings:current.drawings};
+  var p=profiles[to]||fvProfile(to);
+  return {tf:p.tf,template:p.template,ind:Object.assign({},p.ind),predict:p.predict,drawings:p.drawings};
+}
+  // FV_PROFILE_END
+  var profiles={charts:fvProfile('charts'),highway:fvProfile('highway')};
+  var activeRoute=null, profileRoute='charts';
+
   // ---- state ------------------------------------------------------------------
   var state = {
     container: null, chart: null, candles: null, overlays: {},
@@ -297,14 +313,15 @@ function highwayConfluence(bars,regression) {
     _bars: [], _zones: [], lastKey: null
   };
 
+  function drawingKey(){return profileRoute==='highway'?STORE_KEY+'-highway':STORE_KEY;}
   function loadDrawings() {
     try {
-      var raw = localStorage.getItem(STORE_KEY);
+      var raw = localStorage.getItem(drawingKey());
       if (raw) { var d = JSON.parse(raw); if (d && typeof d === 'object') state.drawings = d; }
     } catch (e) { /* fresh */ }
   }
   function saveDrawings() {
-    try { localStorage.setItem(STORE_KEY, JSON.stringify(state.drawings)); } catch (e) { /* quota */ }
+    try { localStorage.setItem(drawingKey(), JSON.stringify(state.drawings)); } catch (e) { /* quota */ }
   }
 
   // ---- shared draw helper: (target, priceConverter) -> paint fn ---------------
@@ -599,7 +616,7 @@ function highwayConfluence(bars,regression) {
   var EW_STORE = 'xaudesk-fullview-ewfp-v1';
   var ewState = { data: null, on: false };
   // Prediction wave (fibo next-wave endpoint) is ON by default; can be toggled off.
-  var ewPredictOn = true;
+  var ewPredictOn = false;
   function ewFpGet(tf) {
     try { return (JSON.parse(sessionStorage.getItem(EW_STORE) || '{}') || {})[tf] || null; } catch (e) { return null; }
   }
@@ -1013,14 +1030,19 @@ function highwayConfluence(bars,regression) {
   function feed() {
     var bars = barsFor(state.tf);
     if (!bars.length) {
-      state._bars = []; applyHighway();
-      state.container.innerHTML = '<div class="bbx-empty" style="padding:18px">CHART_WAITING · ' + state.tf + ' history loading…</div>';
-      return;
+      state._bars = []; state._zones=[]; zoneState.zones=[]; smcState.data=null; ewState.data=null;
+      if(state.candles)state.candles.setData([]);
+      Object.keys(state.overlays).forEach(function(k){state.overlays[k].setData([]);});
+      [state.zoneSeries,state.smcSeries,state.ewSeries,state.annoSeries,state.rsiLine,state.rsiOver,state.rsiUnder,state.macdHist,state.macdLine,state.macdSig].forEach(function(series){if(series)series.setData([]);});
+      applyHighway(); updateZoneCount(); state.lastKey=null; state.lastFitKey=null;
+      if(!state.chart)state.container.innerHTML='<div class="bbx-empty" style="padding:18px">CHART_WAITING · '+state.tf+' history loading…</div>';
+      flashHint('CHART_WAITING · '+state.tf+' history loading'); return;
     }
     if (!ensureChart()) {
       state.container.innerHTML = '<div class="bbx-empty" style="padding:18px">lightweight-charts unavailable (offline?) — the BBMA tab still has its chart.</div>';
       return;
     }
+    flashHint('');
     computeOverlays(bars);
     state._bars = bars;
     state.candles.setData(bars);
@@ -1150,9 +1172,10 @@ function highwayConfluence(bars,regression) {
 
   // ---- live updates -----------------------------------------------------------------
   function onRuntimeUpdated() {
-    if (!state.chart || !state.container || !state.container.isConnected) return;
+    if(!activeRoute||!state.container||!state.container.isConnected||!state.container.clientWidth)return;
+    if(!state.chart){if(barsFor(state.tf).length)render();return;}
     var bars = barsFor(state.tf);
-    if (!bars.length) { state._bars=[]; applyHighway(); state.lastKey=null; return; }
+    if (!bars.length) { feed(); return; }
     var key = runtimeKey(bars);
     if (key === state.lastKey) return;
     if (state._bars.length && bars[bars.length - 1].time === state._bars[state._bars.length - 1].time &&
@@ -1651,7 +1674,7 @@ function highwayConfluence(bars,regression) {
       var row2 = document.createElement('div');
       row2.className = 'fv-row';
       row2.appendChild(makeFitButton());
-      row2.appendChild(makePredictButton());
+      if(state.ind.ew)row2.appendChild(makePredictButton());
       row2.appendChild(makeFsButton());
       if (state.fullscreen) {
         var exitB = document.createElement('button');
@@ -1671,7 +1694,7 @@ function highwayConfluence(bars,regression) {
       r1.appendChild(makeTFSelect('card-')); r1.appendChild(makePresetSelect('card-'));
       r1.appendChild(makeIndButton()); r1.appendChild(makeDrawButton()); bar.appendChild(r1);
       var r2 = document.createElement('div'); r2.className = 'fv-row';
-      r2.appendChild(makeFitButton()); r2.appendChild(makePredictButton()); r2.appendChild(makeFsButton()); bar.appendChild(r2);
+      r2.appendChild(makeFitButton()); if(state.ind.ew)r2.appendChild(makePredictButton()); r2.appendChild(makeFsButton()); bar.appendChild(r2);
       if (state.indPanel) bar.appendChild(makeIndPanel());
       if (state.drawPanel) bar.appendChild(makeDrawPanel());
     }
@@ -1703,7 +1726,25 @@ function highwayConfluence(bars,regression) {
   });
 
   // ---- public API + boot ------------------------------------------------------------------
+  function switchChartRoute(route){
+    var next=route==='charts'||route==='highway'?route:null;
+    if(next===activeRoute)return;
+    if(state.fullscreen)exitFullscreen();
+    activeRoute=next;
+    if(!next)return;
+    if(profileRoute!==next){
+      var p=fvSelectProfile(profiles,profileRoute,next,{tf:state.tf,template:state.template,ind:state.ind,predict:ewPredictOn,drawings:state.drawings});
+      profileRoute=next;state.tf=p.tf;state.template=p.template;state.ind=p.ind;state.drawings=p.drawings;ewPredictOn=p.predict;
+      state.tool=null;state.pending=null;state.indPanel=false;state.drawPanel=false;state.lastKey=null;state.lastFitKey=null;
+      loadDrawings();
+    }
+    var title=document.getElementById('fv-chart-title'),desc=document.getElementById('fv-chart-description');
+    if(title)title.textContent=next==='highway'?'Highway Chart · XAU/USD':'BBMA Full Chart · XAU/USD';
+    if(desc)desc.textContent=next==='highway'?'Highway research · verified closed history required · choose regression, scalp or XABC from Indicators.':'History may be unverified. Pinch to zoom, drag to pan. Choose overlays from Indicators.';
+    setTimeout(function(){if(activeRoute===next)render();},60);
+  }
   function render() {
+    if(!activeRoute)return;
     state.container = document.getElementById('fv-chart');
     if (!state.container) return;
     var sec = state.container.closest('[data-sec]');
@@ -1717,16 +1758,17 @@ function highwayConfluence(bars,regression) {
 
   function boot() {
     loadDrawings();
-    render();
+    var initial=document.querySelector('#bottomnav button.active');
+    switchChartRoute(initial&&initial.dataset.filter);
     window.addEventListener('bbma-runtime-updated', onRuntimeUpdated);
     window.addEventListener('xau-route-changed', function (e) {
       var r = e.detail && e.detail.route;
-      if (r === 'charts') setTimeout(render, 60);
+      switchChartRoute(r);
     });
     // hash deep-link (worker served as #bbma/#charts)
     try {
-      if (window.location.hash === '#charts') setTimeout(function () {
-        var btn = document.querySelector('[data-filter="charts"]');
+      if (window.location.hash === '#charts' || window.location.hash === '#highway') setTimeout(function () {
+        var btn = document.querySelector(window.location.hash==='#highway'?'[data-filter="highway"]':'[data-filter="charts"]');
         if (btn) btn.click();
       }, 200);
     } catch (e) { }
