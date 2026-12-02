@@ -230,7 +230,7 @@ function aggregateBars(bars, baseMs, limit) {
   return out.slice(-limit);
 }
 
-function candlePayload(tf, bars, source, generatedAt, lastPrice) {
+function candlePayload(tf, bars, source, generatedAt, lastPrice, provenance) {
   const last = bars[bars.length - 1];
   return {
     ok: true, tf,
@@ -239,6 +239,7 @@ function candlePayload(tf, bars, source, generatedAt, lastPrice) {
     fetchedAt: new Date().toISOString(),
     generatedAt: generatedAt || null,
     source,
+    ...(provenance || {}),
     lastPrice: lastPrice != null ? lastPrice : last.c,
     lastBarTime: last.t,
     bars
@@ -269,7 +270,8 @@ async function candlesRoute(url) {
         return new Response(JSON.stringify(candlePayload(
           tf, bars.slice(-limit),
           (snap.source || "candles-auto.json (dukascopy)") + " @ " + (snap.generatedAt || "?"),
-          snap.generatedAt
+          snap.generatedAt, undefined,
+          snap.schemaVersion===3&&snap.instrument==='xauusd'&&snap.provider==='DUKASCOPY'&&snap.feedId==='dukascopy:xauusd:bid'&&snap.priceBasis==='BID'&&snap.instrumentType==='SPOT'&&snap.source==='dukascopy xauusd (bid, spot)' ? {schemaVersion:3,provider:'DUKASCOPY',feedId:snap.feedId,priceBasis:'BID',instrumentType:'SPOT'}:null
         )), { status: 200, headers: jsonHead });
       }
     } catch (e) { /* malformed snapshot -> yahoo fallback */ }
