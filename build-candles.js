@@ -19,7 +19,7 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
-const { getHistoricalRates } = require('dukascopy-node');
+const { getHistoricalRates, getRealTimeRates } = require('dukascopy-node');
 
 const OUT = path.join(__dirname, 'candles-auto.json');
 const INSTRUMENT = 'xauusd';
@@ -71,10 +71,27 @@ function resampleWeekly(bars) {
   return out;
 }
 
+// SPOT_MERGE_START
+function mergeProviderBars(history,recent,now,period){
+ const all=new Map();
+ for(const list of [history,recent]){
+  let prior=-Infinity;
+  for(const v of list){
+   if(!v||![v.t,v.o,v.h,v.l,v.c].every(Number.isFinite)||v.t<=prior||v.t>now||v.t%period!==0||v.l<=0||v.h<v.l||v.o<v.l||v.o>v.h||v.c<v.l||v.c>v.h)throw Error('INVALID_PROVIDER_BAR');
+   prior=v.t;all.set(v.t,v);
+  }
+ }
+ const sorted=Array.from(all.values()).sort((x,y)=>x.t-y.t);
+ // A later provider candle must exist to infer closure conservatively; never
+ // turn the newest potentially forming candle into a closed signal.
+ return sorted.map((v,i)=>({...v,closed:i<sorted.length-1&&v.t+period<=now}));
+}
+// SPOT_MERGE_END
+const INTRADAY_MS={m5:300000,m15:900000,m30:1800000,h1:3600000,h4:14400000};
 async function fetchTf(tf, fromDays, limit, resample) {
   const rows = await getHistoricalRates({
     instrument: INSTRUMENT,
-    dates: { from: isoDaysAgo(fromDays), to: isoToday() },
+    dates: { from: isoDaysAgo(fromDays), to: new Date() },
     timeframe: tf,
     priceType: 'bid',
     format: 'array',
@@ -82,7 +99,7 @@ async function fetchTf(tf, fromDays, limit, resample) {
     pauseBetweenBatchesMs: 500,
     retryCount: 4,
     pauseBetweenRetriesMs: 1000,
-    failAfterRetryCount: false
+    failAfterRetryCount: true
   });
   // dukascopy-node candles: [timeMs, open, high, low, close, volume]
   const bars = rows
@@ -96,6 +113,16 @@ async function fetchTf(tf, fromDays, limit, resample) {
     const last = out[out.length - 1];
     if (last && b.t <= last.t) continue;
     out.push(b);
+  }
+  if(INTRADAY_MS[tf]&&!resample){
+    let recent=[];
+    if(typeof getRealTimeRates==='function'){
+      try{const tail=await getRealTimeRates({instrument:INSTRUMENT,timeframe:tf,priceType:'bid',format:'array',last:12});
+        if(!Array.isArray(tail))throw Error('INVALID_RECENT_ROWS');
+        recent=tail.map(r=>({t:r[0],o:r[1],h:r[2],l:r[3],c:r[4]}));
+      }catch(e){console.warn(tf+': recent provider fetch unavailable; historical only');}
+    }
+    return mergeProviderBars(out,recent,Date.now(),INTRADAY_MS[tf]).slice(-limit);
   }
   const res = resample ? resampleWeekly(out) : out;
   return res.slice(-limit);
@@ -124,9 +151,10 @@ async function fetchTf(tf, fromDays, limit, resample) {
   const doc = {
     generatedAt: new Date().toISOString(),
     source: 'dukascopy xauusd (bid, spot)',
-    schemaVersion: 2,
+    schemaVersion: 3,
+    provider: 'DUKASCOPY', feedId: 'dukascopy:xauusd:bid', priceBasis: 'BID', instrumentType: 'SPOT',
     instrument: INSTRUMENT,
-    note: 'Spot-only history; missing timeframes and gaps remain explicit. Closed status and session completeness not yet certified.',
+    note: 'Spot-only; intraday native bars include conservative closed flags; latest available provider candle may be partial or delayed. Session gap completeness not certified.',
     bars
   };
   fs.writeFileSync(OUT, JSON.stringify(doc));
