@@ -99,3 +99,34 @@ assert(!builder.includes('fetchYahooBars'),'spot builder cannot append futures')
 assert(!builder.includes('prev.bars'),'cannot reuse old mixed snapshot as spot');
 assert(worker.includes('const TF_LIMIT = { M5: 300,'));
 assert(runtime.includes('max=300,realTfs={}'));
+
+// Dedicated Highway navigation, profile isolation and fail-closed chart lifecycle.
+const profileSource=full.split('// FV_PROFILE_START')[1].split('// FV_PROFILE_END')[0];
+const profile=vm.runInNewContext(profileSource+'\n({make:fvProfile,select:fvSelectProfile})');
+function profileChecks(make,select) {
+  let count=0;const ok=(x,m)=>{if(!x)throw Error(m);count++;};
+  const chart=make('charts'),highway=make('highway'),profiles={charts:chart,highway:highway};
+  ok(Object.values(chart.ind).every(v=>!v),'clean Charts');
+  ok(highway.ind.highway&&Object.values(highway.ind).filter(Boolean).length===1,'Highway default');
+  chart.tf='M15';chart.ind.bb=true;chart.drawings.M15=[{type:'line'}];
+  const h=select(profiles,'charts','highway',chart);
+  ok(h.tf==='H1'&&h.ind.highway&&!h.ind.bb,'independent TF/indicators');
+  ok(!h.drawings.M15,'independent drawing collection');
+  h.tf='H4';h.ind.highwayScalp=true;h.drawings.H4=[{type:'text'}];
+  const back=select(profiles,'highway','charts',h);
+  ok(back.tf==='M15'&&back.ind.bb&&!back.ind.highway,'restore Charts');
+  ok(back.drawings.M15.length===1&&!back.drawings.H4,'restore drawings');
+  const next=select(profiles,'charts','highway',back);
+  ok(next.tf==='H4'&&next.ind.highwayScalp&&next.drawings.H4.length===1,'restore Highway');
+  next.ind.bb=true;ok(!profiles.highway.ind.bb,'no mutable toggle alias');
+  ok(select(profiles,'highway','highway',next)===next,'duplicate route idempotence');
+  return count;
+}
+assert.strictEqual(profileChecks(profile.make,profile.select),9);
+assert(html.includes('data-filter="highway"'));
+assert(html.includes('data-sec="charts highway"'));
+assert.strictEqual((html.match(/id="fv-chart"/g)||[]).length,1,'shared canvas must have unique ID');
+assert(full.includes('switchChartRoute(r)'));
+assert(full.includes("STORE_KEY+'-highway'"));
+assert(full.includes("if(!state.chart){if(barsFor(state.tf).length)render();return;}"));
+console.log('Highway tab profile: 9 checks passed');
