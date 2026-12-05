@@ -26,7 +26,7 @@
 (function () {
   'use strict';
 
-  var TF_LIST = ['M5', 'M15', 'M30', 'H1', 'H4', 'D1', 'W1', 'MN1'];
+  var TF_LIST = ['M1', 'M5', 'M15', 'M30', 'H1', 'H4', 'D1', 'W1', 'MN1'];
   var COLORS = {
     bg: '#0b1220', text: '#d7e2f4', grid: '#18233a',
     up: '#31df8b', down: '#ff596d',
@@ -65,7 +65,11 @@
     'Momentum RSI': { bb: true, lwma: false, ema50: false, sd: false, vwap: false, ema200: false, sma20: false, rsi: true, macd: false, smc: false, ew: false },
     'MACD': { bb: true, lwma: false, ema50: false, sd: false, vwap: false, ema200: false, sma20: false, rsi: false, macd: true, smc: false, ew: false },
     'SMC': { bb: true, lwma: true, ema50: true, sd: false, vwap: false, ema200: false, sma20: false, rsi: false, macd: false, smc: true, ew: true },
-    'Full': { bb: true, lwma: true, ema50: true, sd: true, vwap: true, ema200: true, sma20: true, rsi: true, macd: true, smc: true, ew: true }
+    'Clean': {},
+    'Highway': { highway: true },
+    'Highway Scalp': { highwayScalp: true, highwayHarmonicScalp: true },
+    'Highway Swing': { highway: true, highwayHarmonicSwing: true },
+    'Full': { highway: true, highwayScalp: true, bb: true, lwma: true, ema50: true, sd: true, vwap: true, ema200: true, sma20: true, rsi: true, macd: true, smc: true, ew: true }
   };
 
   function lwc() {
@@ -140,6 +144,173 @@
     }
   }
 
+  // Highway research overlay: latest historical fit, not BB or a forecast.
+  // HIGHWAY_MATH_START
+  function highwayChannel(bars, tf) {
+  // Source MQ4 uses p+1 samples and a degree-4 regression. Fit only the
+  // latest closed, explicitly verified spot history; never shorten the window.
+  var periods = {M1:120,M5:244,M15:155,M30:121,H1:157,H4:155,D1:121,W1:61,MN1:61};
+  var p=periods[tf], n=p+1, empty=function(reason){return {reason:reason,points:[]};};
+  if(!p)return empty('UNSUPPORTED_TF');
+  var end=bars.length;
+  if(end && bars[end-1]._highwayClosed===false)end--;
+  if(end<n)return empty('NEED_'+n+'_CLOSED_BARS');
+  var a=bars.slice(end-n,end), feed=a[0]._highwayFeed;
+  if(!feed || a.some(function(b,i){return b._highwayClosed!==true || b._highwayFeed!==feed ||
+      !Number.isFinite(b.time)||!Number.isFinite(b.open)||!Number.isFinite(b.high)||
+      !Number.isFinite(b.low)||!Number.isFinite(b.close)||b.low<=0||
+      b.low>Math.min(b.open,b.close)||b.high<Math.max(b.open,b.close)||
+      (i>0 && b.time<=a[i-1].time);}))return empty('UNVERIFIED_OR_INVALID_HISTORY');
+  // Modified Gram-Schmidt QR on centered/scaled bar indices, not raw timestamps.
+  var mean=a.reduce(function(s,b){return s+b.close;},0)/n;
+  var q=[],r=Array.from({length:5},function(){return [0,0,0,0,0];}),y=a.map(function(b){return b.close-mean;});
+  var dot=function(u,v){return u.reduce(function(s,x,i){return s+x*v[i];},0);};
+  for(var k=0;k<5;k++){
+    var v=a.map(function(_,i){return Math.pow(2*i/(n-1)-1,k);});
+    for(var j=0;j<k;j++){r[j][k]=dot(q[j],v);v=v.map(function(x,i){return x-r[j][k]*q[j][i];});}
+    r[k][k]=Math.sqrt(dot(v,v));
+    if(!Number.isFinite(r[k][k])||r[k][k]<1e-10)return empty('SINGULAR_FIT');
+    q[k]=v.map(function(x){return x/r[k][k];});
+  }
+  var c=[0,0,0,0,0];
+  for(var k=4;k>=0;k--){var z=dot(q[k],y);for(var j=k+1;j<5;j++)z-=r[k][j]*c[j];c[k]=z/r[k][k];}
+  var fit=a.map(function(_,i){var x=2*i/(n-1)-1;return mean+c.reduce(function(s,v,j){return s+v*Math.pow(x,j);},0);});
+  var sigma=Math.sqrt(a.reduce(function(s,b,i){return s+Math.pow(b.close-fit[i],2);},0)/n);
+  var points=a.map(function(b,i){var m=fit[i];return {time:b.time,highwayMid:m,highwayU1:m+1.95*sigma,highwayL1:m-1.95*sigma,highwayU2:m+2.618*sigma,highwayL2:m-2.618*sigma,highwayU3:m+3.46*sigma,highwayL3:m-3.46*sigma};});
+  if(!Number.isFinite(sigma)||points.some(function(b){return Object.keys(b).some(function(k){return !Number.isFinite(b[k]);});}))return empty('NONFINITE_FIT');
+  return {reason:'READY_HISTORICAL_FIT',points:points};
+}
+
+function highwayVerifiedWindow(bars,n) {
+  var end=bars.length;
+  if(end && bars[end-1]._highwayClosed===false)end--;
+  var a=bars.slice(Math.max(0,end-n),end), feed=a[0]&&a[0]._highwayFeed;
+  if(a.length!==n||!feed||a.some(function(b,i){return b._highwayClosed!==true||b._highwayFeed!==feed||
+    ![b.time,b.open,b.high,b.low,b.close].every(Number.isFinite)||b.low<=0||
+    b.low>Math.min(b.open,b.close)||b.high<Math.max(b.open,b.close)||(i>0&&b.time<=a[i-1].time);}))return [];
+  return a;
+}
+
+function highwayScalp(bars) {
+  var a=highwayVerifiedWindow(bars,41);
+  if(!a.length)return {reason:'NEED_41_VERIFIED_CLOSED_BARS',points:[]};
+  var mean=a.reduce(function(s,b){return s+b.close;},0)/41;
+  var slope=a.reduce(function(s,b,i){return s+(i-20)*(b.close-mean);},0)/5740;
+  var fit=a.map(function(_,i){return mean+slope*(i-20);});
+  var width=a.reduce(function(w,b,i){return Math.max(w,Math.abs(b.close-fit[i]));},0);
+  return {reason:'READY_HISTORICAL_FIT',points:a.map(function(b,i){var m=fit[i];return {
+    time:b.time,scalpMid:m,scalpUpper:m+width,scalpLower:m-width,scalp90:m+0.8*width,scalp10:m-0.8*width};})};
+}
+
+function highwayHarmonic(bars,depth) {
+  // Research candidate only: original MQ4 XABC shape and BC/AB threshold 0.707.
+  // Right-hand confirmation must be known before emitting the candidate.
+  if(!Number.isInteger(depth)||depth<2||depth>12)return {reason:'INVALID_DEPTH',points:[]};
+  var end=bars.length-(bars.length&&bars[bars.length-1]._highwayClosed===false?1:0);
+  var a=highwayVerifiedWindow(bars,Math.min(300,end));
+  if(a.length<2*depth+5)return {reason:'INSUFFICIENT_VERIFIED_HISTORY',points:[]};
+  var pivots=[];
+  for(var i=depth;i<a.length-depth;i++){
+    var b=a[i],hi=true,lo=true;
+    for(var j=i-depth;j<=i+depth;j++)if(j!==i){if(a[j].high>=b.high)hi=false;if(a[j].low<=b.low)lo=false;}
+    if(hi===lo)continue;
+    var p={time:b.time,value:hi?b.high:b.low,kind:hi?'H':'L',confirmedAt:a[i+depth].time,index:i};
+    var prev=pivots[pivots.length-1];
+    if(prev&&prev.kind===p.kind){
+      if((hi&&p.value>prev.value)||(lo&&p.value<prev.value))pivots[pivots.length-1]=p;
+    }else pivots.push(p);
+  }
+  if(pivots.length<4)return {reason:'NEED_FOUR_CONFIRMED_PIVOTS',points:[]};
+  var p=pivots.slice(-4),x=p[0],A=p[1],B=p[2],C=p[3];
+  var up=x.kind==='L',sign=up?1:-1;
+  var ab=Math.abs(A.value-B.value),bc=Math.abs(C.value-B.value);
+  if(!ab||!(sign*(A.value-x.value)>0&&sign*(B.value-x.value)>0&&sign*(A.value-B.value)>0&&sign*(C.value-B.value)>0&&sign*(A.value-C.value)>=0))
+    return {reason:'NO_XABC_STRUCTURE',points:[]};
+  var ratio=bc/ab, d=B.value-sign*ab*(ratio<=0.707?0.618:0.272);
+  if(!Number.isFinite(d)||d<=0)return {reason:'INVALID_TARGET',points:[]};
+  // Do not display an active candidate if its invalidation or D level was already
+  // reached during the confirmation delay or afterwards. Ambiguous same-bar hits abstain.
+  var after=a.slice(C.index+1);
+  var invalid=after.some(function(b){return up?b.high>C.value:b.low<C.value;});
+  var hit=after.some(function(b){return up?b.low<=d:b.high>=d;});
+  return {reason:invalid&&hit?'AMBIGUOUS_RESOLVED':invalid?'INVALIDATED':hit?'D_ALREADY_TOUCHED':'XABC_CANDIDATE',
+    points:p.map(function(q){return {time:q.time,value:q.value};}),confirmedAt:C.confirmedAt,asOf:a[a.length-1].time,
+    target:d,ratio:ratio,invalidation:C.value};
+}
+
+function highwayConfluence(bars,regression) {
+  if(!regression.points.length)return 'UNAVAILABLE';
+  var a=highwayVerifiedWindow(bars,20);
+  if(!a.length)return 'UNAVAILABLE';
+  var p=regression.points[regression.points.length-1],b=a[a.length-1];
+  if(b.time!==p.time)return 'UNAVAILABLE';
+  var mid=a.reduce(function(s,c){return s+c.close;},0)/20;
+  return b.close>mid&&b.close>p.highwayMid?'ABOVE_BOTH':b.close<mid&&b.close<p.highwayMid?'BELOW_BOTH':'MIXED_OR_FLAT';
+}
+function highwayCloud(bars) {
+  // Source periods 12/61/52. Source-time spans only; MT4 buffer displacement parity pending.
+  var end=bars.length-(bars.length&&bars[bars.length-1]._highwayClosed===false?1:0);
+  if(end<61)return {reason:'NEED_61_CLOSED_BARS',points:[]};
+  var a=highwayVerifiedWindow(bars,end);if(!a.length)return {reason:'UNVERIFIED_HISTORY',points:[]};
+  function mid(i,n){var w=a.slice(i-n+1,i+1);return (Math.max.apply(null,w.map(function(b){return b.high;}))+Math.min.apply(null,w.map(function(b){return b.low;})))/2;}
+  var points=[];for(var i=60;i<a.length;i++)points.push({time:a[i].time,cloudA:(mid(i,12)+mid(i,61))/2,cloudB:mid(i,52)});
+  return {reason:'SOURCE_TIME_RESEARCH',points:points};
+}
+  // HIGHWAY_MATH_END
+
+  var HIGHWAY_KEYS = ['highwayMid','highwayU1','highwayL1','highwayU2','highwayL2','highwayU3','highwayL3'];
+  var SCALP_KEYS=['scalpMid','scalpUpper','scalpLower','scalp90','scalp10'];
+  var HARMONIC_KEYS=['harmonicScalp','harmonicSwing'];
+  function plotHighwaySeries(key,points,on) {
+    var series=state.overlays[key]; if(!series)return;
+    series.setData(points); series.applyOptions({visible:!!on&&points.length>0});
+  }
+  function applyHighway() {
+    var result = state.ind.highway ? highwayChannel(state._bars, state.tf) : {reason:'OFF',points:[]};
+    state.highwayStatus = result.reason;
+    HIGHWAY_KEYS.forEach(function(k){
+      var series=state.overlays[k]; if(!series)return;
+      series.setData(result.points.map(function(p){return {time:p.time,value:p[k]};}));
+      series.applyOptions({visible:!!state.ind.highway && result.points.length>0});
+    });
+    var scalp=state.ind.highwayScalp?highwayScalp(state._bars):{reason:'OFF',points:[]};
+    SCALP_KEYS.forEach(function(k){plotHighwaySeries(k,scalp.points.map(function(p){return {time:p.time,value:p[k]};}),state.ind.highwayScalp);});
+    var summary=[];
+    if(state.ind.highway)summary.push('Highway: '+result.reason+' · '+highwayConfluence(state._bars,result));
+    if(state.ind.highwayScalp)summary.push('Scalp: '+scalp.reason);
+    HARMONIC_KEYS.forEach(function(k,i){
+      var toggle=i?'highwayHarmonicSwing':'highwayHarmonicScalp';
+      var h=state.ind[toggle]?highwayHarmonic(state._bars,i?5:2):{reason:'OFF',points:[]};
+      var active=h.reason==='XABC_CANDIDATE';
+      plotHighwaySeries(k,active?h.points:[],active);
+      plotHighwaySeries(k+'D',active?[{time:h.confirmedAt,value:h.target}].concat(h.asOf>h.confirmedAt?[{time:h.asOf,value:h.target}]:[]):[],active);
+      if(state.ind[toggle])summary.push((i?'Swing':'Scalp')+' XABC: '+h.reason+(active?' · D research '+h.target.toFixed(2):''));
+    });
+    var cloud=state.ind.highwayCloud?highwayCloud(state._bars):{reason:'OFF',points:[]};
+    ['cloudA','cloudB'].forEach(function(k){plotHighwaySeries(k,cloud.points.map(function(p){return {time:p.time,value:p[k]};}),state.ind.highwayCloud);});
+    if(state.ind.highwayCloud)summary.push('Cloud 12/61/52: '+cloud.reason);
+    state.highwaySummary=summary.join(' · ');
+    if(state.highwayShadeSeries)state.highwayShadeSeries.setData(state.ind.highway?result.points:[]);
+    var el=document.getElementById('fv-highway-status');
+    if(el)el.textContent=state.highwaySummary;
+  }
+
+  // FV_PROFILE_START
+function fvProfile(route) {
+  var ind={bb:false,lwma:false,ema50:false,sd:false,vwap:false,ema200:false,sma20:false,rsi:false,macd:false,smc:false,ew:false,highway:false,highwayCloud:false,highwayScalp:false,highwayHarmonicScalp:false,highwayHarmonicSwing:false};
+  if(route==='highway')ind.highway=true;
+  return {tf:'H1',template:route==='highway'?'Highway':'Clean',ind:ind,predict:false,drawings:{}};
+}
+function fvSelectProfile(profiles,from,to,current) {
+  if(from===to)return current;
+  profiles[from]={tf:current.tf,template:current.template,ind:Object.assign({},current.ind),predict:!!current.predict,drawings:current.drawings};
+  var p=profiles[to]||fvProfile(to);
+  return {tf:p.tf,template:p.template,ind:Object.assign({},p.ind),predict:p.predict,drawings:p.drawings};
+}
+  // FV_PROFILE_END
+  var profiles={charts:fvProfile('charts'),highway:fvProfile('highway')};
+  var activeRoute=null, profileRoute='charts';
+
   // ---- state ------------------------------------------------------------------
   var state = {
     container: null, chart: null, candles: null, overlays: {},
@@ -147,20 +318,22 @@
     rsiLine: null, rsiOver: null, rsiUnder: null,
     macdHist: null, macdLine: null, macdSig: null, smcSeries: null, rsiPane: null, macdPane: null, ewSeries: null,
     tf: 'H1', tool: null, pending: null, fullscreen: false, indPanel: false, drawPanel: false,
-    ind: { bb: true, lwma: true, ema50: true, sd: true, vwap: false, ema200: false, sma20: false, rsi: false, macd: false, smc: false, ew: true },
-    template: 'BBMA Oma',
+    ind: { bb: false, lwma: false, ema50: false, sd: false, vwap: false, ema200: false, sma20: false, rsi: false, macd: false, smc: false, ew: false },
+    highwayStatus: 'OFF', highwaySummary: '', highwayShadeSeries: null,
+    template: 'Clean',
     drawings: {},
     _bars: [], _zones: [], lastKey: null
   };
 
+  function drawingKey(){return profileRoute==='highway'?STORE_KEY+'-highway':STORE_KEY;}
   function loadDrawings() {
     try {
-      var raw = localStorage.getItem(STORE_KEY);
+      var raw = localStorage.getItem(drawingKey());
       if (raw) { var d = JSON.parse(raw); if (d && typeof d === 'object') state.drawings = d; }
     } catch (e) { /* fresh */ }
   }
   function saveDrawings() {
-    try { localStorage.setItem(STORE_KEY, JSON.stringify(state.drawings)); } catch (e) { /* quota */ }
+    try { localStorage.setItem(drawingKey(), JSON.stringify(state.drawings)); } catch (e) { /* quota */ }
   }
 
   // ---- shared draw helper: (target, priceConverter) -> paint fn ---------------
@@ -250,6 +423,23 @@
   // Draw reads a shared holder (set by feed before setData) so repeated
   // setData calls never accumulate stale zones.
   var zoneState = { zones: [] };
+  function makeHighwayShadeView() {
+    var items=[];
+    return {update:function(data){items=(data&&data.bars||[]).map(function(b){return b.originalData;}).filter(Boolean);},
+      priceValueBuilder:function(p){return [p.highwayL3,p.highwayU3];},
+      isWhitespace:function(p){return !p||!Number.isFinite(p.highwayMid);},
+      defaultOptions:function(){return {};},zOrder:function(){return 'bottom';},
+      renderer:function(){return {draw:function(target,priceConverter){
+        paintMedia(target,function(ctx){
+          [['highwayL3','highwayU3','rgba(84,124,255,0.05)'],['highwayL2','highwayU2','rgba(53,215,230,0.06)'],['highwayL1','highwayU1','rgba(230,210,75,0.07)']].forEach(function(band){
+            var top=items.map(function(p){return px(p.time,p[band[1]],priceConverter);}),bottom=items.map(function(p){return px(p.time,p[band[0]],priceConverter);}).reverse();
+            var poly=top.concat(bottom); if(poly.length<4||poly.some(function(p){return !p;}))return;
+            ctx.beginPath();poly.forEach(function(p,i){if(i===0)ctx.moveTo(p.x,p.y);else ctx.lineTo(p.x,p.y);});ctx.closePath();ctx.fillStyle=band[2];ctx.fill();
+          });
+        });
+      }};}
+    };
+  }
   function makeZoneView() {
     return {
       update: function () { /* zones carried via zoneState */ },
@@ -438,7 +628,7 @@
   var EW_STORE = 'xaudesk-fullview-ewfp-v1';
   var ewState = { data: null, on: false };
   // Prediction wave (fibo next-wave endpoint) is ON by default; can be toggled off.
-  var ewPredictOn = true;
+  var ewPredictOn = false;
   function ewFpGet(tf) {
     try { return (JSON.parse(sessionStorage.getItem(EW_STORE) || '{}') || {})[tf] || null; } catch (e) { return null; }
   }
@@ -744,7 +934,8 @@
       autoSize: true,
       layout: { background: { color: COLORS.bg }, textColor: COLORS.text, attributionLogo: true, fontSize: 11 },
       grid: { vertLines: { color: COLORS.grid }, horzLines: { color: COLORS.grid } },
-      timeScale: { timeVisible: true, secondsVisible: false, rightOffset: 3, barSpacing: 8, minBarSpacing: 0.2, maxBarSpacing: 60 },
+      localization: { timeFormatter: function(t){return new Date(t*1000).toLocaleString('en-GB',{timeZone:'Asia/Kuala_Lumpur',hourCycle:'h23'})+' MYT';} },
+      timeScale: { tickMarkFormatter: function(t){return new Date(t*1000).toLocaleString('en-GB',{timeZone:'Asia/Kuala_Lumpur',day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});}, timeVisible: true, secondsVisible: false, rightOffset: 3, barSpacing: 8, minBarSpacing: 0.2, maxBarSpacing: 60 },
       rightPriceScale: { borderColor: COLORS.grid },
       crosshair: { mode: 1 },
       handleScroll: true,
@@ -774,11 +965,21 @@
     state.overlays.lwmaH10 = ov(COLORS.lwmaH10, 2);
     state.overlays.lwmaL5 = ov(COLORS.lwmaL5);
     state.overlays.lwmaL10 = ov(COLORS.lwmaL10, 2);
+    // Highway center and three symmetric residual bands, on the candle pane.
+    HIGHWAY_KEYS.forEach(function(k,i){
+      var colors=['#f7cf53','#e6d24b','#e6d24b','#35d7e6','#ff596d','#547cff','#547cff'];
+      state.overlays[k]=ov(colors[i], i===0?2:0);
+      state.overlays[k].applyOptions({visible:false,priceLineVisible:false});
+    });
+    ['cloudA','cloudB'].forEach(function(k,i){state.overlays[k]=ov(i?'#f48e9c':'#62dca8',0);state.overlays[k].applyOptions({visible:false,priceLineVisible:false});});
+    SCALP_KEYS.forEach(function(k,i){state.overlays[k]=ov(i===0?'#aeb8cc':i%2?'#d4e84d':'#31df8b',i>=3?2:0);state.overlays[k].applyOptions({visible:false,priceLineVisible:false});});
+    HARMONIC_KEYS.forEach(function(k,i){[k,k+'D'].forEach(function(key){state.overlays[key]=ov(i?'#c05cff':'#f7cf53',key===k?0:2);state.overlays[key].applyOptions({visible:false,priceLineVisible:false,pointMarkersVisible:key!==k});});});
     // NOTE: addCustomSeries is a method on the CHART INSTANCE, not on the global
     // LightweightCharts namespace — gating on `L.addCustomSeries` was always false and
     // silently dropped every custom layer (S/D zones + drawings + SMC). Gate on the
     // instance and guard each layer so one failure never blanks the rest.
     if (typeof state.chart.addCustomSeries === 'function') {
+      try { state.highwayShadeSeries=state.chart.addCustomSeries(makeHighwayShadeView(),{priceScaleId:'right'}); } catch(e){state.highwayShadeSeries=null;}
       try { state.zoneSeries = state.chart.addCustomSeries(makeZoneView(), { priceScaleId: 'right' }); } catch (e) { state.zoneSeries = null; }
       try { state.annoSeries = state.chart.addCustomSeries(makeAnnoView(), { priceScaleId: 'right' }); } catch (e) { state.annoSeries = null; }
       try { state.smcSeries = state.chart.addCustomSeries(makeSmcView(), { priceScaleId: 'right' }); } catch (e) { state.smcSeries = null; }
@@ -800,7 +1001,11 @@
       var c = raw[i];
       var sec = toSec(c.time != null ? c.time : c.t);
       if (sec == null) continue;
-      out.push({ time: sec, open: +c.open, high: +c.high, low: +c.low, close: +c.close, _ms: sec * 1000 });
+      var verified = (c.provenance === 'VERIFIED' || (c.provenance === 'SOURCE_VALIDATED' && ((c.provider === 'DUKASCOPY' && c.feedId === 'dukascopy:xauusd:bid')||(c.provider==='OANDA_V20'&&c.feedId==='oanda:practice:XAU_USD:bid:utc')) && c.priceBasis === 'BID')) && c.symbol === 'XAU/USD' && c.instrumentType === 'SPOT' &&
+        typeof c.provider === 'string' && c.provider && typeof c.feedId === 'string' && c.feedId &&
+        typeof c.priceBasis === 'string' && c.priceBasis;
+      out.push({ time: sec, open: +c.open, high: +c.high, low: +c.low, close: +c.close, _ms: sec * 1000,
+        _highwayClosed: c.closed, _highwayFeed: verified ? JSON.stringify([c.provider,c.feedId,c.priceBasis]) : null });
     }
     var clean = [];
     for (var j = 0; j < out.length; j++) {
@@ -836,16 +1041,24 @@
     return out;
   }
 
+  function refreshPriceMeta(){var meta=document.getElementById('fv-price-meta');if(meta&&window.BBMARuntime&&window.BBMARuntime.chartStatus)meta.textContent=window.BBMARuntime.chartStatus(state.tf);}
   function feed() {
+    refreshPriceMeta();
     var bars = barsFor(state.tf);
     if (!bars.length) {
-      state.container.innerHTML = '<div class="bbx-empty" style="padding:18px">CHART_WAITING · ' + state.tf + ' history loading…</div>';
-      return;
+      state._bars = []; state._zones=[]; zoneState.zones=[]; smcState.data=null; ewState.data=null;
+      if(state.candles)state.candles.setData([]);
+      Object.keys(state.overlays).forEach(function(k){state.overlays[k].setData([]);});
+      [state.zoneSeries,state.smcSeries,state.ewSeries,state.annoSeries,state.rsiLine,state.rsiOver,state.rsiUnder,state.macdHist,state.macdLine,state.macdSig].forEach(function(series){if(series)series.setData([]);});
+      applyHighway(); updateZoneCount(); state.lastKey=null; state.lastFitKey=null;
+      if(!state.chart)state.container.innerHTML='<div class="bbx-empty" style="padding:18px">CHART_WAITING · '+state.tf+' history loading…</div>';
+      flashHint('CHART_WAITING · '+state.tf+' history loading'); return;
     }
     if (!ensureChart()) {
       state.container.innerHTML = '<div class="bbx-empty" style="padding:18px">lightweight-charts unavailable (offline?) — the BBMA tab still has its chart.</div>';
       return;
     }
+    flashHint('');
     computeOverlays(bars);
     state._bars = bars;
     state.candles.setData(bars);
@@ -889,7 +1102,7 @@
       fitForTF(false);
       state.lastFitKey = fitKey;
     }
-    state.lastKey = bars.length + ':' + bars[bars.length - 1].time + ':' + bars[bars.length - 1].close;
+    state.lastKey = runtimeKey(bars);
   }
   function setOverlayPts(key) {
     if (!state.overlays[key]) return;
@@ -928,6 +1141,7 @@
   }
   function applyOverlays() {
     OVERLAY_KEYS.forEach(setOverlayPts);
+    applyHighway();
     setOscillators();
   }
   function updateZoneCount() {
@@ -937,6 +1151,11 @@
       state._zones.forEach(function (z) { if (z.kind === 'SUPPLY') s++; else d++; });
       el.textContent = 'S/D: ' + s + ' supply · ' + d + ' demand (unmitigated)';
     }
+    var highwayEl = document.getElementById('fv-highway-status');
+    if (!highwayEl && el && el.parentNode) {
+      highwayEl=document.createElement('span'); highwayEl.id='fv-highway-status'; el.parentNode.appendChild(highwayEl);
+    }
+    if(highwayEl)highwayEl.textContent=state.highwaySummary;
     var sm = document.getElementById('fv-smc-count');
     if (sm) {
       if (state.ind.smc && smcState.data) {
@@ -962,15 +1181,22 @@
     } else ewEl.textContent = '';
   }
 
+  function runtimeKey(bars) {
+    // Include history revisions and provenance changes, even if the last quote is unchanged.
+    return state.tf + ':' + JSON.stringify(bars.map(function(b){return [b.time,b.open,b.high,b.low,b.close,b._highwayClosed,b._highwayFeed];}));
+  }
+
   // ---- live updates -----------------------------------------------------------------
   function onRuntimeUpdated() {
-    if (!state.chart || !state.container || !state.container.isConnected) return;
+    if(!activeRoute||!state.container||!state.container.isConnected||!state.container.clientWidth)return;
+    refreshPriceMeta();
+    if(!state.chart){if(barsFor(state.tf).length)render();return;}
     var bars = barsFor(state.tf);
-    if (!bars.length) return;
-    var key = bars.length + ':' + bars[bars.length - 1].time + ':' + bars[bars.length - 1].close;
+    if (!bars.length) { feed(); return; }
+    var key = runtimeKey(bars);
     if (key === state.lastKey) return;
     if (state._bars.length && bars[bars.length - 1].time === state._bars[state._bars.length - 1].time &&
-        bars.length === state._bars.length) {
+        bars.length === state._bars.length && bars.slice(0,-1).every(function(b,i){var p=state._bars[i];return b.time===p.time&&b.open===p.open&&b.high===p.high&&b.low===p.low&&b.close===p.close&&b._highwayClosed===p._highwayClosed&&b._highwayFeed===p._highwayFeed;})) {
       computeOverlays(bars);
       state._bars = bars;
       var last = bars[bars.length - 1];
@@ -980,6 +1206,7 @@
           if (Number.isFinite(last[k])) { try { state.overlays[k].update({ time: last.time, value: last[k] }); } catch (e) { } }
         });
       } catch (e) { feed(); }
+      applyHighway();
       state.lastKey = key;
       return;
     }
@@ -1244,14 +1471,14 @@
   // "Ind N" opens a checkbox panel — every indicator toggles on/off individually;
   // any individual change flips the preset select to Custom. "Draw" lists the
   // drawing tools. In fullscreen the same controls move to a floating top bar.
-  var IND_DEFS = [['bb', 'BB(20,2)'], ['lwma', 'LWMA H/L 5/10'], ['ema50', 'EMA50'], ['ema200', 'EMA200'], ['sma20', 'SMA20'], ['vwap', 'VWAP'], ['rsi', 'RSI14'], ['macd', 'MACD'], ['sd', 'S/D zones'], ['smc', 'SMC'], ['ew', 'Elliott Wave']];
+  var IND_DEFS = [['bb', 'BB(20,2)'], ['lwma', 'LWMA H/L 5/10'], ['ema50', 'EMA50'], ['ema200', 'EMA200'], ['sma20', 'SMA20'], ['vwap', 'VWAP'], ['rsi', 'RSI14'], ['macd', 'MACD'], ['sd', 'S/D zones'], ['smc', 'SMC'], ['ew', 'Elliott Wave'], ['highway', 'Highway · regression'], ['highwayCloud','Highway · Cloud 12/61/52'], ['highwayScalp', 'Highway · scalp 41'], ['highwayHarmonicScalp', 'Highway · XABC scalp'], ['highwayHarmonicSwing', 'Highway · XABC swing']];
   var DRAW_DEFS = [['trend', 'Trendline'], ['hline', 'Horizontal line'], ['rect', 'Rectangle'], ['text', 'Text']];
 
   function onIndToggle(key) {
     state.ind[key] = !state.ind[key];
     state.template = ''; // a manual toggle overrides the active preset
     buildToolbar();
-    if (key === 'sd' || key === 'smc' || key === 'ew' || key === 'rsi' || key === 'macd') feed();
+    if (key === 'sd' || key === 'smc' || key === 'ew' || key === 'rsi' || key === 'macd' || key.indexOf('highway')===0) feed();
     else applyOverlays();
   }
   function onToolSelect(tool) {
@@ -1352,7 +1579,7 @@
     wrap.id = 'fv-ind-panel';
     var hd = document.createElement('div');
     hd.className = 'fv-panel-hd';
-    hd.textContent = 'Indicators — tap to switch on/off';
+    hd.textContent = 'Indicators — tap to switch on/off' + (state.highwaySummary ? ' · ' + state.highwaySummary : '');
     wrap.appendChild(hd);
     IND_DEFS.forEach(function (kv) {
       var row = document.createElement('label');
@@ -1464,7 +1691,7 @@
       var row2 = document.createElement('div');
       row2.className = 'fv-row';
       row2.appendChild(makeFitButton());
-      row2.appendChild(makePredictButton());
+      if(state.ind.ew)row2.appendChild(makePredictButton());
       row2.appendChild(makeFsButton());
       if (state.fullscreen) {
         var exitB = document.createElement('button');
@@ -1484,7 +1711,7 @@
       r1.appendChild(makeTFSelect('card-')); r1.appendChild(makePresetSelect('card-'));
       r1.appendChild(makeIndButton()); r1.appendChild(makeDrawButton()); bar.appendChild(r1);
       var r2 = document.createElement('div'); r2.className = 'fv-row';
-      r2.appendChild(makeFitButton()); r2.appendChild(makePredictButton()); r2.appendChild(makeFsButton()); bar.appendChild(r2);
+      r2.appendChild(makeFitButton()); if(state.ind.ew)r2.appendChild(makePredictButton()); r2.appendChild(makeFsButton()); bar.appendChild(r2);
       if (state.indPanel) bar.appendChild(makeIndPanel());
       if (state.drawPanel) bar.appendChild(makeDrawPanel());
     }
@@ -1516,7 +1743,25 @@
   });
 
   // ---- public API + boot ------------------------------------------------------------------
+  function switchChartRoute(route){
+    var next=route==='charts'||route==='highway'?route:null;
+    if(next===activeRoute)return;
+    if(state.fullscreen)exitFullscreen();
+    activeRoute=next;
+    if(!next)return;
+    if(profileRoute!==next){
+      var p=fvSelectProfile(profiles,profileRoute,next,{tf:state.tf,template:state.template,ind:state.ind,predict:ewPredictOn,drawings:state.drawings});
+      profileRoute=next;state.tf=p.tf;state.template=p.template;state.ind=p.ind;state.drawings=p.drawings;ewPredictOn=p.predict;
+      state.tool=null;state.pending=null;state.indPanel=false;state.drawPanel=false;state.lastKey=null;state.lastFitKey=null;
+      loadDrawings();
+    }
+    var title=document.getElementById('fv-chart-title'),desc=document.getElementById('fv-chart-description');
+    if(title)title.textContent=next==='highway'?'Highway Chart · XAU/USD':'BBMA Full Chart · XAU/USD';
+    if(desc)desc.textContent=next==='highway'?'Highway research · verified or source-validated closed spot history · session completeness pending · choose indicators.':'History may be unverified. Pinch to zoom, drag to pan. Choose overlays from Indicators.';
+    setTimeout(function(){if(activeRoute===next)render();},60);
+  }
   function render() {
+    if(!activeRoute)return;
     state.container = document.getElementById('fv-chart');
     if (!state.container) return;
     var sec = state.container.closest('[data-sec]');
@@ -1530,16 +1775,17 @@
 
   function boot() {
     loadDrawings();
-    render();
+    var initial=document.querySelector('#bottomnav button.active');
+    switchChartRoute(initial&&initial.dataset.filter);
     window.addEventListener('bbma-runtime-updated', onRuntimeUpdated);
     window.addEventListener('xau-route-changed', function (e) {
       var r = e.detail && e.detail.route;
-      if (r === 'charts') setTimeout(render, 60);
+      switchChartRoute(r);
     });
     // hash deep-link (worker served as #bbma/#charts)
     try {
-      if (window.location.hash === '#charts') setTimeout(function () {
-        var btn = document.querySelector('[data-filter="charts"]');
+      if (window.location.hash === '#charts' || window.location.hash === '#highway') setTimeout(function () {
+        var btn = document.querySelector(window.location.hash==='#highway'?'[data-filter="highway"]':'[data-filter="charts"]');
         if (btn) btn.click();
       }, 200);
     } catch (e) { }

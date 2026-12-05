@@ -21,7 +21,7 @@
  * v14: 2026-11-12 - Elliott Wave v2.9 read-only overlay (lib/elliott-wave.js) +
  *       BBMA EW enhancer (lib/bbma-ew-enhance.js); both marked volatile; cache bump.
  */
-const CACHE = "xaudesk-v17";
+const CACHE = "xaudesk-v19";
 const VOLATILE = new Set([
   "/",
   "/index.html",
@@ -95,6 +95,7 @@ self.addEventListener("fetch", (e) => {
   }
   if (e.request.method !== "GET" || url.origin !== self.location.origin) return;
 
+  if(url.pathname === "/api/candles"){e.respondWith(fetch(new Request(e.request,{cache:"no-store"})).catch(()=>new Response(JSON.stringify({ok:false,error:"offline"}),{status:503,headers:{"Content-Type":"application/json"}})));return;}
   const isVolatile = VOLATILE.has(url.pathname);
   const request = isVolatile ? new Request(e.request, { cache: "no-store" }) : e.request;
 

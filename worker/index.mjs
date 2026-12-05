@@ -1,6 +1,8 @@
+import Contract from "../lib/spot-candle-contract.cjs";
+import {getOandaCandles} from "../lib/oanda-candle-feed.mjs";
 const RAW_BASE = "https://raw.githubusercontent.com/mohd012z/News_ifxhelper/main/";
 const FF_WEEK = "https://nfs.faireconomy.media/ff_calendar_thisweek.json";
-const WORKER_VERSION = "2026-11-12-fullview-v17";
+const WORKER_VERSION = "2026-12-05-candles-v19";
 const YAHOO_BASE = "https://query1.finance.yahoo.com/v8/finance/chart/";
 const YAHOO_UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36";
 
@@ -200,137 +202,24 @@ async function liveCalendar() {
 // the GitHub/jsDelivr CDN proxy = no rate limits, no 429s, ~200ms.
 // Fallback: live keyless Yahoo v8 GC=F (rate-limited; last-ditch only).
 // The app's live-tick merge completes the freshest bar on top of either source.
-const TF_LIMIT = { M5: 240, M15: 240, M30: 240, H1: 240, H4: 240, D1: 240, W1: 240, MN1: 240 };
-const TF_YAHOO = {
-  M5: { interval: "5m", range: "1mo", baseMs: 300000, limit: 240 },
-  M15: { interval: "15m", range: "2mo", baseMs: 900000, limit: 240 },
-  M30: { interval: "30m", range: "3mo", baseMs: 1800000, limit: 240 },
-  H1: { interval: "60m", range: "1y", baseMs: 3600000, limit: 240 },
-  H4: { interval: "60m", range: "2y", fallbackRange: "1y", baseMs: 14400000, limit: 240, aggregate: true },
-  D1: { interval: "60m", range: "2y", fallbackRange: "1y", baseMs: 86400000, limit: 240, aggregate: true },
-  W1: { interval: "60m", range: "2y", fallbackRange: "1y", baseMs: 604800000, limit: 240, aggregate: true },
-  MN1: { interval: "1mo", range: "10y", baseMs: 2592000000, limit: 240 }
-};
-
-function aggregateBars(bars, baseMs, limit) {
-  const out = [];
-  for (const b of bars) {
-    const bucket = Math.floor(b.t / baseMs) * baseMs;
-    const last = out[out.length - 1];
-    if (last && last.t === bucket) {
-      if (b.h > last.h) last.h = b.h;
-      if (b.l < last.l) last.l = b.l;
-      last.c = b.c;
-    } else {
-      out.push({ t: bucket, o: b.o, h: b.h, l: b.l, c: b.c });
-    }
-  }
-  // The in-progress bucket is kept (the app's own live-tick merge completes it),
-  // but everything older than the window is trimmed.
-  return out.slice(-limit);
-}
-
-function candlePayload(tf, bars, source, generatedAt, lastPrice) {
-  const last = bars[bars.length - 1];
-  return {
-    ok: true, tf,
-    symbol: "XAU/USD", label: "Dukascopy spot (XAU/USD)",
-    fetchedAt: new Date().toISOString(),
-    generatedAt: generatedAt || null,
-    source,
-    lastPrice: lastPrice != null ? lastPrice : last.c,
-    lastBarTime: last.t,
-    bars
-  };
-}
-
-async function candlesRoute(url) {
-  const tf = url.searchParams.get("tf") || "H1";
-  const limit = TF_LIMIT[tf];
-  const cfg = TF_YAHOO[tf];
-  const jsonHead = {
-    "Content-Type": "application/json; charset=utf-8",
-    "Access-Control-Allow-Origin": "*",
-    "X-Content-Type-Options": "nosniff",
-    "Cache-Control": "public, max-age=60, s-maxage=120, stale-while-revalidate=300"
-  };
-  if (!limit || !cfg) {
-    return new Response(JSON.stringify({ error: "unknown tf", ok: false }), { status: 400, headers: jsonHead });
-  }
-
-  // 1) Primary: CDN-hosted Dukascopy snapshot (build-candles.js, 30-min cadence).
-  const snapResp = await fetchRaw("candles-auto.json");
-  if (snapResp.ok) {
-    try {
-      const snap = await snapResp.json();
-      const bars = snap && snap.bars && snap.bars[tf];
-      if (Array.isArray(bars) && bars.length) {
-        return new Response(JSON.stringify(candlePayload(
-          tf, bars.slice(-limit),
-          (snap.source || "candles-auto.json (dukascopy)") + " @ " + (snap.generatedAt || "?"),
-          snap.generatedAt
-        )), { status: 200, headers: jsonHead });
-      }
-    } catch (e) { /* malformed snapshot -> yahoo fallback */ }
-  }
-
-  // 2) Fallback: live keyless Yahoo (rate-limited; one 422 range-shrink + one
-  //    429 retry, then 502 with the reason for observability).
-  let upstream;
-  let range = cfg.range;
-  try {
-    for (let attempt = 0; attempt < 3; attempt++) {
-      upstream = await fetch(`${YAHOO_BASE}GC=F?interval=${cfg.interval}&range=${range}`, {
-        cache: "no-store",
-        headers: { "User-Agent": YAHOO_UA, "Accept": "application/json" }
-      });
-      if (upstream.status === 422 && cfg.fallbackRange && range !== cfg.fallbackRange) {
-        range = cfg.fallbackRange; // >10k-bar response cap
-        continue;
-      }
-      if (upstream.status === 429) {
-        await new Promise((r) => setTimeout(r, 400));
-        continue;
-      }
-      break;
-    }
-  } catch (e) {
-    upstream = null;
-  }
-  let doc = null;
-  if (upstream && upstream.ok) {
-    try { doc = await upstream.json(); } catch (e) { doc = null; }
-    if (!doc || !doc.chart || !doc.chart.result || !doc.chart.result[0] ||
-        !Array.isArray(doc.chart.result[0].timestamp) || doc.chart.error) doc = null;
-  }
-  if (!doc) {
-    const st = upstream ? upstream.status : 0;
-    return new Response(JSON.stringify({ error: "no snapshot + yahoo " + st, ok: false }), { status: 502, headers: jsonHead });
-  }
-  const res = doc.chart.result[0];
-  const q = res.indicators && res.indicators.quote && res.indicators.quote[0];
-  if (!q) return new Response(JSON.stringify({ error: "no quote", ok: false }), { status: 502, headers: jsonHead });
-  const raw = [];
-  for (let i = 0; i < res.timestamp.length; i++) {
-    const o = q.open[i], h = q.high[i], l = q.low[i], c = q.close[i];
-    if (o == null || h == null || l == null || c == null) continue;
-    raw.push({ t: res.timestamp[i] * 1000, o: +o, h: +h, l: +l, c: +c });
-  }
-  const bars = cfg.aggregate ? aggregateBars(raw, cfg.baseMs, cfg.limit) : raw.slice(-cfg.limit);
-  if (!bars.length) {
-    return new Response(JSON.stringify({ error: "no bars", ok: false }), { status: 502, headers: jsonHead });
-  }
-  const last = bars[bars.length - 1];
-  return new Response(JSON.stringify(candlePayload(
-    tf, bars,
-    "yahoo GC=F (futures proxy) @ " + new Date().toISOString(),
-    null,
-    res.meta ? res.meta.regularMarketPrice : last.c
-  )), { status: 200, headers: jsonHead });
+const TF_LIMIT = { M5: 300, M1: 300, M15: 240, M30: 240, H1: 240, H4: 240, D1: 240, W1: 240, MN1: 240 };
+async function candlesRoute(url,env) {
+ const tf=url.searchParams.get('tf')||'H1';
+ const headers={'Content-Type':'application/json; charset=utf-8','Access-Control-Allow-Origin':'*','X-Content-Type-Options':'nosniff','Cache-Control':'no-store'};
+ const reply=(body,status)=>new Response(JSON.stringify(body),{status,headers});
+ if(!Object.hasOwn(TF_LIMIT,tf))return reply({ok:false,error:'unknown tf'},400);
+ if(env?.HELIX_CANDLE_PROVIDER==="oanda-practice"){
+  try{return reply(await getOandaCandles(tf,env),200);}catch(e){return reply({ok:false,error:String(e.message)},503);}
+ }
+ if(env?.HELIX_CANDLE_PROVIDER && env.HELIX_CANDLE_PROVIDER!=="dukascopy")return reply({ok:false,error:"UNKNOWN_PROVIDER_MODE"},503);
+ try{const r=await fetchRaw('candles-auto.json');if(!r.ok)throw Error('snapshot unavailable');
+ const d=await r.json(),v=Contract.validate(d,tf,Date.now()),bars=v.rows.slice(-TF_LIMIT[tf]);
+ return reply({ok:true,tf,symbol:'XAU/USD',schemaVersion:3,provider:'DUKASCOPY',feedId:d.feedId,priceBasis:'BID',instrumentType:'SPOT',source:d.source+' @ '+d.frameFetchedAt[tf],generatedAt:d.frameFetchedAt[tf],fetchedAt:new Date().toISOString(),lastBarTime:bars.at(-1).t,lastPrice:bars.at(-1).c,frameError:d.frameErrors?.[tf]||null,sessionCompleteness:'UNVERIFIED',bars},200);
+ }catch(e){return reply({ok:false,error:'validated spot snapshot unavailable'},503);}
 }
 
 export default {
-  async fetch(request) {
+  async fetch(request,env) {
     const url = new URL(request.url);
 
     if (request.method === "OPTIONS") {
@@ -351,7 +240,7 @@ export default {
 
     if (url.pathname === "/api/ff-calendar") return liveCalendar();
 
-    if (url.pathname === "/api/candles") return candlesRoute(url);
+    if (url.pathname === "/api/candles") return candlesRoute(url,env);
 
     if (url.pathname === "/api/health") {
       return new Response(JSON.stringify({

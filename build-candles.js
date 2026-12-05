@@ -19,7 +19,8 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
-const { getHistoricalRates } = require('dukascopy-node');
+const Contract = require('./lib/spot-candle-contract.cjs');
+const { getHistoricalRates, getRealTimeRates } = require('dukascopy-node');
 
 const OUT = path.join(__dirname, 'candles-auto.json');
 const INSTRUMENT = 'xauusd';
@@ -27,7 +28,8 @@ const INSTRUMENT = 'xauusd';
 // Per-TF windows sized for 240 bars + headroom (gold trades ~23h/day, so
 // calendar days > needed bars; 2y W1 ≈ 105 bars ≈ a decade of MN1 needs its own).
 const RANGES = {
-  M5: { tf: 'm5', fromDays: 3, limit: 240 },
+  M1: { tf: 'm1', fromDays: 7, limit: 300 },
+  M5: { tf: 'm5', fromDays: 7, limit: 300 },
   M15: { tf: 'm15', fromDays: 8, limit: 240 },
   M30: { tf: 'm30', fromDays: 14, limit: 240 },
   H1: { tf: 'h1', fromDays: 13, limit: 240 },
@@ -45,77 +47,7 @@ function isoToday() {
   return new Date(Date.now() + 3600000).toISOString().slice(0, 10); // +1h: `to` is exclusive
 }
 
-// Yahoo (GC=F) backfill config — same mapping the worker uses for its /api/candles
-// fallback, so history stays one instrument (gold).
-const YAHOO_BASE = "https://query1.finance.yahoo.com/v8/finance/chart/";
-const YAHOO_UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36";
-const TF_YAHOO = {
-  M5: { interval: "5m", range: "1mo", baseMs: 300000 },
-  M15: { interval: "15m", range: "2mo", baseMs: 900000 },
-  M30: { interval: "30m", range: "3mo", baseMs: 1800000 },
-  H1: { interval: "60m", range: "1mo", baseMs: 3600000 },
-  H4: { interval: "60m", range: "3mo", baseMs: 14400000, aggregate: true },
-  D1: { interval: "60m", range: "6mo", baseMs: 86400000, aggregate: true },
-  W1: { interval: "60m", range: "2y", baseMs: 604800000, aggregate: true },
-  MN1: { interval: "1mo", range: "2y", baseMs: 2592000000 }
-};
-
-function aggregateBars(bars, baseMs) {
-  const out = [];
-  for (const b of bars) {
-    const bucket = Math.floor(b.t / baseMs) * baseMs;
-    const last = out[out.length - 1];
-    if (last && last.t === bucket) {
-      if (b.h > last.h) last.h = b.h;
-      if (b.l < last.l) last.l = b.l;
-      last.c = b.c;
-    } else {
-      out.push({ t: bucket, o: b.o, h: b.h, l: b.l, c: b.c });
-    }
-  }
-  return out;
-}
-
-async function fetchYahooBars(tfKey) {
-  const cfg = TF_YAHOO[tfKey];
-  if (!cfg) return [];
-  // Best-effort: Yahoo free tier is 8 credits/min per IP and can 429 hard. Try
-  // both query hosts, short backoff, and FAIL FAST (keep the Dukascopy bars) -
-  // a 429 here is not an error, the next 30-min poller cycle has fresh budget.
-  const hosts = ["https://query1.finance.yahoo.com", "https://query2.finance.yahoo.com"];
-  let upstream = null;
-  try {
-    for (let attempt = 0; attempt < 3; attempt++) {
-      const host = hosts[attempt % hosts.length];
-      upstream = await fetch(`${host}/v8/finance/chart/GC=F?interval=${cfg.interval}&range=${cfg.range}`, {
-        cache: "no-store",
-        headers: { "User-Agent": YAHOO_UA, "Accept": "application/json" }
-      });
-      if (upstream.status === 429) { await new Promise((r) => setTimeout(r, 3000)); continue; }
-      break;
-    }
-  } catch (e) { return []; }
-  if (!upstream || !upstream.ok) return [];
-  let doc = null;
-  try { doc = await upstream.json(); } catch (e) { return []; }
-  const res = doc && doc.chart && doc.chart.result && doc.chart.result[0];
-  if (!res || !res.timestamp) return [];
-  const q = (res.indicators && res.indicators.quote && res.indicators.quote[0]) || {};
-  const raw = res.timestamp.map((t, i) => ({
-    t: t * 1000, o: q.open[i], h: q.high[i], l: q.low[i], c: q.close[i]
-  })).filter((b) => b.o != null && b.h != null && b.l != null && b.c != null);
-  // GC=F bars are aligned to COMEX session times, NOT UTC buckets (the worker
-  // rebuckets on the client for the same reason). Aggregate to canonical UTC
-  // buckets so the result splices into the Dukascopy UTC-aligned series.
-  return aggregateBars(raw, cfg.baseMs);
-}
-
-/* Dukascopy's feed can lag (observed ~6h: newest H1 bar = previous evening's
- * reopen while gold trades ~70 higher). When that happens the chart shows a
- * time gap and the "previous completed candle" pivot anchors go stale. Backfill
- * the gap with Yahoo GC=F bars (same instrument, futures — consistent with the
- * worker's existing Yahoo fallback): drop the still-forming Yahoo bucket and
- * append only bars STRICTLY NEWER than the Dukascopy last bar. */
+// Do not splice futures candles into spot history. Source gaps remain explicit.
 // ISO-8601 week bucketing (weeks start Monday 00:00 UTC) — same boundaries
 // TradingView uses for its W1 chart.
 function isoWeekStartMs(ms) {
@@ -141,10 +73,27 @@ function resampleWeekly(bars) {
   return out;
 }
 
+// SPOT_MERGE_START
+function mergeProviderBars(history,recent,now,period){
+ const all=new Map();
+ for(const list of [history,recent]){
+  let prior=-Infinity;
+  for(const v of list){
+   if(!v||![v.t,v.o,v.h,v.l,v.c].every(Number.isFinite)||v.t<=prior||v.t>now||v.t%period!==0||v.l<=0||v.h<v.l||v.o<v.l||v.o>v.h||v.c<v.l||v.c>v.h)throw Error('INVALID_PROVIDER_BAR');
+   prior=v.t;all.set(v.t,v);
+  }
+ }
+ const sorted=Array.from(all.values()).sort((x,y)=>x.t-y.t);
+ // A later provider candle must exist to infer closure conservatively; never
+ // turn the newest potentially forming candle into a closed signal.
+ return sorted.map((v,i)=>({...v,closed:i<sorted.length-1&&v.t+period<=now}));
+}
+// SPOT_MERGE_END
+const INTRADAY_MS={m1:60000,m5:300000,m15:900000,m30:1800000,h1:3600000,h4:14400000};
 async function fetchTf(tf, fromDays, limit, resample) {
   const rows = await getHistoricalRates({
     instrument: INSTRUMENT,
-    dates: { from: isoDaysAgo(fromDays), to: isoToday() },
+    dates: { from: isoDaysAgo(fromDays), to: new Date() },
     timeframe: tf,
     priceType: 'bid',
     format: 'array',
@@ -152,7 +101,7 @@ async function fetchTf(tf, fromDays, limit, resample) {
     pauseBetweenBatchesMs: 500,
     retryCount: 4,
     pauseBetweenRetriesMs: 1000,
-    failAfterRetryCount: false
+    failAfterRetryCount: true
   });
   // dukascopy-node candles: [timeMs, open, high, low, close, volume]
   const bars = rows
@@ -167,72 +116,60 @@ async function fetchTf(tf, fromDays, limit, resample) {
     if (last && b.t <= last.t) continue;
     out.push(b);
   }
+  if(INTRADAY_MS[tf]&&!resample){
+    let recent=[];
+    if(typeof getRealTimeRates==='function'){
+      try{const tail=await getRealTimeRates({instrument:INSTRUMENT,timeframe:tf,priceType:'bid',format:'array',last:12});
+        if(!Array.isArray(tail))throw Error('INVALID_RECENT_ROWS');
+        recent=tail.map(r=>({t:r[0],o:r[1],h:r[2],l:r[3],c:r[4]}));
+      }catch(e){console.warn(tf+': recent provider fetch unavailable; historical only');}
+    }
+    try{return mergeProviderBars(out,recent,Date.now(),INTRADAY_MS[tf]).slice(-limit);}
+    catch(e){if(!recent.length)throw e;console.warn(tf+': invalid recent rows; retaining validated historical response');return mergeProviderBars(out,[],Date.now(),INTRADAY_MS[tf]).slice(-limit);}
+  }
   const res = resample ? resampleWeekly(out) : out;
-  return res.slice(-limit);
+  const frame=resample?'W1':tf.toUpperCase();
+  return Contract.merge(frame,[],res,Date.now()).slice(-limit);
 }
 
 (async () => {
   const started = Date.now();
   const bars = {};
   let failures = 0;
-  const backfills = [];
+  const frameFetchedAt={},frameErrors={};
+  let previous={};try{previous=JSON.parse(fs.readFileSync(OUT,'utf8'));}catch{}
   for (const [key, cfg] of Object.entries(RANGES)) {
     try {
       const got = await fetchTf(cfg.tf, cfg.fromDays, cfg.limit, cfg.resample);
-      if (!got.length) throw new Error('empty response');
-      bars[key] = got;
+      const now=Date.now();
+      const rows=Contract.merge(key,[],got,now);
+      if(rows.filter(b=>b.closed).length<Contract.PERIOD[key]+1)throw Error('insufficient closed history');
+      bars[key] = rows;
+      frameFetchedAt[key]=new Date(now).toISOString();
       console.log(`${key}: ${got.length} bars (last close ${got[got.length - 1].c})`);
-      // Only backfill intraday TFs (Dukascopy lag matters on M5..H4; D1/W1/MN1
-      // are full-period bars where the newest is always the forming one and the
-      // pivot logic already skips it).
-      if (["M5", "M15", "M30", "H1", "H4"].includes(key)) {
-        const lastDuk = got[got.length - 1];
-        const cfgY = TF_YAHOO[key];
-        const limit = cfg.limit;
-        backfills.push((async () => {
-          const yb = await fetchYahooBars(key);
-          if (!yb.length) return got;
-          const now = Date.now();
-          const out = got.slice();
-          for (const b of yb) {
-            if (b.t <= lastDuk.t) continue;       // only fill the gap
-            if (b.t + cfgY.baseMs > now) break;   // skip still-forming bucket
-            out.push(b);
-          }
-          const gained = out.length - got.length;
-          if (gained > 0) console.log(`${key}: +${gained} Yahoo GC=F bars backfilled the Dukascopy lag (newest ${new Date(out[out.length - 1].t).toISOString()})`);
-          return out.slice(-limit);
-        })().then((r) => ({ key, bars: r }), () => ({ key, bars: got })));
-      }
     } catch (e) {
       failures++;
+      frameErrors[key]=String(e.message);
+      try{const prior=Contract.validate(previous,key,Date.now());bars[key]=prior.rows;frameFetchedAt[key]=previous.frameFetchedAt[key];}catch{}
       console.error(`${key}: FAILED — ${e.message}`);
     }
   }
-  await Promise.all(backfills.map(async (p) => {
-    const r = await p;
-    bars[r.key] = r.bars;
-  }));
-  if (Object.keys(bars).length === 0) {
+  if (failures===Object.keys(RANGES).length) {
     console.error('all TFs failed; keeping the previous snapshot');
     process.exit(1);
   }
-  // Keep the previous snapshot's bars for any TF that failed this run (the
-  // route must never return a half-empty object on a partial outage).
-  let prev = {};
-  try { prev = JSON.parse(fs.readFileSync(OUT, 'utf8')); } catch (e) { /* first run */ }
-  if (prev && prev.bars) {
-    for (const k of Object.keys(prev.bars)) {
-      if (!bars[k] && Array.isArray(prev.bars[k]) && prev.bars[k].length) bars[k] = prev.bars[k];
-    }
-  }
+  // Failed TFs remain absent; old mixed-source snapshots are never relabelled.
   const doc = {
     generatedAt: new Date().toISOString(),
-    source: 'dukascopy xauusd (bid, spot) + yahoo GC=F backfill',
+    source: 'dukascopy xauusd (bid, spot)',
+    schemaVersion: 3,
+    provider: 'DUKASCOPY', feedId: 'dukascopy:xauusd:bid', priceBasis: 'BID', instrumentType: 'SPOT',
     instrument: INSTRUMENT,
-    note: 'Real OHLC for the BBMA chart. History = Dukascopy SPOT; the recent Dukascopy lag (when it lags) is backfilled with Yahoo GC=F so the current candle and previous-candle pivots stay current.',
-    bars
+    note: 'Spot-only; intraday native bars include conservative closed flags; latest available provider candle may be partial or delayed. Session gap completeness not certified.',
+    frameFetchedAt, frameErrors, bars
   };
-  fs.writeFileSync(OUT, JSON.stringify(doc));
+  fs.writeFileSync(OUT+'.tmp', JSON.stringify(doc));
+  fs.renameSync(OUT+'.tmp',OUT);
+  if(failures)process.exitCode=2;
   console.log(`candles-auto.json written: ${Object.keys(bars).length} TFs, ${fs.statSync(OUT).size} bytes, ${((Date.now() - started) / 1000).toFixed(1)}s, ${failures} failures`);
 })().catch((e) => { console.error('build-candles fatal:', e); process.exit(1); });

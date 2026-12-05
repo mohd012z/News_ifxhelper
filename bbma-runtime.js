@@ -7,8 +7,9 @@
  * Live ticks always merge on top via ingest() regardless of history source.
  */
 (function(){'use strict';
-var TFS={M5:300000,M15:900000,M30:1800000,H1:3600000,H4:14400000,D1:86400000,W1:604800000,MN1:2592000000};
-var frames={},lastPrice=null,lastAt=null,max=240,realTfs={};
+var TFS={M1:60000,M5:300000,M15:900000,M30:1800000,H1:3600000,H4:14400000,D1:86400000,W1:604800000,MN1:2592000000};
+var selectedCandleFeed=null;
+var frames={},lastPrice=null,lastAt=null,max=300,realTfs={},historyMeta={},historyPending={},quoteSource=null;
 
 function bucket(t,ms){return Math.floor(t/ms)*ms;}
 
@@ -68,32 +69,62 @@ function yahooDirect(tf){
     })
     .catch(function(){return null;});
 }
-function workerCandles(tf){
-  // Only meaningful when served from the CF worker (same-origin /api/candles).
-  try{
-    if(!/workers\.dev$/.test(location.hostname))return Promise.resolve(null);
-  }catch(e){}
-  return fetchWithTimeout(location.origin+'/api/candles?tf='+tf,9000)
-    .then(function(r){return r.ok?r.json():null;})
-    .then(function(doc){return doc&&doc.ok?doc.bars:null;})
-    .catch(function(){return null;})
-    .then(function(bars){
-      if(bars)return bars;
-      // Pages fallback: public CORS passthrough to the same Yahoo v8 source.
-      return yahooDirect(tf).then(function(db){
-        if(!db)return null;
-        // The direct source may not be aligned to the app's UTC buckets
-        // (H4/D1/W1), so re-bucket on the client to the canonical base.
-        return (tf==='H4'||tf==='W1')?rebucket(db,TFS[tf]):db.slice(-max);
-      });
-    });
+// LIVE_CONTRACT_START
+function normalizeHistory(tf,doc,now) {
+  if(!doc||doc.ok!==true||doc.tf!==tf||!Array.isArray(doc.bars)||!doc.bars.length)return null;
+  var rows=[],prior=-Infinity;
+  var fixed={M1:60000,M5:300000,M15:900000,M30:1800000,H1:3600000,H4:14400000,D1:86400000};
+  function bound(t){var d=new Date(t),day=86400000;if(tf==='MN1')return [Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),1),Date.UTC(d.getUTCFullYear(),d.getUTCMonth()+1,1)];if(tf==='W1'){var s=Math.floor(t/day)*day-(d.getUTCDay()+6)%7*day;return [s,s+7*day];}var p=fixed[tf];return p?[Math.floor(t/p)*p,Math.floor(t/p)*p+p]:[NaN,NaN];}
+  var ms=!!fixed[tf]||tf==='W1'||tf==='MN1';
+  var known=(doc.provider==='DUKASCOPY'&&doc.feedId==='dukascopy:xauusd:bid'&&String(doc.source).startsWith('dukascopy xauusd (bid, spot) @ '))||(doc.provider==='OANDA_V20'&&doc.feedId==='oanda:practice:XAU_USD:bid:utc'&&String(doc.source).startsWith('oanda practice XAU_USD (bid, UTC) @ '));
+  var native=!!ms&&doc.schemaVersion===3&&doc.symbol==='XAU/USD'&&known&&doc.priceBasis==='BID'&&doc.instrumentType==='SPOT'&&Number.isFinite(Date.parse(doc.generatedAt))&&Date.parse(doc.generatedAt)<=now;
+  for(var i=0;i<doc.bars.length;i++){
+    var b=doc.bars[i];
+    if(!b||![b.t,b.o,b.h,b.l,b.c].every(Number.isFinite)||b.t<=prior||b.t>now||b.l<=0||b.h<b.l||b.o<b.l||b.o>b.h||b.c<b.l||b.c>b.h)return null;
+    prior=b.t;
+    var attested=native&&bound(b.t)[0]===b.t&&typeof b.closed==='boolean'&&b.t<=Date.parse(doc.generatedAt)&&b.closed===(i<doc.bars.length-1&&bound(b.t)[1]<=Date.parse(doc.generatedAt));
+    rows.push({_b:b.t,time:new Date(b.t).toISOString(),open:b.o,high:b.h,low:b.l,close:b.c,source:attested?doc.provider+'_SOURCE_VALIDATED':'UNVERIFIED_HISTORY',provenance:attested?'SOURCE_VALIDATED':'UNVERIFIED',symbol:attested?'XAU/USD':String(doc.symbol||'UNKNOWN'),instrumentType:attested?'SPOT':null,provider:attested?doc.provider:null,feedId:attested?doc.feedId:null,priceBasis:attested?'BID':null,closed:attested?b.closed:null});
+  }
+  return {rows:rows.slice(-300),source:String(doc.source||'unknown'),symbol:String(doc.symbol||'UNKNOWN'),lastBarTime:prior,sourceValidated:rows.every(function(b){return b.provenance==='SOURCE_VALIDATED';})};
 }
-function loadRealHistory(){
-  Object.keys(TFS).forEach(function(tf){
-    workerCandles(tf).then(function(bars){
-      if(seedFromReal(tf,bars)){try{publish();}catch(e){}}
-    }).catch(function(){});
-  });
+function quoteStatus(price,at,source,now){
+  var age=now-Date.parse(at);
+  if(!Number.isFinite(price)||price<=0||!Number.isFinite(age)||age<0)return 'Quote unavailable';
+  return 'Indicative '+price.toFixed(2)+' USD · '+(age<=60000?'RECENT':'STALE')+' · '+source+' · '+new Date(at).toISOString();
+}
+// LIVE_CONTRACT_END
+function chartStatus(tf){
+  var now=Date.now(),q=quoteStatus(lastPrice,lastAt,quoteSource,now),m=historyMeta[tf];
+  var age=m?Math.max(0,now-m.lastBarTime):null;
+  var timing=m?(age>2*TFS[tf]?'DELAYED / SESSION CLOSED':'LATEST BAR AVAILABLE'):'UNAVAILABLE';
+  return q+' | '+tf+' OHLC: '+(m?m.symbol+' · '+m.source+' · last bar '+new Date(m.lastBarTime).toLocaleString('en-GB',{timeZone:'Asia/Kuala_Lumpur',hourCycle:'h23'})+' MYT'+' · '+timing+' · '+(m.error?'REFRESH FAILED · ':'')+(m.sourceValidated?'SOURCE VALIDATED · session completeness pending':'UNVERIFIED'):'unavailable');
+}
+function workerCandles(tf){
+  var base=(location.protocol==='https:'&&(location.hostname==='ifxhelper.trade'||location.hostname.endsWith('.workers.dev')))?location.origin:'https://gentle-violet-4a79.ifxhelper.workers.dev';
+  return fetchWithTimeout(base+'/api/candles?tf='+encodeURIComponent(tf),9000)
+    .then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});
+}
+function refreshHistory(tf){
+  if(historyPending[tf])return Promise.resolve(false);
+  historyPending[tf]=true;
+  return workerCandles(tf).then(function(doc){
+    var n=normalizeHistory(tf,doc,Date.now());
+    if(!n||!n.sourceValidated){if(historyMeta[tf])historyMeta[tf].error=true;publish();return false;}
+    if(selectedCandleFeed&&selectedCandleFeed!==doc.feedId){Object.keys(historyMeta).forEach(function(k){historyMeta[k].error=true;});publish();return false;} // Reload required to change feed; no cross-provider MTF.
+    selectedCandleFeed=doc.feedId;
+    var prior=historyMeta[tf];
+    if(prior&&n.lastBarTime<prior.lastBarTime){prior.error=true;publish();return false;}
+    frames[tf]=n.rows;historyMeta[tf]={source:n.source,symbol:n.symbol,lastBarTime:n.lastBarTime,sourceValidated:n.sourceValidated,error:!!doc.frameError};realTfs[tf]=true;
+    publish();return true;
+  }).finally(function(){historyPending[tf]=false;});
+}
+function loadRealHistory(){return Promise.all(Object.keys(TFS).map(refreshHistory));}
+function refreshActiveHistory(){
+  if(document.hidden)return;
+  var nav=document.querySelector('#bottomnav button.active'),route=nav&&nav.dataset.filter;
+  var tf=route==='bbma'?(document.querySelector('#bbma-tfs .on')||{}).dataset: null;
+  tf=route==='bbma'?(tf&&tf.tf):((route==='charts'||route==='highway')&&window.BBMAFullView?window.BBMAFullView.tf:null);
+  if(tf&&TFS[tf])refreshHistory(tf);
 }
 
 function add(tf,p,t){
@@ -185,7 +216,7 @@ function publish(){
     event:{name:'Awaiting verified calendar',actual:'Unavailable'}
   };
 
-  Object.keys(frames).forEach(function(tf){out.frames[tf]=classify([]);});
+  Object.keys(frames).forEach(function(tf){var meta=historyMeta[tf],now=Date.now();var recent=meta&&meta.sourceValidated&&!meta.error&&now-meta.lastBarTime<=Math.max(TFS[tf]*2,3600000);var closed=recent?frames[tf].filter(function(b){return b.closed===true&&b.provenance==='SOURCE_VALIDATED';}):[];out.frames[tf]=classify(closed);out.frames[tf].quality=recent?'SOURCE_VALIDATED':'STALE_OR_UNAVAILABLE';});
   out.mtf=out.frames;
   out.timeframes=out.frames;
   window.BBMA_RUNTIME=out;
@@ -193,33 +224,39 @@ function publish(){
   try{window.dispatchEvent(new CustomEvent('bbma-runtime-updated',{detail:out}));document.dispatchEvent(new CustomEvent('bbma-runtime-updated',{detail:out}));}catch(e){}
 }
 
-function ingest(p,at){
+function ingest(p,at,source){
   p=Number(p);
   if(!isFinite(p)||p<=0)return;
   var t=at?new Date(at).getTime():NaN;
   if(!isFinite(t)||t>Date.now()|| (lastAt&&t<Date.parse(lastAt)))return;
   lastPrice=p;
   lastAt=new Date(t).toISOString();
+  quoteSource=source||'unverified quote event';
   // Quote-only until instrument and candle provenance are verified.
   publish();
 }
 
-window.BBMARuntime={ingest:ingest,snapshot:function(){return window.BBMA_RUNTIME||null;},frames:frames,loadRealHistory:loadRealHistory,realTfs:realTfs,seedReal:function(tf,bars){var ok=seedFromReal(tf,bars);if(ok){try{publish();}catch(e){}}return ok;}};
-window.addEventListener('xau-live-tick',function(e){var d=e.detail||{};ingest(d.price,d.at);});
+window.BBMARuntime={ingest:ingest,snapshot:function(){return window.BBMA_RUNTIME||null;},frames:frames,loadRealHistory:loadRealHistory,refreshHistory:refreshHistory,chartStatus:chartStatus,realTfs:realTfs,seedReal:function(tf,bars){var ok=seedFromReal(tf,bars);if(ok){try{publish();}catch(e){}}return ok;}};
+window.addEventListener('xau-live-tick',function(e){var d=e.detail||{};if(d.symbol==='XAU/USD'||d.symbol==='XAUUSD'||d.symbol==='XAU')ingest(d.price,d.at,'unverified quote event');});
 
-/* Key-free quote polling; no overlapping requests or synthetic timestamps. */
+/* Key-free quote polling; provider updates every 30 seconds. */
 var quotePending=false;
-setInterval(function(){
+function pollQuote(){
   if(quotePending || document.hidden)return;
   quotePending=true;
   fetchWithTimeout('https://api.gold-api.com/price/XAU',4000)
     .then(function(r){return r.ok?r.json():null;})
-    .then(function(j){if(j)ingest(j.price,j.updatedAt);})
+    .then(function(j){if(j&&(j.symbol==='XAU'||j.symbol==='XAUUSD'||j.symbol==='XAU/USD'))ingest(j.price,j.updatedAt,'Gold API');})
     .catch(function(){})
     .finally(function(){quotePending=false;});
-},5000);
+}
+setInterval(pollQuote,30000);
+pollQuote();
 
 publish();
 // Pull real OHLC history for every TF (async; each arrival re-publishes).
 try{loadRealHistory();}catch(e){}
+setInterval(refreshActiveHistory,60000);
+window.addEventListener('xau-route-changed',function(){setTimeout(refreshActiveHistory,100);});
+document.addEventListener('visibilitychange',function(){if(!document.hidden)refreshActiveHistory();});
 })();

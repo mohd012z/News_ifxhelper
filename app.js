@@ -2169,7 +2169,8 @@
     $$("[data-sec]").forEach(function (sec) {
       var tags = (sec.getAttribute("data-sec") || "").split(/\s+/);
       /* "all" marks a pinned section (e.g. the hero) that stays visible under every view */
-      var show = tags.indexOf("all") > -1 || tags.indexOf(f) > -1;
+      var chartOnly = f === "charts" || f === "highway";
+      var show = (!chartOnly && tags.indexOf("all") > -1) || tags.indexOf(f) > -1;
       sec.classList.toggle("hidden", !show);
       sec.style.display = show ? "" : "none";
     });

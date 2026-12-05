@@ -14,8 +14,8 @@ assert(data.includes('No provider API keys embedded in public client assets'),'c
 assert(!/wss:\/\/ws\.twelvedata\.com\/v1\/quotes\/price\?apikey=[A-Za-z0-9_-]+/.test(data+app+live),'literal Twelve Data websocket credential must not appear in client files');
 
 const runtime=fs.readFileSync(path.join(root,'bbma-runtime.js'),'utf8');
-assert(/gold-api\.com\/price\/XAU[\s\S]{0,500}5000\)/.test(runtime),'bounded five-second key-free quote loop missing');
+assert(runtime.includes('https://api.gold-api.com/price/XAU') && runtime.includes('setInterval(pollQuote,30000)'), 'bounded 30-second key-free quote loop missing');
 assert(runtime.includes('if(quotePending || document.hidden)return;'),'quote polling must prevent overlap and suspend hidden tabs');
-assert(runtime.includes('ingest(j.price,j.updatedAt)'),'quote must preserve provider timestamp even when price is unchanged');
+assert(runtime.includes("ingest(j.price,j.updatedAt,'Gold API')"),'quote must preserve provider timestamp even when price is unchanged');
 assert(runtime.includes('.finally(function(){quotePending=false;})'),'quote polling must release request guard');
 console.log('public credential regression tests passed');
