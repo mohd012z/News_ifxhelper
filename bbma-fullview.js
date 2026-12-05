@@ -799,7 +799,7 @@
     for (var i = 0; i < raw.length; i++) {
       var c = raw[i];
       var sec = toSec(c.time != null ? c.time : c.t);
-      if (sec == null) continue;
+      if (sec == null || ![c.open,c.high,c.low,c.close].every(Number.isFinite) || Math.min(c.open,c.high,c.low,c.close)<=0 || c.high<Math.max(c.open,c.low,c.close) || c.low>Math.min(c.open,c.high,c.close)) continue;
       out.push({ time: sec, open: +c.open, high: +c.high, low: +c.low, close: +c.close, _ms: sec * 1000 });
     }
     var clean = [];
@@ -836,10 +836,20 @@
     return out;
   }
 
+  function dataStatus(bars) {
+    var el=document.getElementById('fv-data-status');if(!el)return;
+    var rt=window.BBMA_RUNTIME||{},x=(rt.frames||{})[state.tf]||{};
+    el.textContent=bars.length?'Dukascopy XAU/USD bid · '+state.tf+' · '+(x.quality||'UNKNOWN')+' · last bar '+new Date(bars[bars.length-1]._ms).toISOString():'NO_DATA · '+state.tf+' · waiting for validated spot snapshot';
+  }
+  function barKey(bars){return bars.map(function(b){return [b.time,b.open,b.high,b.low,b.close].join(':');}).join('|');}
   function feed() {
     var bars = barsFor(state.tf);
+    dataStatus(bars);
     if (!bars.length) {
-      state.container.innerHTML = '<div class="bbx-empty" style="padding:18px">CHART_WAITING · ' + state.tf + ' history loading…</div>';
+      if(state.chart){
+        [state.candles,state.zoneSeries,state.annoSeries,state.smcSeries,state.ewSeries,state.rsiLine,state.macdHist,state.macdLine,state.macdSig].concat(Object.keys(state.overlays).map(function(k){return state.overlays[k];})).forEach(function(s){if(s)try{s.setData([]);}catch(e){}});
+      }else state.container.innerHTML = '<div class="bbx-empty" style="padding:18px">CHART_WAITING · ' + state.tf + ' history loading…</div>';
+      state._bars=[];state.lastKey='';state.lastFitKey=null;
       return;
     }
     if (!ensureChart()) {
@@ -889,7 +899,7 @@
       fitForTF(false);
       state.lastFitKey = fitKey;
     }
-    state.lastKey = bars.length + ':' + bars[bars.length - 1].time + ':' + bars[bars.length - 1].close;
+    state.lastKey = barKey(bars);
   }
   function setOverlayPts(key) {
     if (!state.overlays[key]) return;
@@ -964,25 +974,13 @@
 
   // ---- live updates -----------------------------------------------------------------
   function onRuntimeUpdated() {
-    if (!state.chart || !state.container || !state.container.isConnected) return;
-    var bars = barsFor(state.tf);
-    if (!bars.length) return;
-    var key = bars.length + ':' + bars[bars.length - 1].time + ':' + bars[bars.length - 1].close;
-    if (key === state.lastKey) return;
-    if (state._bars.length && bars[bars.length - 1].time === state._bars[state._bars.length - 1].time &&
-        bars.length === state._bars.length) {
-      computeOverlays(bars);
-      state._bars = bars;
-      var last = bars[bars.length - 1];
-      try {
-        state.candles.update(last);
-        OVERLAY_KEYS.forEach(function (k) {
-          if (Number.isFinite(last[k])) { try { state.overlays[k].update({ time: last.time, value: last[k] }); } catch (e) { } }
-        });
-      } catch (e) { feed(); }
-      state.lastKey = key;
-      return;
-    }
+    if (!state.container || !state.container.isConnected) return;
+    var sec=state.container.closest('[data-sec]');
+    if(sec&&(sec.classList.contains('hidden')||sec.style.display==='none'))return;
+    var bars=barsFor(state.tf);dataStatus(bars);
+    if(barKey(bars)===state.lastKey&&state.chart)return;
+    // Provider snapshots may revise historical OHLC even if last close is unchanged.
+    // Reload the entire series rather than update only the last bar.
     feed();
   }
 

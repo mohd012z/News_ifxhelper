@@ -174,9 +174,8 @@ try {
   globalThis.__candlesSnapshotMissing = true;
   r = await worker.fetch(new Request("https://gentle-violet-4a79.ifxhelper.workers.dev/api/candles?tf=H1"));
   const cd1 = await r.json();
-  assert.equal(cd1.ok, true, "yahoo fallback must rescue a missing snapshot");
-  assert.match(cd1.source, /yahoo/i);
-  assert.equal(cd1.bars.length, 5);
+  assert.equal(r.status, 503);
+  assert.equal(cd1.ok, false, "do not replace XAU/USD with futures");
   globalThis.__candlesSnapshotMissing = false;
 
   // unknown tf -> 400
