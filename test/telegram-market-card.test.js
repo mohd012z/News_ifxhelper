@@ -48,6 +48,10 @@ assert(!ok.includes('undefined'),'no undefined leakage');
 const noBroker=render(null);
 assert(noBroker.includes('MTF ATR14'),'compact ATR line still present (0/9)');
 assert(!noBroker.includes('M1: — BROKER_SPOT_NOT_CONFIGURED'),'per-TF reason rows removed');
+assert(noBroker.includes('MTF ATR14: 0/9 available'),'missing broker shows correct availability count');
+assert(noBroker.includes('no verified price targets'),'missing broker must not show actionable targets');
+assert(!noBroker.includes('Entry/SL/TP on the intraday chart'),'missing broker must not advertise level scenarios');
+
 
 /* Stale headline -> no price-targets line, no per-TF STALE rows. */
 const stale=render(mtf,{...news,publishedAt:date(300)});

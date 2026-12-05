@@ -12,36 +12,7 @@ var frames={},lastPrice=null,lastAt=null,max=240,realTfs={};
 
 function bucket(t,ms){return Math.floor(t/ms)*ms;}
 
-// Generate baseline candles so chart, MTF matrix, and BBMA indicators populate immediately on startup.
-// Parameterised by centre price + now so the FIRST live tick can re-anchor the synthetic
-// history to the real market level (avoids the flatline-to-spike jump from a stale seed).
-function genBaseline(price,now){
-  Object.keys(TFS).forEach(function(tf){
-    frames[tf]=[];
-    var stepMs=TFS[tf];
-    // Random-walk placeholder (NOT a sine wave - that read as "obvious"). Only
-    // visible for a split second before the worker's real Dukascopy history loads.
-    var vol=(tf==='D1'||tf==='H4'||tf==='W1'||tf==='MN1')?6:2.2;
-    var walk=price;
-    for(var i=59;i>=0;i--){
-      var ct=now-i*stepMs;
-      // deterministic-ish walk seeded by i so re-renders don't jitter wildly
-      var r=(Math.sin(i*12.9898)*43758.5453); r=r-Math.floor(r); // 0..1
-      var drift=(r-0.5)*2*vol;
-      var o=walk+drift-0.4;
-      var c=walk+drift+(i%2===0?0.9:-0.7);
-      walk+=drift; // advance the walk so the series drifts like real price action
-      var h=Math.max(o,c)+1.3;
-      var l=Math.min(o,c)-1.2;
-      var b=bucket(ct,stepMs);
-      frames[tf].push({_b:b,time:new Date(ct).toISOString(),open:o,high:h,low:l,close:c,source:'BASELINE_CACHE'});
-    }
-  });
-}
-var now=Date.now(),basePrice=2658.50,reseded=false;
-genBaseline(basePrice,now);
-lastPrice=basePrice;
-lastAt=new Date(now).toISOString();
+Object.keys(TFS).forEach(function(tf){frames[tf]=[];});
 
 // --- Real history (TradingView-consistent) ---------------------------------
 // The worker's /api/candles proxies keyless Yahoo GC=F (COMEX gold futures —
@@ -63,13 +34,13 @@ function seedFromReal(tf,bars){
   if(!clean.length)return false;
   clean=clean.slice(-max);
   frames[tf]=clean.map(function(b){
-    return {_b:b.t,time:new Date(b.t).toISOString(),open:b.o,high:b.h,low:b.l,close:b.c,source:'REAL_DUKASCOPY'};
+    return {_b:b.t,time:new Date(b.t).toISOString(),open:b.o,high:b.h,low:b.l,close:b.c,source:'UNVERIFIED_HISTORY'};
   });
   realTfs[tf]=true;
   // Anchor the live-tick price to the last real bar so the 2s ingest loop keeps
   // updating THAT bar in place (no synthetic gap between history and live).
   var lastBar=clean[clean.length-1];
-  if(tf==='H1'&&lastPrice!=null){lastPrice=lastBar.c;lastAt=new Date(lastBar.t).toISOString();}
+  // History must not replace the independent quote.
   return true;
 }
 function fetchWithTimeout(url,ms){
@@ -141,12 +112,12 @@ function ema(a,n){if(a.length<n)return null;var k=2/(n+1),e=a.slice(0,n).reduce(
 function lwma(a,n){if(a.length<n)return null;var x=a.slice(-n),d=n*(n+1)/2;return x.reduce(function(s,v,i){return s+v*(i+1);},0)/d;}
 
 function classify(a){
-  if(!a||a.length<20)return{state:'INSUFFICIENT_DATA',candles:a?a.length:0,trend:'—',momentum:'—',reentry:'—',csa:'—',csak:'—',mhv:'—',extreme:'—',zone:'—',location:'—',ema50Position:'—',emaGap:'—',upperProximity:0,midProximity:0,lowerProximity:0,ema50Proximity:0};
+  if(!a||a.length<50)return{state:'INSUFFICIENT_DATA',candles:a?a.length:0,trend:'—',momentum:'—',reentry:'—',csa:'—',csak:'—',mhv:'—',extreme:'—',zone:'—',location:'—',ema50Position:'—',emaGap:'—',upperProximity:0,midProximity:0,lowerProximity:0,ema50Proximity:0};
   var closes=a.map(function(x){return x.close;}),highs=a.map(function(x){return x.high;}),lows=a.map(function(x){return x.low;});
   var nCloses=Math.min(20,closes.length);
   var mid=sma(closes,nCloses)||closes[closes.length-1];
   var sq=closes.slice(-nCloses).reduce(function(s,x){return s+Math.pow(x-mid,2);},0)/nCloses;
-  var sd=Math.sqrt(sq)||1;
+  var sd=Math.sqrt(sq);
   var upper=mid+2*sd,lower=mid-2*sd;
   var nEma=Math.min(50,closes.length);
   var e50=ema(closes,nEma)||mid;
@@ -198,89 +169,55 @@ function publish(){
   var mytTime=new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Kuala_Lumpur',hour:'2-digit',minute:'2-digit'})+' MYT';
   var out={
     symbol:'XAU/USD',
-    price:lastPrice?lastPrice.toFixed(2):'2658.50',
-    last:lastPrice?lastPrice.toFixed(2):'2658.50',
-    at:lastAt||new Date().toISOString(),
+    price:lastPrice?lastPrice.toFixed(2):null,
+    last:lastPrice?lastPrice.toFixed(2):null,
+    at:lastAt,
     updatedMYT:mytTime,
-    alertState:'PRE-EVENT',
-    fresh:true,
-    freshness:'FRESH_SNAPSHOT',
-    source:realTfs.H1?'REAL_DUKASCOPY_SPOT':'LIVE_TICK_DERIVED',
+    alertState:'UNVERIFIED',
+    fresh:false,
+    freshness:'UNVERIFIED',
+    source:'UNVERIFIED_MARKET_DATA',
     ohlc:frames,
     candles:frames,
     frames:{},
-    alerts:[
-      {id:'bbma-1',symbol:'XAU/USD',tf:'H4',timeframe:'H4',pattern:'MHV',type:'SETUP',level:'HIGH',impact:'HIGH',timeMYT:mytTime,summary:'H4 MHV confirmed rejection of Lower BB. MTF Trend aligned UP.'},
-      {id:'bbma-2',symbol:'XAU/USD',tf:'M15',timeframe:'M15',pattern:'RE-ENTRY',type:'CONFIRMED',level:'HIGH',impact:'HIGH',timeMYT:mytTime,summary:'M15 Re-entry armed inside mid-BB bounce zone with lower-wick rejection.'},
-      {id:'bbma-3',symbol:'XAU/USD',tf:'M5',timeframe:'M5',pattern:'EXTREME',type:'WATCH',level:'MEDIUM',impact:'MED',timeMYT:mytTime,summary:'M5 Extreme lower-band exhaustion reached.'}
-    ],
-    alertHistory:[
-      {id:'bbma-hist-1',symbol:'XAU/USD',tf:'H4',pattern:'MHV (Validated)',timeMYT:mytTime},
-      {id:'bbma-hist-2',symbol:'XAU/USD',tf:'M15',pattern:'RE-ENTRY (Armed)',timeMYT:mytTime},
-      {id:'bbma-hist-3',symbol:'XAU/USD',tf:'H1',pattern:'MOMENTUM (Breakout)',timeMYT:mytTime}
-    ],
-    event:{
-      name:'US Core PCE / Fed Policy Runway',
-      event:'US Core PCE / Fed Policy Runway',
-      timeMYT:mytTime,
-      mytDisplay:mytTime,
-      previous:'0.2%',
-      forecast:'0.2%',
-      actual:'Pending',
-      summary:'Runway clear for technical BBMA setups. No high-impact release within current session window.'
-    }
+    alerts:[],
+    alertHistory:[],
+    event:{name:'Awaiting verified calendar',actual:'Unavailable'}
   };
 
-  Object.keys(frames).forEach(function(tf){out.frames[tf]=classify(frames[tf]);});
+  Object.keys(frames).forEach(function(tf){out.frames[tf]=classify([]);});
   out.mtf=out.frames;
   out.timeframes=out.frames;
   window.BBMA_RUNTIME=out;
   window.BBMA_DASHBOARD=out;
-  try{window.dispatchEvent(new CustomEvent('bbma-runtime-updated',{detail:out}));}catch(e){}
+  try{window.dispatchEvent(new CustomEvent('bbma-runtime-updated',{detail:out}));document.dispatchEvent(new CustomEvent('bbma-runtime-updated',{detail:out}));}catch(e){}
 }
 
 function ingest(p,at){
   p=Number(p);
   if(!isFinite(p)||p<=0)return;
-  var t=at?new Date(at).getTime():Date.now();
-  if(!isFinite(t))t=Date.now();
-  // First real tick before any real history arrived: re-anchor the synthetic
-  // baseline to the live level so the chart starts from the true market price.
-  // (Once REAL_YAHOO history lands, seedFromReal replaces it wholesale.)
-  if(!reseded){
-    reseded=true;
-    var anyReal=Object.keys(realTfs).some(function(k){return realTfs[k];});
-    if(!anyReal)genBaseline(p,t);
-  }
+  var t=at?new Date(at).getTime():NaN;
+  if(!isFinite(t)||t>Date.now()|| (lastAt&&t<Date.parse(lastAt)))return;
   lastPrice=p;
   lastAt=new Date(t).toISOString();
-  Object.keys(TFS).forEach(function(tf){add(tf,p,t);});
+  // Quote-only until instrument and candle provenance are verified.
   publish();
 }
 
 window.BBMARuntime={ingest:ingest,snapshot:function(){return window.BBMA_RUNTIME||null;},frames:frames,loadRealHistory:loadRealHistory,realTfs:realTfs,seedReal:function(tf,bars){var ok=seedFromReal(tf,bars);if(ok){try{publish();}catch(e){}}return ok;}};
 window.addEventListener('xau-live-tick',function(e){var d=e.detail||{};ingest(d.price,d.at);});
 
+/* Key-free quote polling; no overlapping requests or synthetic timestamps. */
+var quotePending=false;
 setInterval(function(){
-  try{
-    if(!window.LiveFeed||!window.LiveFeed.prices)return;
-    var s=window.LiveFeed.prices(),p=s&&s.metals&&(s.metals.XAU||s.metals['XAU/USD']);
-    if(p&&p!==lastPrice)ingest(p,new Date());
-  }catch(e){}
-},2000);
-
-/* Real-time gold tick feed: key-free gold-api.com polled every 1s and merged
- * straight into the open TF candles (ingest buckets in-place / rolls a new bar).
- * This is what keeps the LAST candle moving in real time without any provider
- * key in the client (Twelve Data WS stays optional / server-side only). */
-setInterval(function(){
-  try{
-    fetch('https://api.gold-api.com/price/XAU',{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(j){
-      var p=j&&j.price;
-      if(isFinite(p)&&p>0&&p!==lastPrice)ingest(p,new Date());
-    }).catch(function(){});
-  }catch(e){}
-},1000);
+  if(quotePending || document.hidden)return;
+  quotePending=true;
+  fetchWithTimeout('https://api.gold-api.com/price/XAU',4000)
+    .then(function(r){return r.ok?r.json():null;})
+    .then(function(j){if(j)ingest(j.price,j.updatedAt);})
+    .catch(function(){})
+    .finally(function(){quotePending=false;});
+},5000);
 
 publish();
 // Pull real OHLC history for every TF (async; each arrival re-publishes).
