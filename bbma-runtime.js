@@ -7,7 +7,7 @@
  * Live ticks always merge on top via ingest() regardless of history source.
  */
 (function(){'use strict';
-var TFS={M5:300000,M15:900000,M30:1800000,H1:3600000,H4:14400000,D1:86400000,W1:604800000,MN1:2592000000};
+var TFS={M1:60000,M5:300000,M15:900000,M30:1800000,H1:3600000,H4:14400000,D1:86400000,W1:604800000,MN1:2592000000};
 var frames={},lastPrice=null,lastAt=null,max=300,realTfs={},historyMeta={},historyPending={},quoteSource=null;
 
 function bucket(t,ms){return Math.floor(t/ms)*ms;}
@@ -72,13 +72,15 @@ function yahooDirect(tf){
 function normalizeHistory(tf,doc,now) {
   if(!doc||doc.ok!==true||doc.tf!==tf||!Array.isArray(doc.bars)||!doc.bars.length)return null;
   var rows=[],prior=-Infinity;
-  var ms={M5:300000,M15:900000,M30:1800000,H1:3600000,H4:14400000}[tf];
+  var fixed={M1:60000,M5:300000,M15:900000,M30:1800000,H1:3600000,H4:14400000,D1:86400000};
+  function bound(t){var d=new Date(t),day=86400000;if(tf==='MN1')return [Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),1),Date.UTC(d.getUTCFullYear(),d.getUTCMonth()+1,1)];if(tf==='W1'){var s=Math.floor(t/day)*day-(d.getUTCDay()+6)%7*day;return [s,s+7*day];}var p=fixed[tf];return p?[Math.floor(t/p)*p,Math.floor(t/p)*p+p]:[NaN,NaN];}
+  var ms=!!fixed[tf]||tf==='W1'||tf==='MN1';
   var native=!!ms&&doc.schemaVersion===3&&doc.symbol==='XAU/USD'&&doc.provider==='DUKASCOPY'&&doc.feedId==='dukascopy:xauusd:bid'&&doc.priceBasis==='BID'&&doc.instrumentType==='SPOT'&&typeof doc.source==='string'&&doc.source.startsWith('dukascopy xauusd (bid, spot) @ ')&&Number.isFinite(Date.parse(doc.generatedAt))&&Date.parse(doc.generatedAt)<=now;
   for(var i=0;i<doc.bars.length;i++){
     var b=doc.bars[i];
     if(!b||![b.t,b.o,b.h,b.l,b.c].every(Number.isFinite)||b.t<=prior||b.t>now||b.l<=0||b.h<b.l||b.o<b.l||b.o>b.h||b.c<b.l||b.c>b.h)return null;
     prior=b.t;
-    var attested=native&&b.t%ms===0&&typeof b.closed==='boolean'&&b.t<=Date.parse(doc.generatedAt)&&(!b.closed||(i<doc.bars.length-1&&b.t+ms<=Date.parse(doc.generatedAt)));
+    var attested=native&&bound(b.t)[0]===b.t&&typeof b.closed==='boolean'&&b.t<=Date.parse(doc.generatedAt)&&b.closed===(i<doc.bars.length-1&&bound(b.t)[1]<=Date.parse(doc.generatedAt));
     rows.push({_b:b.t,time:new Date(b.t).toISOString(),open:b.o,high:b.h,low:b.l,close:b.c,source:attested?'DUKASCOPY_SOURCE_VALIDATED':'UNVERIFIED_HISTORY',provenance:attested?'SOURCE_VALIDATED':'UNVERIFIED',symbol:attested?'XAU/USD':String(doc.symbol||'UNKNOWN'),instrumentType:attested?'SPOT':null,provider:attested?'DUKASCOPY':null,feedId:attested?doc.feedId:null,priceBasis:attested?'BID':null,closed:attested?b.closed:null});
   }
   return {rows:rows.slice(-300),source:String(doc.source||'unknown'),symbol:String(doc.symbol||'UNKNOWN'),lastBarTime:prior,sourceValidated:rows.every(function(b){return b.provenance==='SOURCE_VALIDATED';})};
@@ -93,10 +95,11 @@ function chartStatus(tf){
   var now=Date.now(),q=quoteStatus(lastPrice,lastAt,quoteSource,now),m=historyMeta[tf];
   var age=m?Math.max(0,now-m.lastBarTime):null;
   var timing=m?(age>2*TFS[tf]?'DELAYED / SESSION CLOSED':'LATEST BAR AVAILABLE'):'UNAVAILABLE';
-  return q+' | '+tf+' OHLC: '+(m?m.symbol+' · '+m.source+' · last bar '+new Date(m.lastBarTime).toISOString()+' · '+timing+' · '+(m.error?'REFRESH FAILED · ':'')+(m.sourceValidated?'SOURCE VALIDATED · session completeness pending':'UNVERIFIED'):'unavailable');
+  return q+' | '+tf+' OHLC: '+(m?m.symbol+' · '+m.source+' · last bar '+new Date(m.lastBarTime).toLocaleString('en-GB',{timeZone:'Asia/Kuala_Lumpur',hourCycle:'h23'})+' MYT'+' · '+timing+' · '+(m.error?'REFRESH FAILED · ':'')+(m.sourceValidated?'SOURCE VALIDATED · session completeness pending':'UNVERIFIED'):'unavailable');
 }
 function workerCandles(tf){
-  return fetchWithTimeout(location.origin+'/api/candles?tf='+encodeURIComponent(tf),9000)
+  var base=(location.protocol==='https:'&&(location.hostname==='ifxhelper.trade'||location.hostname.endsWith('.workers.dev')))?location.origin:'https://gentle-violet-4a79.ifxhelper.workers.dev';
+  return fetchWithTimeout(base+'/api/candles?tf='+encodeURIComponent(tf),9000)
     .then(function(r){return r.ok?r.json():null;}).catch(function(){return null;});
 }
 function refreshHistory(tf){
@@ -104,10 +107,10 @@ function refreshHistory(tf){
   historyPending[tf]=true;
   return workerCandles(tf).then(function(doc){
     var n=normalizeHistory(tf,doc,Date.now());
-    if(!n){if(historyMeta[tf])historyMeta[tf].error=true;publish();return false;}
+    if(!n||!n.sourceValidated){if(historyMeta[tf])historyMeta[tf].error=true;publish();return false;}
     var prior=historyMeta[tf];
     if(prior&&n.lastBarTime<prior.lastBarTime){prior.error=true;publish();return false;}
-    frames[tf]=n.rows;historyMeta[tf]={source:n.source,symbol:n.symbol,lastBarTime:n.lastBarTime,sourceValidated:n.sourceValidated,error:false};realTfs[tf]=true;
+    frames[tf]=n.rows;historyMeta[tf]={source:n.source,symbol:n.symbol,lastBarTime:n.lastBarTime,sourceValidated:n.sourceValidated,error:!!doc.frameError};realTfs[tf]=true;
     publish();return true;
   }).finally(function(){historyPending[tf]=false;});
 }
@@ -209,7 +212,7 @@ function publish(){
     event:{name:'Awaiting verified calendar',actual:'Unavailable'}
   };
 
-  Object.keys(frames).forEach(function(tf){out.frames[tf]=classify([]);});
+  Object.keys(frames).forEach(function(tf){var meta=historyMeta[tf],now=Date.now();var recent=meta&&meta.sourceValidated&&!meta.error&&now-meta.lastBarTime<=Math.max(TFS[tf]*2,3600000);var closed=recent?frames[tf].filter(function(b){return b.closed===true&&b.provenance==='SOURCE_VALIDATED';}):[];out.frames[tf]=classify(closed);out.frames[tf].quality=recent?'SOURCE_VALIDATED':'STALE_OR_UNAVAILABLE';});
   out.mtf=out.frames;
   out.timeframes=out.frames;
   window.BBMA_RUNTIME=out;

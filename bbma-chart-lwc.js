@@ -96,7 +96,8 @@
         autoSize: true,
         layout: { background: { color: COLORS.bg }, textColor: COLORS.text, attributionLogo: true, fontSize: 11 },
         grid: { vertLines: { color: COLORS.grid }, horzLines: { color: COLORS.grid } },
-        timeScale: { timeVisible: true, secondsVisible: false, rightOffset: 3, barSpacing: 8, minBarSpacing: 0.2, maxBarSpacing: 60 },
+        localization: { timeFormatter: function(t){return new Date(t*1000).toLocaleString('en-GB',{timeZone:'Asia/Kuala_Lumpur',hourCycle:'h23'})+' MYT';} },
+      timeScale: { tickMarkFormatter: function(t){return new Date(t*1000).toLocaleString('en-GB',{timeZone:'Asia/Kuala_Lumpur',day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});}, timeVisible: true, secondsVisible: false, rightOffset: 3, barSpacing: 8, minBarSpacing: 0.2, maxBarSpacing: 60 },
         rightPriceScale: { borderColor: COLORS.grid },
         crosshair: { mode: 1 }, // Magnet — snaps to OHLC for FX precision
         handleScroll: true,    // wheel/drag zoom+pan

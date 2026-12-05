@@ -1,0 +1,31 @@
+name: Highway spot validation (staging)
+on:
+  push:
+    branches: [feature/highway-chart-overlay]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: npm ci
+      - run: npm run test:highway-spot
+      - run: npm run test:bbma-chart-ohlc
+      - run: npm run test:worker
+      - run: npm run test:no-public-credentials
+      - name: Download spot candles (no publishing)
+        run: node build-candles.js
+      - name: Verify all nine frames
+        run: node -e 'const C=require("./lib/spot-candle-contract.cjs"),d=require("./candles-auto.json");for(const tf of Object.keys(C.LIMIT)){const v=C.validate(d,tf,Date.now());if(d.frameErrors[tf]||v.rows.filter(x=>x.closed).length<C.PERIOD[tf]+1)throw Error(tf+" incomplete");console.log(tf,v.rows.length,new Date(v.rows.at(-1).t).toISOString());}'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: highway-spot-candles-staging
+          path: candles-auto.json
+          retention-days: 3

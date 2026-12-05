@@ -19,6 +19,7 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
+const Contract = require('./lib/spot-candle-contract.cjs');
 const { getHistoricalRates, getRealTimeRates } = require('dukascopy-node');
 
 const OUT = path.join(__dirname, 'candles-auto.json');
@@ -27,6 +28,7 @@ const INSTRUMENT = 'xauusd';
 // Per-TF windows sized for 240 bars + headroom (gold trades ~23h/day, so
 // calendar days > needed bars; 2y W1 ≈ 105 bars ≈ a decade of MN1 needs its own).
 const RANGES = {
+  M1: { tf: 'm1', fromDays: 7, limit: 300 },
   M5: { tf: 'm5', fromDays: 7, limit: 300 },
   M15: { tf: 'm15', fromDays: 8, limit: 240 },
   M30: { tf: 'm30', fromDays: 14, limit: 240 },
@@ -87,7 +89,7 @@ function mergeProviderBars(history,recent,now,period){
  return sorted.map((v,i)=>({...v,closed:i<sorted.length-1&&v.t+period<=now}));
 }
 // SPOT_MERGE_END
-const INTRADAY_MS={m5:300000,m15:900000,m30:1800000,h1:3600000,h4:14400000};
+const INTRADAY_MS={m1:60000,m5:300000,m15:900000,m30:1800000,h1:3600000,h4:14400000};
 async function fetchTf(tf, fromDays, limit, resample) {
   const rows = await getHistoricalRates({
     instrument: INSTRUMENT,
@@ -126,25 +128,33 @@ async function fetchTf(tf, fromDays, limit, resample) {
     catch(e){if(!recent.length)throw e;console.warn(tf+': invalid recent rows; retaining validated historical response');return mergeProviderBars(out,[],Date.now(),INTRADAY_MS[tf]).slice(-limit);}
   }
   const res = resample ? resampleWeekly(out) : out;
-  return res.slice(-limit);
+  const frame=resample?'W1':tf.toUpperCase();
+  return Contract.merge(frame,[],res,Date.now()).slice(-limit);
 }
 
 (async () => {
   const started = Date.now();
   const bars = {};
   let failures = 0;
+  const frameFetchedAt={},frameErrors={};
+  let previous={};try{previous=JSON.parse(fs.readFileSync(OUT,'utf8'));}catch{}
   for (const [key, cfg] of Object.entries(RANGES)) {
     try {
       const got = await fetchTf(cfg.tf, cfg.fromDays, cfg.limit, cfg.resample);
-      if (!got.length) throw new Error('empty response');
-      bars[key] = got;
+      const now=Date.now();
+      const rows=Contract.merge(key,[],got,now);
+      if(rows.filter(b=>b.closed).length<Contract.PERIOD[key]+1)throw Error('insufficient closed history');
+      bars[key] = rows;
+      frameFetchedAt[key]=new Date(now).toISOString();
       console.log(`${key}: ${got.length} bars (last close ${got[got.length - 1].c})`);
     } catch (e) {
       failures++;
+      frameErrors[key]=String(e.message);
+      try{const prior=Contract.validate(previous,key,Date.now());bars[key]=prior.rows;frameFetchedAt[key]=previous.frameFetchedAt[key];}catch{}
       console.error(`${key}: FAILED — ${e.message}`);
     }
   }
-  if (Object.keys(bars).length === 0) {
+  if (failures===Object.keys(RANGES).length) {
     console.error('all TFs failed; keeping the previous snapshot');
     process.exit(1);
   }
@@ -156,8 +166,10 @@ async function fetchTf(tf, fromDays, limit, resample) {
     provider: 'DUKASCOPY', feedId: 'dukascopy:xauusd:bid', priceBasis: 'BID', instrumentType: 'SPOT',
     instrument: INSTRUMENT,
     note: 'Spot-only; intraday native bars include conservative closed flags; latest available provider candle may be partial or delayed. Session gap completeness not certified.',
-    bars
+    frameFetchedAt, frameErrors, bars
   };
-  fs.writeFileSync(OUT, JSON.stringify(doc));
+  fs.writeFileSync(OUT+'.tmp', JSON.stringify(doc));
+  fs.renameSync(OUT+'.tmp',OUT);
+  if(failures)process.exitCode=2;
   console.log(`candles-auto.json written: ${Object.keys(bars).length} TFs, ${fs.statSync(OUT).size} bytes, ${((Date.now() - started) / 1000).toFixed(1)}s, ${failures} failures`);
 })().catch((e) => { console.error('build-candles fatal:', e); process.exit(1); });

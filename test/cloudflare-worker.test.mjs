@@ -44,13 +44,13 @@ const trackingFetch = async (input) => {
     if (!globalThis.__candlesSnapshotMissing) {
       return new Response(JSON.stringify({
         generatedAt: "2026-11-08T06:00:00.000Z",
-        source: "dukascopy xauusd (bid, spot)",
+        source: "dukascopy xauusd (bid, spot)", schemaVersion:3, instrument:"xauusd",provider:"DUKASCOPY",feedId:"dukascopy:xauusd:bid",priceBasis:"BID",instrumentType:"SPOT",frameFetchedAt:{H4:"2026-11-08T06:00:00.000Z",H1:"2026-11-08T06:00:00.000Z"},
         bars: {
           H4: [
-            { t: 1762502400000, o: 4000, h: 4010, l: 3995, c: 4005 },
-            { t: 1762516800000, o: 4005, h: 4035, l: 4000, c: 4012 }
+            { t: 1762502400000, o: 4000, h: 4010, l: 3995, c: 4005, closed:true },
+            { t: 1762516800000, o: 4005, h: 4035, l: 4000, c: 4012, closed:false }
           ],
-          H1: [{ t: 1762502400000, o: 4000, h: 4010, l: 3995, c: 4005 }]
+          H1: [{ t: 1762502400000, o: 4000, h: 4010, l: 3995, c: 4005, closed:false }]
         }
       }), { status: 200, headers: { "Content-Type": "application/json" } });
     }
@@ -174,9 +174,9 @@ try {
   globalThis.__candlesSnapshotMissing = true;
   r = await worker.fetch(new Request("https://gentle-violet-4a79.ifxhelper.workers.dev/api/candles?tf=H1"));
   const cd1 = await r.json();
-  assert.equal(cd1.ok, true, "yahoo fallback must rescue a missing snapshot");
-  assert.match(cd1.source, /yahoo/i);
-  assert.equal(cd1.bars.length, 5);
+  assert.equal(r.status,503);
+  assert.equal(cd1.ok,false,"missing spot fails closed");
+  assert(!calls.some(u=>u.includes("query1.finance.yahoo.com/v8/finance/chart/GC=F")));
   globalThis.__candlesSnapshotMissing = false;
 
   // unknown tf -> 400
