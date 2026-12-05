@@ -24,7 +24,7 @@ jobs:
       - name: Verify all nine frames
         run: node -e 'const C=require("./lib/spot-candle-contract.cjs"),d=require("./candles-auto.json");for(const tf of Object.keys(C.LIMIT)){const v=C.validate(d,tf,Date.now());if(d.frameErrors[tf]||v.rows.filter(x=>x.closed).length<C.PERIOD[tf]+1)throw Error(tf+" incomplete");console.log(tf,v.rows.length,new Date(v.rows.at(-1).t).toISOString());}'
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: success()
         with:
           name: highway-spot-candles-staging
           path: candles-auto.json
