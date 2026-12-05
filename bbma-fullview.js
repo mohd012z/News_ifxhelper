@@ -247,6 +247,15 @@ function highwayConfluence(bars,regression) {
   var mid=a.reduce(function(s,c){return s+c.close;},0)/20;
   return b.close>mid&&b.close>p.highwayMid?'ABOVE_BOTH':b.close<mid&&b.close<p.highwayMid?'BELOW_BOTH':'MIXED_OR_FLAT';
 }
+function highwayCloud(bars) {
+  // Source periods 12/61/52. Source-time spans only; MT4 buffer displacement parity pending.
+  var end=bars.length-(bars.length&&bars[bars.length-1]._highwayClosed===false?1:0);
+  if(end<61)return {reason:'NEED_61_CLOSED_BARS',points:[]};
+  var a=highwayVerifiedWindow(bars,end);if(!a.length)return {reason:'UNVERIFIED_HISTORY',points:[]};
+  function mid(i,n){var w=a.slice(i-n+1,i+1);return (Math.max.apply(null,w.map(function(b){return b.high;}))+Math.min.apply(null,w.map(function(b){return b.low;})))/2;}
+  var points=[];for(var i=60;i<a.length;i++)points.push({time:a[i].time,cloudA:(mid(i,12)+mid(i,61))/2,cloudB:mid(i,52)});
+  return {reason:'SOURCE_TIME_RESEARCH',points:points};
+}
   // HIGHWAY_MATH_END
 
   var HIGHWAY_KEYS = ['highwayMid','highwayU1','highwayL1','highwayU2','highwayL2','highwayU3','highwayL3'];
@@ -277,6 +286,9 @@ function highwayConfluence(bars,regression) {
       plotHighwaySeries(k+'D',active?[{time:h.confirmedAt,value:h.target}].concat(h.asOf>h.confirmedAt?[{time:h.asOf,value:h.target}]:[]):[],active);
       if(state.ind[toggle])summary.push((i?'Swing':'Scalp')+' XABC: '+h.reason+(active?' · D research '+h.target.toFixed(2):''));
     });
+    var cloud=state.ind.highwayCloud?highwayCloud(state._bars):{reason:'OFF',points:[]};
+    ['cloudA','cloudB'].forEach(function(k){plotHighwaySeries(k,cloud.points.map(function(p){return {time:p.time,value:p[k]};}),state.ind.highwayCloud);});
+    if(state.ind.highwayCloud)summary.push('Cloud 12/61/52: '+cloud.reason);
     state.highwaySummary=summary.join(' · ');
     if(state.highwayShadeSeries)state.highwayShadeSeries.setData(state.ind.highway?result.points:[]);
     var el=document.getElementById('fv-highway-status');
@@ -285,7 +297,7 @@ function highwayConfluence(bars,regression) {
 
   // FV_PROFILE_START
 function fvProfile(route) {
-  var ind={bb:false,lwma:false,ema50:false,sd:false,vwap:false,ema200:false,sma20:false,rsi:false,macd:false,smc:false,ew:false,highway:false,highwayScalp:false,highwayHarmonicScalp:false,highwayHarmonicSwing:false};
+  var ind={bb:false,lwma:false,ema50:false,sd:false,vwap:false,ema200:false,sma20:false,rsi:false,macd:false,smc:false,ew:false,highway:false,highwayCloud:false,highwayScalp:false,highwayHarmonicScalp:false,highwayHarmonicSwing:false};
   if(route==='highway')ind.highway=true;
   return {tf:'H1',template:route==='highway'?'Highway':'Clean',ind:ind,predict:false,drawings:{}};
 }
@@ -959,6 +971,7 @@ function fvSelectProfile(profiles,from,to,current) {
       state.overlays[k]=ov(colors[i], i===0?2:0);
       state.overlays[k].applyOptions({visible:false,priceLineVisible:false});
     });
+    ['cloudA','cloudB'].forEach(function(k,i){state.overlays[k]=ov(i?'#f48e9c':'#62dca8',0);state.overlays[k].applyOptions({visible:false,priceLineVisible:false});});
     SCALP_KEYS.forEach(function(k,i){state.overlays[k]=ov(i===0?'#aeb8cc':i%2?'#d4e84d':'#31df8b',i>=3?2:0);state.overlays[k].applyOptions({visible:false,priceLineVisible:false});});
     HARMONIC_KEYS.forEach(function(k,i){[k,k+'D'].forEach(function(key){state.overlays[key]=ov(i?'#c05cff':'#f7cf53',key===k?0:2);state.overlays[key].applyOptions({visible:false,priceLineVisible:false,pointMarkersVisible:key!==k});});});
     // NOTE: addCustomSeries is a method on the CHART INSTANCE, not on the global
@@ -988,7 +1001,7 @@ function fvSelectProfile(profiles,from,to,current) {
       var c = raw[i];
       var sec = toSec(c.time != null ? c.time : c.t);
       if (sec == null) continue;
-      var verified = (c.provenance === 'VERIFIED' || (c.provenance === 'SOURCE_VALIDATED' && c.provider === 'DUKASCOPY' && c.feedId === 'dukascopy:xauusd:bid' && c.priceBasis === 'BID')) && c.symbol === 'XAU/USD' && c.instrumentType === 'SPOT' &&
+      var verified = (c.provenance === 'VERIFIED' || (c.provenance === 'SOURCE_VALIDATED' && ((c.provider === 'DUKASCOPY' && c.feedId === 'dukascopy:xauusd:bid')||(c.provider==='OANDA_V20'&&c.feedId==='oanda:practice:XAU_USD:bid:utc')) && c.priceBasis === 'BID')) && c.symbol === 'XAU/USD' && c.instrumentType === 'SPOT' &&
         typeof c.provider === 'string' && c.provider && typeof c.feedId === 'string' && c.feedId &&
         typeof c.priceBasis === 'string' && c.priceBasis;
       out.push({ time: sec, open: +c.open, high: +c.high, low: +c.low, close: +c.close, _ms: sec * 1000,
@@ -1458,7 +1471,7 @@ function fvSelectProfile(profiles,from,to,current) {
   // "Ind N" opens a checkbox panel — every indicator toggles on/off individually;
   // any individual change flips the preset select to Custom. "Draw" lists the
   // drawing tools. In fullscreen the same controls move to a floating top bar.
-  var IND_DEFS = [['bb', 'BB(20,2)'], ['lwma', 'LWMA H/L 5/10'], ['ema50', 'EMA50'], ['ema200', 'EMA200'], ['sma20', 'SMA20'], ['vwap', 'VWAP'], ['rsi', 'RSI14'], ['macd', 'MACD'], ['sd', 'S/D zones'], ['smc', 'SMC'], ['ew', 'Elliott Wave'], ['highway', 'Highway · regression'], ['highwayScalp', 'Highway · scalp 41'], ['highwayHarmonicScalp', 'Highway · XABC scalp'], ['highwayHarmonicSwing', 'Highway · XABC swing']];
+  var IND_DEFS = [['bb', 'BB(20,2)'], ['lwma', 'LWMA H/L 5/10'], ['ema50', 'EMA50'], ['ema200', 'EMA200'], ['sma20', 'SMA20'], ['vwap', 'VWAP'], ['rsi', 'RSI14'], ['macd', 'MACD'], ['sd', 'S/D zones'], ['smc', 'SMC'], ['ew', 'Elliott Wave'], ['highway', 'Highway · regression'], ['highwayCloud','Highway · Cloud 12/61/52'], ['highwayScalp', 'Highway · scalp 41'], ['highwayHarmonicScalp', 'Highway · XABC scalp'], ['highwayHarmonicSwing', 'Highway · XABC swing']];
   var DRAW_DEFS = [['trend', 'Trendline'], ['hline', 'Horizontal line'], ['rect', 'Rectangle'], ['text', 'Text']];
 
   function onIndToggle(key) {

@@ -8,6 +8,7 @@
  */
 (function(){'use strict';
 var TFS={M1:60000,M5:300000,M15:900000,M30:1800000,H1:3600000,H4:14400000,D1:86400000,W1:604800000,MN1:2592000000};
+var selectedCandleFeed=null;
 var frames={},lastPrice=null,lastAt=null,max=300,realTfs={},historyMeta={},historyPending={},quoteSource=null;
 
 function bucket(t,ms){return Math.floor(t/ms)*ms;}
@@ -75,13 +76,14 @@ function normalizeHistory(tf,doc,now) {
   var fixed={M1:60000,M5:300000,M15:900000,M30:1800000,H1:3600000,H4:14400000,D1:86400000};
   function bound(t){var d=new Date(t),day=86400000;if(tf==='MN1')return [Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),1),Date.UTC(d.getUTCFullYear(),d.getUTCMonth()+1,1)];if(tf==='W1'){var s=Math.floor(t/day)*day-(d.getUTCDay()+6)%7*day;return [s,s+7*day];}var p=fixed[tf];return p?[Math.floor(t/p)*p,Math.floor(t/p)*p+p]:[NaN,NaN];}
   var ms=!!fixed[tf]||tf==='W1'||tf==='MN1';
-  var native=!!ms&&doc.schemaVersion===3&&doc.symbol==='XAU/USD'&&doc.provider==='DUKASCOPY'&&doc.feedId==='dukascopy:xauusd:bid'&&doc.priceBasis==='BID'&&doc.instrumentType==='SPOT'&&typeof doc.source==='string'&&doc.source.startsWith('dukascopy xauusd (bid, spot) @ ')&&Number.isFinite(Date.parse(doc.generatedAt))&&Date.parse(doc.generatedAt)<=now;
+  var known=(doc.provider==='DUKASCOPY'&&doc.feedId==='dukascopy:xauusd:bid'&&String(doc.source).startsWith('dukascopy xauusd (bid, spot) @ '))||(doc.provider==='OANDA_V20'&&doc.feedId==='oanda:practice:XAU_USD:bid:utc'&&String(doc.source).startsWith('oanda practice XAU_USD (bid, UTC) @ '));
+  var native=!!ms&&doc.schemaVersion===3&&doc.symbol==='XAU/USD'&&known&&doc.priceBasis==='BID'&&doc.instrumentType==='SPOT'&&Number.isFinite(Date.parse(doc.generatedAt))&&Date.parse(doc.generatedAt)<=now;
   for(var i=0;i<doc.bars.length;i++){
     var b=doc.bars[i];
     if(!b||![b.t,b.o,b.h,b.l,b.c].every(Number.isFinite)||b.t<=prior||b.t>now||b.l<=0||b.h<b.l||b.o<b.l||b.o>b.h||b.c<b.l||b.c>b.h)return null;
     prior=b.t;
     var attested=native&&bound(b.t)[0]===b.t&&typeof b.closed==='boolean'&&b.t<=Date.parse(doc.generatedAt)&&b.closed===(i<doc.bars.length-1&&bound(b.t)[1]<=Date.parse(doc.generatedAt));
-    rows.push({_b:b.t,time:new Date(b.t).toISOString(),open:b.o,high:b.h,low:b.l,close:b.c,source:attested?'DUKASCOPY_SOURCE_VALIDATED':'UNVERIFIED_HISTORY',provenance:attested?'SOURCE_VALIDATED':'UNVERIFIED',symbol:attested?'XAU/USD':String(doc.symbol||'UNKNOWN'),instrumentType:attested?'SPOT':null,provider:attested?'DUKASCOPY':null,feedId:attested?doc.feedId:null,priceBasis:attested?'BID':null,closed:attested?b.closed:null});
+    rows.push({_b:b.t,time:new Date(b.t).toISOString(),open:b.o,high:b.h,low:b.l,close:b.c,source:attested?doc.provider+'_SOURCE_VALIDATED':'UNVERIFIED_HISTORY',provenance:attested?'SOURCE_VALIDATED':'UNVERIFIED',symbol:attested?'XAU/USD':String(doc.symbol||'UNKNOWN'),instrumentType:attested?'SPOT':null,provider:attested?doc.provider:null,feedId:attested?doc.feedId:null,priceBasis:attested?'BID':null,closed:attested?b.closed:null});
   }
   return {rows:rows.slice(-300),source:String(doc.source||'unknown'),symbol:String(doc.symbol||'UNKNOWN'),lastBarTime:prior,sourceValidated:rows.every(function(b){return b.provenance==='SOURCE_VALIDATED';})};
 }
@@ -108,6 +110,8 @@ function refreshHistory(tf){
   return workerCandles(tf).then(function(doc){
     var n=normalizeHistory(tf,doc,Date.now());
     if(!n||!n.sourceValidated){if(historyMeta[tf])historyMeta[tf].error=true;publish();return false;}
+    if(selectedCandleFeed&&selectedCandleFeed!==doc.feedId){Object.keys(historyMeta).forEach(function(k){historyMeta[k].error=true;});publish();return false;} // Reload required to change feed; no cross-provider MTF.
+    selectedCandleFeed=doc.feedId;
     var prior=historyMeta[tf];
     if(prior&&n.lastBarTime<prior.lastBarTime){prior.error=true;publish();return false;}
     frames[tf]=n.rows;historyMeta[tf]={source:n.source,symbol:n.symbol,lastBarTime:n.lastBarTime,sourceValidated:n.sourceValidated,error:!!doc.frameError};realTfs[tf]=true;

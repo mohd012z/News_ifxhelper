@@ -177,3 +177,5 @@ function sourceChecks(norm){
 assert.strictEqual(mergeChecks(mergeProvider),6);
 assert.strictEqual(sourceChecks(live.norm),5);
 assert(runtime.includes('setInterval(pollQuote,30000)'));
+
+{const cloud=vm.runInNewContext(highwaySource+'\nhighwayCloud');const rows=Array.from({length:70},(_,i)=>({time:i+1,open:100+i,close:100+i,high:102+i,low:98+i,_highwayClosed:true,_highwayFeed:'fixture'}));const v=cloud(rows);assert.equal(v.points.length,10);assert.equal(v.points[0].cloudA,142.25);assert.equal(v.points[0].cloudB,134.5);const before=JSON.stringify(cloud(rows.slice(0,65)).points);assert.equal(JSON.stringify(v.points.slice(0,5)),before);assert.equal(cloud(rows.map(b=>({...b,_highwayFeed:null}))).points.length,0);console.log('Highway Cloud: periods, prefix invariance and provenance passed');}

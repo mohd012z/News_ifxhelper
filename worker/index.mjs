@@ -1,4 +1,5 @@
 import Contract from "../lib/spot-candle-contract.cjs";
+import {getOandaCandles} from "../lib/oanda-candle-feed.mjs";
 const RAW_BASE = "https://raw.githubusercontent.com/mohd012z/News_ifxhelper/main/";
 const FF_WEEK = "https://nfs.faireconomy.media/ff_calendar_thisweek.json";
 const WORKER_VERSION = "2026-12-05-candles-v19";
@@ -202,11 +203,15 @@ async function liveCalendar() {
 // Fallback: live keyless Yahoo v8 GC=F (rate-limited; last-ditch only).
 // The app's live-tick merge completes the freshest bar on top of either source.
 const TF_LIMIT = { M5: 300, M1: 300, M15: 240, M30: 240, H1: 240, H4: 240, D1: 240, W1: 240, MN1: 240 };
-async function candlesRoute(url) {
+async function candlesRoute(url,env) {
  const tf=url.searchParams.get('tf')||'H1';
  const headers={'Content-Type':'application/json; charset=utf-8','Access-Control-Allow-Origin':'*','X-Content-Type-Options':'nosniff','Cache-Control':'no-store'};
  const reply=(body,status)=>new Response(JSON.stringify(body),{status,headers});
  if(!Object.hasOwn(TF_LIMIT,tf))return reply({ok:false,error:'unknown tf'},400);
+ if(env?.HELIX_CANDLE_PROVIDER==="oanda-practice"){
+  try{return reply(await getOandaCandles(tf,env),200);}catch(e){return reply({ok:false,error:String(e.message)},503);}
+ }
+ if(env?.HELIX_CANDLE_PROVIDER && env.HELIX_CANDLE_PROVIDER!=="dukascopy")return reply({ok:false,error:"UNKNOWN_PROVIDER_MODE"},503);
  try{const r=await fetchRaw('candles-auto.json');if(!r.ok)throw Error('snapshot unavailable');
  const d=await r.json(),v=Contract.validate(d,tf,Date.now()),bars=v.rows.slice(-TF_LIMIT[tf]);
  return reply({ok:true,tf,symbol:'XAU/USD',schemaVersion:3,provider:'DUKASCOPY',feedId:d.feedId,priceBasis:'BID',instrumentType:'SPOT',source:d.source+' @ '+d.frameFetchedAt[tf],generatedAt:d.frameFetchedAt[tf],fetchedAt:new Date().toISOString(),lastBarTime:bars.at(-1).t,lastPrice:bars.at(-1).c,frameError:d.frameErrors?.[tf]||null,sessionCompleteness:'UNVERIFIED',bars},200);
@@ -214,7 +219,7 @@ async function candlesRoute(url) {
 }
 
 export default {
-  async fetch(request) {
+  async fetch(request,env) {
     const url = new URL(request.url);
 
     if (request.method === "OPTIONS") {
@@ -235,7 +240,7 @@ export default {
 
     if (url.pathname === "/api/ff-calendar") return liveCalendar();
 
-    if (url.pathname === "/api/candles") return candlesRoute(url);
+    if (url.pathname === "/api/candles") return candlesRoute(url,env);
 
     if (url.pathname === "/api/health") {
       return new Response(JSON.stringify({

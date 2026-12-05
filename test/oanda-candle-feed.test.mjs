@@ -1,0 +1,16 @@
+import assert from "node:assert/strict";
+import {normalize,createFeed} from "../lib/oanda-candle-feed.mjs";
+const now=Date.parse("2026-12-04T12:00:00Z"),p=60000;
+const payload={instrument:"XAU_USD",granularity:"M1",candles:Array.from({length:150},(_,i)=>({time:new Date(now-(149-i)*p).toISOString(),complete:i<149,bid:{o:"4000",h:"4010",l:"3990",c:"4005"}}))};
+assert.equal(normalize(payload,"M1",now).bars.length,150);
+assert.throws(()=>normalize({...payload,instrument:"GC_F"},"M1",now));
+assert.throws(()=>normalize({...payload,granularity:"M5"},"M1",now));
+assert.throws(()=>normalize({...payload,candles:payload.candles.map((c,i)=>i===0?{...c,complete:false}:c)},"M1",now));
+let calls=0,clock=now,fail=false;const feed=createFeed({clock:()=>clock,fetchImpl:async(url,opts)=>{calls++;assert(url.includes("price=B"));assert(url.includes("alignmentTimezone=UTC"));assert.equal(opts.method,"GET");assert.equal(opts.headers.Authorization,"Bearer test-only-token");return fail?new Response("",{status:403}):Response.json(payload);}});
+const env={HELIX_CANDLE_PROVIDER:"oanda-practice",HELIX_OANDA_DATA_PERMISSION:"confirmed",OANDA_API_TOKEN:"test-only-token"};
+await assert.rejects(feed("M1",{}),/NOT_AUTHORIZED/);
+await assert.rejects(feed("M1",{...env,OANDA_API_TOKEN:""}),/CREDENTIALS/);
+const [a,b]=await Promise.all([feed("M1",env),feed("M1",env)]);assert.equal(calls,1);assert.equal(a.feedId,b.feedId);assert(!JSON.stringify(a).includes(env.OANDA_API_TOKEN));
+await feed("M1",env);assert.equal(calls,1);
+clock+=31000;fail=true;const stale=await feed("M1",env);assert.equal(stale.frameError,"REFRESH_FAILED");assert.equal(stale.generatedAt,a.generatedAt);assert.equal(calls,2);
+console.log("OANDA candle feed: auth gate, source, closure, caching and stale fallback passed");

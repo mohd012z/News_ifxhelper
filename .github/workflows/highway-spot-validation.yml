@@ -16,6 +16,7 @@ jobs:
           node-version: '20'
       - run: npm ci
       - run: npm run test:highway-spot
+      - run: npm run test:oanda-candles
       - run: npm run test:bbma-chart-ohlc
       - run: npm run test:worker
       - run: npm run test:no-public-credentials
