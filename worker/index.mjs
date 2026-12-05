@@ -264,7 +264,7 @@ async function candlesRoute(url) {
     try {
       const snap = await snapResp.json();
       const bars = snap && snap.bars && snap.bars[tf];
-      if (Array.isArray(bars) && bars.length) {
+      if (snap.source === 'dukascopy xauusd (bid, spot)' && Array.isArray(bars) && bars.length) {
         return new Response(JSON.stringify(candlePayload(
           tf, bars.slice(-limit),
           (snap.source || "candles-auto.json (dukascopy)") + " @ " + (snap.generatedAt || "?"),
@@ -274,59 +274,7 @@ async function candlesRoute(url) {
     } catch (e) { /* malformed snapshot -> yahoo fallback */ }
   }
 
-  // 2) Fallback: live keyless Yahoo (rate-limited; one 422 range-shrink + one
-  //    429 retry, then 502 with the reason for observability).
-  let upstream;
-  let range = cfg.range;
-  try {
-    for (let attempt = 0; attempt < 3; attempt++) {
-      upstream = await fetch(`${YAHOO_BASE}GC=F?interval=${cfg.interval}&range=${range}`, {
-        cache: "no-store",
-        headers: { "User-Agent": YAHOO_UA, "Accept": "application/json" }
-      });
-      if (upstream.status === 422 && cfg.fallbackRange && range !== cfg.fallbackRange) {
-        range = cfg.fallbackRange; // >10k-bar response cap
-        continue;
-      }
-      if (upstream.status === 429) {
-        await new Promise((r) => setTimeout(r, 400));
-        continue;
-      }
-      break;
-    }
-  } catch (e) {
-    upstream = null;
-  }
-  let doc = null;
-  if (upstream && upstream.ok) {
-    try { doc = await upstream.json(); } catch (e) { doc = null; }
-    if (!doc || !doc.chart || !doc.chart.result || !doc.chart.result[0] ||
-        !Array.isArray(doc.chart.result[0].timestamp) || doc.chart.error) doc = null;
-  }
-  if (!doc) {
-    const st = upstream ? upstream.status : 0;
-    return new Response(JSON.stringify({ error: "no snapshot + yahoo " + st, ok: false }), { status: 502, headers: jsonHead });
-  }
-  const res = doc.chart.result[0];
-  const q = res.indicators && res.indicators.quote && res.indicators.quote[0];
-  if (!q) return new Response(JSON.stringify({ error: "no quote", ok: false }), { status: 502, headers: jsonHead });
-  const raw = [];
-  for (let i = 0; i < res.timestamp.length; i++) {
-    const o = q.open[i], h = q.high[i], l = q.low[i], c = q.close[i];
-    if (o == null || h == null || l == null || c == null) continue;
-    raw.push({ t: res.timestamp[i] * 1000, o: +o, h: +h, l: +l, c: +c });
-  }
-  const bars = cfg.aggregate ? aggregateBars(raw, cfg.baseMs, cfg.limit) : raw.slice(-cfg.limit);
-  if (!bars.length) {
-    return new Response(JSON.stringify({ error: "no bars", ok: false }), { status: 502, headers: jsonHead });
-  }
-  const last = bars[bars.length - 1];
-  return new Response(JSON.stringify(candlePayload(
-    tf, bars,
-    "yahoo GC=F (futures proxy) @ " + new Date().toISOString(),
-    null,
-    res.meta ? res.meta.regularMarketPrice : last.c
-  )), { status: 200, headers: jsonHead });
+  return new Response(JSON.stringify({error:"validated XAU/USD spot snapshot unavailable",ok:false}),{status:503,headers:jsonHead});
 }
 
 export default {

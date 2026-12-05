@@ -21,7 +21,7 @@
  * v14: 2026-11-12 - Elliott Wave v2.9 read-only overlay (lib/elliott-wave.js) +
  *       BBMA EW enhancer (lib/bbma-ew-enhance.js); both marked volatile; cache bump.
  */
-const CACHE = "xaudesk-v17";
+const CACHE = "xaudesk-v18";
 const VOLATILE = new Set([
   "/",
   "/index.html",
