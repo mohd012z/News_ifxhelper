@@ -27,4 +27,7 @@ assert(!window.BBMA_RUNTIME.event,'no fabricated event');
 assert.equal(rt.seedReal('H1',[{...row,t:now-7200000}],source),false,'reject older snapshot');
 const fv=fs.readFileSync('bbma-fullview.js','utf8');
 assert(fv.includes('function barKey(bars)'));assert(fv.includes('b.open,b.high,b.low,b.close'));
+const dashboard=fs.readFileSync('bbma-dashboard-ui.js','utf8');
+assert(dashboard.includes('var ev=nextCalendarEvent()'));
+assert(dashboard.includes("ns.dataset.sec='news'"));
 console.log('News routes and spot candle integrity passed');

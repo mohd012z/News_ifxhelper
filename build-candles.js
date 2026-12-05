@@ -42,7 +42,7 @@ function isoDaysAgo(n) {
   return new Date(Date.now() - n * 86400000).toISOString().slice(0, 10);
 }
 function isoToday() {
-  return new Date(Date.now() + 3600000).toISOString().slice(0, 10); // +1h: `to` is exclusive
+  return new Date(Date.now() + 86400000).toISOString().slice(0, 10); // next UTC date, exclusive
 }
 
 // ISO-8601 week bucketing (weeks start Monday 00:00 UTC) — same boundaries
@@ -86,7 +86,7 @@ async function fetchTf(tf, fromDays, limit, resample) {
   // dukascopy-node candles: [timeMs, open, high, low, close, volume]
   const bars = rows
     .filter((r) => Array.isArray(r) && r.length >= 5 &&
-      Number.isFinite(r[0]) && Number.isFinite(r[1]) &&
+      Number.isFinite(r[0]) && r[0]>0 && r[0]<=Date.now() && Number.isFinite(r[1]) &&
       Number.isFinite(r[2]) && Number.isFinite(r[3]) && Number.isFinite(r[4]) && Math.min(r[1],r[2],r[3],r[4])>0 && r[2]>=Math.max(r[1],r[3],r[4]) && r[3]<=Math.min(r[1],r[2],r[4]))
     .map((r) => ({ t: r[0], o: +r[1], h: +r[2], l: +r[3], c: +r[4] }));
   // Strictly-ascending dedupe (Yahoo-style guards apply to the client too).

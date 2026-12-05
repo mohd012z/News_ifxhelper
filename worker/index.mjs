@@ -198,8 +198,7 @@ async function liveCalendar() {
 // feed class TradingView charts; listed since 2003, ~24k ticks/hour), built by
 // build-candles.js and committed every 30 min by the local poller. Served via
 // the GitHub/jsDelivr CDN proxy = no rate limits, no 429s, ~200ms.
-// Fallback: live keyless Yahoo v8 GC=F (rate-limited; last-ditch only).
-// The app's live-tick merge completes the freshest bar on top of either source.
+// Spot only: fail closed if no validated spot snapshot is available.
 const TF_LIMIT = { M5: 240, M15: 240, M30: 240, H1: 240, H4: 240, D1: 240, W1: 240, MN1: 240 };
 const TF_YAHOO = {
   M5: { interval: "5m", range: "1mo", baseMs: 300000, limit: 240 },
@@ -264,14 +263,14 @@ async function candlesRoute(url) {
     try {
       const snap = await snapResp.json();
       const bars = snap && snap.bars && snap.bars[tf];
-      if (snap.source === 'dukascopy xauusd (bid, spot)' && Array.isArray(bars) && bars.length) {
+      if (snap.source === 'dukascopy xauusd (bid, spot)' && Array.isArray(bars) && bars.length && bars.every((b,i)=>b&&[b.t,b.o,b.h,b.l,b.c].every(Number.isFinite)&&b.t>0&&b.t<=Date.now()&&Math.min(b.o,b.h,b.l,b.c)>0&&b.h>=Math.max(b.o,b.c,b.l)&&b.l<=Math.min(b.o,b.c,b.h)&&(!i||b.t>bars[i-1].t))) {
         return new Response(JSON.stringify(candlePayload(
           tf, bars.slice(-limit),
           (snap.source || "candles-auto.json (dukascopy)") + " @ " + (snap.generatedAt || "?"),
           snap.generatedAt
         )), { status: 200, headers: jsonHead });
       }
-    } catch (e) { /* malformed snapshot -> yahoo fallback */ }
+    } catch (e) { /* malformed snapshot -> fail closed */ }
   }
 
   return new Response(JSON.stringify({error:"validated XAU/USD spot snapshot unavailable",ok:false}),{status:503,headers:jsonHead});
