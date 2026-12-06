@@ -1710,97 +1710,6 @@
       }
     },
     {
-      "key": "news:crypto:Goldman lowers year-end gold price forecast on hawkish Fed shift",
-      "tabId": "crypto",
-      "kind": "news",
-      "title": "Goldman lowers year-end gold price forecast on hawkish Fed shift",
-      "url": "https://www.investing.com/news/commodities-news/goldman-lowers-yearend-gold-price-forecast-on-hawkish-fed-shift-5006662",
-      "impactScore": -0.08,
-      "priceSource": "coinbase:BTC-USD",
-      "priceSymbol": "BTC-USD",
-      "priceAtDetect": 75279.16,
-      "createdAt": "2026-11-06T14:33:50.876Z",
-      "checkpoints": [
-        {
-          "key": "M1",
-          "minutes": 1,
-          "dueAt": "2026-11-06T14:34:50.876Z",
-          "capturedAt": "2026-11-06T15:03:58.027Z",
-          "price": 75129.13,
-          "realizedPct": -0.199
-        },
-        {
-          "key": "M5",
-          "minutes": 5,
-          "dueAt": "2026-11-06T14:38:50.876Z",
-          "capturedAt": "2026-11-06T15:03:58.027Z",
-          "price": 75129.13,
-          "realizedPct": -0.199
-        },
-        {
-          "key": "M15",
-          "minutes": 15,
-          "dueAt": "2026-11-06T14:48:50.876Z",
-          "capturedAt": "2026-11-06T15:03:58.027Z",
-          "price": 75129.13,
-          "realizedPct": -0.199
-        },
-        {
-          "key": "M30",
-          "minutes": 30,
-          "dueAt": "2026-11-06T15:03:50.876Z",
-          "capturedAt": "2026-11-06T15:03:58.027Z",
-          "price": 75129.13,
-          "realizedPct": -0.199
-        },
-        {
-          "key": "H1",
-          "minutes": 60,
-          "dueAt": "2026-11-06T15:33:50.876Z",
-          "capturedAt": "2026-11-06T15:36:08.735Z",
-          "price": 75238.04,
-          "realizedPct": -0.055
-        },
-        {
-          "key": "H4",
-          "minutes": 240,
-          "dueAt": "2026-11-06T18:33:50.876Z",
-          "capturedAt": "2026-11-06T18:36:10.334Z",
-          "price": 75838.81,
-          "realizedPct": 0.743
-        },
-        {
-          "key": "D1",
-          "minutes": 1440,
-          "dueAt": "2026-11-07T14:33:50.876Z",
-          "capturedAt": "2026-11-07T18:15:57.224Z",
-          "price": 75774.21,
-          "realizedPct": 0.658
-        },
-        {
-          "key": "W1",
-          "minutes": 10080,
-          "dueAt": "2026-11-13T14:33:50.876Z",
-          "capturedAt": "2026-11-13T14:41:57.944Z",
-          "price": 69218.75,
-          "realizedPct": -8.051
-        },
-        {
-          "key": "MN1",
-          "minutes": 43200,
-          "dueAt": "2026-12-06T14:33:50.876Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
-        }
-      ],
-      "reaction": {
-        "state": "OBSERVING",
-        "mfePct": 0.743,
-        "maePct": -8.051
-      }
-    },
-    {
       "key": "news:forex:Goldman lowers year-end gold price forecast on hawkish Fed shift",
       "tabId": "forex",
       "kind": "news",
@@ -2071,279 +1980,6 @@
         "state": "OBSERVING",
         "mfePct": 0.805,
         "maePct": -3.883
-      }
-    },
-    {
-      "key": "news:crypto:CEE FX: CNB dovish shift and NBP hawkish turn – ING",
-      "tabId": "crypto",
-      "kind": "news",
-      "title": "CEE FX: CNB dovish shift and NBP hawkish turn – ING",
-      "url": "https://www.fxstreet.com/news/cee-fx-cnb-dovish-shift-and-nbp-hawkish-turn-ing-202611061412",
-      "impactScore": -0.08,
-      "priceSource": "coinbase:BTC-USD",
-      "priceSymbol": "BTC-USD",
-      "priceAtDetect": 75129.13,
-      "createdAt": "2026-11-06T15:03:58.027Z",
-      "checkpoints": [
-        {
-          "key": "M1",
-          "minutes": 1,
-          "dueAt": "2026-11-06T15:04:58.027Z",
-          "capturedAt": "2026-11-06T15:06:08.015Z",
-          "price": 74830,
-          "realizedPct": -0.398
-        },
-        {
-          "key": "M5",
-          "minutes": 5,
-          "dueAt": "2026-11-06T15:08:58.027Z",
-          "capturedAt": "2026-11-06T15:36:08.735Z",
-          "price": 75238.04,
-          "realizedPct": 0.145
-        },
-        {
-          "key": "M15",
-          "minutes": 15,
-          "dueAt": "2026-11-06T15:18:58.027Z",
-          "capturedAt": "2026-11-06T15:36:08.735Z",
-          "price": 75238.04,
-          "realizedPct": 0.145
-        },
-        {
-          "key": "M30",
-          "minutes": 30,
-          "dueAt": "2026-11-06T15:33:58.027Z",
-          "capturedAt": "2026-11-06T15:36:08.735Z",
-          "price": 75238.04,
-          "realizedPct": 0.145
-        },
-        {
-          "key": "H1",
-          "minutes": 60,
-          "dueAt": "2026-11-06T16:03:58.027Z",
-          "capturedAt": "2026-11-06T16:06:09.186Z",
-          "price": 75576.27,
-          "realizedPct": 0.595
-        },
-        {
-          "key": "H4",
-          "minutes": 240,
-          "dueAt": "2026-11-06T19:03:58.027Z",
-          "capturedAt": "2026-11-06T19:06:11.398Z",
-          "price": 75666.83,
-          "realizedPct": 0.716
-        },
-        {
-          "key": "D1",
-          "minutes": 1440,
-          "dueAt": "2026-11-07T15:03:58.027Z",
-          "capturedAt": "2026-11-07T18:15:57.224Z",
-          "price": 75774.21,
-          "realizedPct": 0.859
-        },
-        {
-          "key": "W1",
-          "minutes": 10080,
-          "dueAt": "2026-11-13T15:03:58.027Z",
-          "capturedAt": "2026-11-13T15:11:59.876Z",
-          "price": 68689.56,
-          "realizedPct": -8.571
-        },
-        {
-          "key": "MN1",
-          "minutes": 43200,
-          "dueAt": "2026-12-06T15:03:58.027Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
-        }
-      ],
-      "reaction": {
-        "state": "OBSERVING",
-        "mfePct": 0.859,
-        "maePct": -8.571
-      }
-    },
-    {
-      "key": "news:crypto:Mexican Peso: Banxico cut leaves Peso vulnerable – ING",
-      "tabId": "crypto",
-      "kind": "news",
-      "title": "Mexican Peso: Banxico cut leaves Peso vulnerable – ING",
-      "url": "https://www.fxstreet.com/news/mexican-peso-banxico-cut-leaves-peso-vulnerable-ing-202611061347",
-      "impactScore": 0.14,
-      "priceSource": "coinbase:BTC-USD",
-      "priceSymbol": "BTC-USD",
-      "priceAtDetect": 75129.13,
-      "createdAt": "2026-11-06T15:03:58.027Z",
-      "checkpoints": [
-        {
-          "key": "M1",
-          "minutes": 1,
-          "dueAt": "2026-11-06T15:04:58.027Z",
-          "capturedAt": "2026-11-06T15:06:08.015Z",
-          "price": 74830,
-          "realizedPct": -0.398
-        },
-        {
-          "key": "M5",
-          "minutes": 5,
-          "dueAt": "2026-11-06T15:08:58.027Z",
-          "capturedAt": "2026-11-06T15:36:08.735Z",
-          "price": 75238.04,
-          "realizedPct": 0.145
-        },
-        {
-          "key": "M15",
-          "minutes": 15,
-          "dueAt": "2026-11-06T15:18:58.027Z",
-          "capturedAt": "2026-11-06T15:36:08.735Z",
-          "price": 75238.04,
-          "realizedPct": 0.145
-        },
-        {
-          "key": "M30",
-          "minutes": 30,
-          "dueAt": "2026-11-06T15:33:58.027Z",
-          "capturedAt": "2026-11-06T15:36:08.735Z",
-          "price": 75238.04,
-          "realizedPct": 0.145
-        },
-        {
-          "key": "H1",
-          "minutes": 60,
-          "dueAt": "2026-11-06T16:03:58.027Z",
-          "capturedAt": "2026-11-06T16:06:09.186Z",
-          "price": 75576.27,
-          "realizedPct": 0.595
-        },
-        {
-          "key": "H4",
-          "minutes": 240,
-          "dueAt": "2026-11-06T19:03:58.027Z",
-          "capturedAt": "2026-11-06T19:06:11.398Z",
-          "price": 75666.83,
-          "realizedPct": 0.716
-        },
-        {
-          "key": "D1",
-          "minutes": 1440,
-          "dueAt": "2026-11-07T15:03:58.027Z",
-          "capturedAt": "2026-11-07T18:15:57.224Z",
-          "price": 75774.21,
-          "realizedPct": 0.859
-        },
-        {
-          "key": "W1",
-          "minutes": 10080,
-          "dueAt": "2026-11-13T15:03:58.027Z",
-          "capturedAt": "2026-11-13T15:11:59.876Z",
-          "price": 68689.56,
-          "realizedPct": -8.571
-        },
-        {
-          "key": "MN1",
-          "minutes": 43200,
-          "dueAt": "2026-12-06T15:03:58.027Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
-        }
-      ],
-      "reaction": {
-        "state": "OBSERVING",
-        "mfePct": 0.859,
-        "maePct": -8.571
-      }
-    },
-    {
-      "key": "news:crypto:British Pound: Hawkish BoE but Pound upside capped – Commerzbank",
-      "tabId": "crypto",
-      "kind": "news",
-      "title": "British Pound: Hawkish BoE but Pound upside capped – Commerzbank",
-      "url": "https://www.fxstreet.com/news/british-pound-hawkish-boe-but-pound-upside-capped-commerzbank-202611061320",
-      "impactScore": -0.23,
-      "priceSource": "coinbase:BTC-USD",
-      "priceSymbol": "BTC-USD",
-      "priceAtDetect": 75129.13,
-      "createdAt": "2026-11-06T15:03:58.027Z",
-      "checkpoints": [
-        {
-          "key": "M1",
-          "minutes": 1,
-          "dueAt": "2026-11-06T15:04:58.027Z",
-          "capturedAt": "2026-11-06T15:06:08.015Z",
-          "price": 74830,
-          "realizedPct": -0.398
-        },
-        {
-          "key": "M5",
-          "minutes": 5,
-          "dueAt": "2026-11-06T15:08:58.027Z",
-          "capturedAt": "2026-11-06T15:36:08.735Z",
-          "price": 75238.04,
-          "realizedPct": 0.145
-        },
-        {
-          "key": "M15",
-          "minutes": 15,
-          "dueAt": "2026-11-06T15:18:58.027Z",
-          "capturedAt": "2026-11-06T15:36:08.735Z",
-          "price": 75238.04,
-          "realizedPct": 0.145
-        },
-        {
-          "key": "M30",
-          "minutes": 30,
-          "dueAt": "2026-11-06T15:33:58.027Z",
-          "capturedAt": "2026-11-06T15:36:08.735Z",
-          "price": 75238.04,
-          "realizedPct": 0.145
-        },
-        {
-          "key": "H1",
-          "minutes": 60,
-          "dueAt": "2026-11-06T16:03:58.027Z",
-          "capturedAt": "2026-11-06T16:06:09.186Z",
-          "price": 75576.27,
-          "realizedPct": 0.595
-        },
-        {
-          "key": "H4",
-          "minutes": 240,
-          "dueAt": "2026-11-06T19:03:58.027Z",
-          "capturedAt": "2026-11-06T19:06:11.398Z",
-          "price": 75666.83,
-          "realizedPct": 0.716
-        },
-        {
-          "key": "D1",
-          "minutes": 1440,
-          "dueAt": "2026-11-07T15:03:58.027Z",
-          "capturedAt": "2026-11-07T18:15:57.224Z",
-          "price": 75774.21,
-          "realizedPct": 0.859
-        },
-        {
-          "key": "W1",
-          "minutes": 10080,
-          "dueAt": "2026-11-13T15:03:58.027Z",
-          "capturedAt": "2026-11-13T15:11:59.876Z",
-          "price": 68689.56,
-          "realizedPct": -8.571
-        },
-        {
-          "key": "MN1",
-          "minutes": 43200,
-          "dueAt": "2026-12-06T15:03:58.027Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
-        }
-      ],
-      "reaction": {
-        "state": "OBSERVING",
-        "mfePct": 0.859,
-        "maePct": -8.571
       }
     },
     {
@@ -2708,97 +2344,6 @@
         "state": "OBSERVING",
         "mfePct": 0.285,
         "maePct": -4.739
-      }
-    },
-    {
-      "key": "news:crypto:Japanese Yen loses ground as upbeat US NFP reinforces hawkish Fed outlook",
-      "tabId": "crypto",
-      "kind": "news",
-      "title": "Japanese Yen loses ground as upbeat US NFP reinforces hawkish Fed outlook",
-      "url": "https://www.fxstreet.com/news/japanese-yen-loses-ground-as-upbeat-us-nfp-reinforces-hawkish-fed-outlook-202611061523",
-      "impactScore": -0.24,
-      "priceSource": "coinbase:BTC-USD",
-      "priceSymbol": "BTC-USD",
-      "priceAtDetect": 75576.27,
-      "createdAt": "2026-11-06T16:06:09.187Z",
-      "checkpoints": [
-        {
-          "key": "M1",
-          "minutes": 1,
-          "dueAt": "2026-11-06T16:07:09.187Z",
-          "capturedAt": "2026-11-06T16:36:09.174Z",
-          "price": 75750.98,
-          "realizedPct": 0.231
-        },
-        {
-          "key": "M5",
-          "minutes": 5,
-          "dueAt": "2026-11-06T16:11:09.187Z",
-          "capturedAt": "2026-11-06T16:36:09.174Z",
-          "price": 75750.98,
-          "realizedPct": 0.231
-        },
-        {
-          "key": "M15",
-          "minutes": 15,
-          "dueAt": "2026-11-06T16:21:09.187Z",
-          "capturedAt": "2026-11-06T16:36:09.174Z",
-          "price": 75750.98,
-          "realizedPct": 0.231
-        },
-        {
-          "key": "M30",
-          "minutes": 30,
-          "dueAt": "2026-11-06T16:36:09.187Z",
-          "capturedAt": "2026-11-06T17:06:09.249Z",
-          "price": 75925.61,
-          "realizedPct": 0.462
-        },
-        {
-          "key": "H1",
-          "minutes": 60,
-          "dueAt": "2026-11-06T17:06:09.187Z",
-          "capturedAt": "2026-11-06T17:06:09.249Z",
-          "price": 75925.61,
-          "realizedPct": 0.462
-        },
-        {
-          "key": "H4",
-          "minutes": 240,
-          "dueAt": "2026-11-06T20:06:09.187Z",
-          "capturedAt": "2026-11-06T20:06:09.366Z",
-          "price": 75769.04,
-          "realizedPct": 0.255
-        },
-        {
-          "key": "D1",
-          "minutes": 1440,
-          "dueAt": "2026-11-07T16:06:09.187Z",
-          "capturedAt": "2026-11-07T18:15:57.224Z",
-          "price": 75774.21,
-          "realizedPct": 0.262
-        },
-        {
-          "key": "W1",
-          "minutes": 10080,
-          "dueAt": "2026-11-13T16:06:09.187Z",
-          "capturedAt": "2026-11-13T16:11:59.505Z",
-          "price": 68618.13,
-          "realizedPct": -9.207
-        },
-        {
-          "key": "MN1",
-          "minutes": 43200,
-          "dueAt": "2026-12-06T16:06:09.187Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
-        }
-      ],
-      "reaction": {
-        "state": "OBSERVING",
-        "mfePct": 0.462,
-        "maePct": -9.207
       }
     },
     {
@@ -12813,6 +12358,466 @@
     }
   ],
   "results": [
+    {
+      "key": "news:crypto:Japanese Yen loses ground as upbeat US NFP reinforces hawkish Fed outlook",
+      "tabId": "crypto",
+      "kind": "news",
+      "title": "Japanese Yen loses ground as upbeat US NFP reinforces hawkish Fed outlook",
+      "url": "https://www.fxstreet.com/news/japanese-yen-loses-ground-as-upbeat-us-nfp-reinforces-hawkish-fed-outlook-202611061523",
+      "impactScore": -0.24,
+      "priceSource": "coinbase:BTC-USD",
+      "priceSymbol": "BTC-USD",
+      "priceAtDetect": 75576.27,
+      "createdAt": "2026-11-06T16:06:09.187Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-11-06T16:07:09.187Z",
+          "capturedAt": "2026-11-06T16:36:09.174Z",
+          "price": 75750.98,
+          "realizedPct": 0.231
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-11-06T16:11:09.187Z",
+          "capturedAt": "2026-11-06T16:36:09.174Z",
+          "price": 75750.98,
+          "realizedPct": 0.231
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-11-06T16:21:09.187Z",
+          "capturedAt": "2026-11-06T16:36:09.174Z",
+          "price": 75750.98,
+          "realizedPct": 0.231
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-11-06T16:36:09.187Z",
+          "capturedAt": "2026-11-06T17:06:09.249Z",
+          "price": 75925.61,
+          "realizedPct": 0.462
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-11-06T17:06:09.187Z",
+          "capturedAt": "2026-11-06T17:06:09.249Z",
+          "price": 75925.61,
+          "realizedPct": 0.462
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-11-06T20:06:09.187Z",
+          "capturedAt": "2026-11-06T20:06:09.366Z",
+          "price": 75769.04,
+          "realizedPct": 0.255
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-11-07T16:06:09.187Z",
+          "capturedAt": "2026-11-07T18:15:57.224Z",
+          "price": 75774.21,
+          "realizedPct": 0.262
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-11-13T16:06:09.187Z",
+          "capturedAt": "2026-11-13T16:11:59.505Z",
+          "price": 68618.13,
+          "realizedPct": -9.207
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2026-12-06T16:06:09.187Z",
+          "capturedAt": "2026-12-06T17:50:00.609Z",
+          "price": 46350.67,
+          "realizedPct": -38.67
+        }
+      ],
+      "reaction": {
+        "state": "COMPLETE",
+        "mfePct": 0.462,
+        "maePct": -38.67
+      },
+      "completedAt": "2026-12-06T17:50:00.609Z"
+    },
+    {
+      "key": "news:crypto:British Pound: Hawkish BoE but Pound upside capped – Commerzbank",
+      "tabId": "crypto",
+      "kind": "news",
+      "title": "British Pound: Hawkish BoE but Pound upside capped – Commerzbank",
+      "url": "https://www.fxstreet.com/news/british-pound-hawkish-boe-but-pound-upside-capped-commerzbank-202611061320",
+      "impactScore": -0.23,
+      "priceSource": "coinbase:BTC-USD",
+      "priceSymbol": "BTC-USD",
+      "priceAtDetect": 75129.13,
+      "createdAt": "2026-11-06T15:03:58.027Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-11-06T15:04:58.027Z",
+          "capturedAt": "2026-11-06T15:06:08.015Z",
+          "price": 74830,
+          "realizedPct": -0.398
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-11-06T15:08:58.027Z",
+          "capturedAt": "2026-11-06T15:36:08.735Z",
+          "price": 75238.04,
+          "realizedPct": 0.145
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-11-06T15:18:58.027Z",
+          "capturedAt": "2026-11-06T15:36:08.735Z",
+          "price": 75238.04,
+          "realizedPct": 0.145
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-11-06T15:33:58.027Z",
+          "capturedAt": "2026-11-06T15:36:08.735Z",
+          "price": 75238.04,
+          "realizedPct": 0.145
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-11-06T16:03:58.027Z",
+          "capturedAt": "2026-11-06T16:06:09.186Z",
+          "price": 75576.27,
+          "realizedPct": 0.595
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-11-06T19:03:58.027Z",
+          "capturedAt": "2026-11-06T19:06:11.398Z",
+          "price": 75666.83,
+          "realizedPct": 0.716
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-11-07T15:03:58.027Z",
+          "capturedAt": "2026-11-07T18:15:57.224Z",
+          "price": 75774.21,
+          "realizedPct": 0.859
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-11-13T15:03:58.027Z",
+          "capturedAt": "2026-11-13T15:11:59.876Z",
+          "price": 68689.56,
+          "realizedPct": -8.571
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2026-12-06T15:03:58.027Z",
+          "capturedAt": "2026-12-06T17:50:00.609Z",
+          "price": 46350.67,
+          "realizedPct": -38.305
+        }
+      ],
+      "reaction": {
+        "state": "COMPLETE",
+        "mfePct": 0.859,
+        "maePct": -38.305
+      },
+      "completedAt": "2026-12-06T17:50:00.609Z"
+    },
+    {
+      "key": "news:crypto:Mexican Peso: Banxico cut leaves Peso vulnerable – ING",
+      "tabId": "crypto",
+      "kind": "news",
+      "title": "Mexican Peso: Banxico cut leaves Peso vulnerable – ING",
+      "url": "https://www.fxstreet.com/news/mexican-peso-banxico-cut-leaves-peso-vulnerable-ing-202611061347",
+      "impactScore": 0.14,
+      "priceSource": "coinbase:BTC-USD",
+      "priceSymbol": "BTC-USD",
+      "priceAtDetect": 75129.13,
+      "createdAt": "2026-11-06T15:03:58.027Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-11-06T15:04:58.027Z",
+          "capturedAt": "2026-11-06T15:06:08.015Z",
+          "price": 74830,
+          "realizedPct": -0.398
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-11-06T15:08:58.027Z",
+          "capturedAt": "2026-11-06T15:36:08.735Z",
+          "price": 75238.04,
+          "realizedPct": 0.145
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-11-06T15:18:58.027Z",
+          "capturedAt": "2026-11-06T15:36:08.735Z",
+          "price": 75238.04,
+          "realizedPct": 0.145
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-11-06T15:33:58.027Z",
+          "capturedAt": "2026-11-06T15:36:08.735Z",
+          "price": 75238.04,
+          "realizedPct": 0.145
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-11-06T16:03:58.027Z",
+          "capturedAt": "2026-11-06T16:06:09.186Z",
+          "price": 75576.27,
+          "realizedPct": 0.595
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-11-06T19:03:58.027Z",
+          "capturedAt": "2026-11-06T19:06:11.398Z",
+          "price": 75666.83,
+          "realizedPct": 0.716
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-11-07T15:03:58.027Z",
+          "capturedAt": "2026-11-07T18:15:57.224Z",
+          "price": 75774.21,
+          "realizedPct": 0.859
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-11-13T15:03:58.027Z",
+          "capturedAt": "2026-11-13T15:11:59.876Z",
+          "price": 68689.56,
+          "realizedPct": -8.571
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2026-12-06T15:03:58.027Z",
+          "capturedAt": "2026-12-06T17:50:00.609Z",
+          "price": 46350.67,
+          "realizedPct": -38.305
+        }
+      ],
+      "reaction": {
+        "state": "COMPLETE",
+        "mfePct": 0.859,
+        "maePct": -38.305
+      },
+      "completedAt": "2026-12-06T17:50:00.609Z"
+    },
+    {
+      "key": "news:crypto:CEE FX: CNB dovish shift and NBP hawkish turn – ING",
+      "tabId": "crypto",
+      "kind": "news",
+      "title": "CEE FX: CNB dovish shift and NBP hawkish turn – ING",
+      "url": "https://www.fxstreet.com/news/cee-fx-cnb-dovish-shift-and-nbp-hawkish-turn-ing-202611061412",
+      "impactScore": -0.08,
+      "priceSource": "coinbase:BTC-USD",
+      "priceSymbol": "BTC-USD",
+      "priceAtDetect": 75129.13,
+      "createdAt": "2026-11-06T15:03:58.027Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-11-06T15:04:58.027Z",
+          "capturedAt": "2026-11-06T15:06:08.015Z",
+          "price": 74830,
+          "realizedPct": -0.398
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-11-06T15:08:58.027Z",
+          "capturedAt": "2026-11-06T15:36:08.735Z",
+          "price": 75238.04,
+          "realizedPct": 0.145
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-11-06T15:18:58.027Z",
+          "capturedAt": "2026-11-06T15:36:08.735Z",
+          "price": 75238.04,
+          "realizedPct": 0.145
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-11-06T15:33:58.027Z",
+          "capturedAt": "2026-11-06T15:36:08.735Z",
+          "price": 75238.04,
+          "realizedPct": 0.145
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-11-06T16:03:58.027Z",
+          "capturedAt": "2026-11-06T16:06:09.186Z",
+          "price": 75576.27,
+          "realizedPct": 0.595
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-11-06T19:03:58.027Z",
+          "capturedAt": "2026-11-06T19:06:11.398Z",
+          "price": 75666.83,
+          "realizedPct": 0.716
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-11-07T15:03:58.027Z",
+          "capturedAt": "2026-11-07T18:15:57.224Z",
+          "price": 75774.21,
+          "realizedPct": 0.859
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-11-13T15:03:58.027Z",
+          "capturedAt": "2026-11-13T15:11:59.876Z",
+          "price": 68689.56,
+          "realizedPct": -8.571
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2026-12-06T15:03:58.027Z",
+          "capturedAt": "2026-12-06T17:50:00.609Z",
+          "price": 46350.67,
+          "realizedPct": -38.305
+        }
+      ],
+      "reaction": {
+        "state": "COMPLETE",
+        "mfePct": 0.859,
+        "maePct": -38.305
+      },
+      "completedAt": "2026-12-06T17:50:00.609Z"
+    },
+    {
+      "key": "news:crypto:Goldman lowers year-end gold price forecast on hawkish Fed shift",
+      "tabId": "crypto",
+      "kind": "news",
+      "title": "Goldman lowers year-end gold price forecast on hawkish Fed shift",
+      "url": "https://www.investing.com/news/commodities-news/goldman-lowers-yearend-gold-price-forecast-on-hawkish-fed-shift-5006662",
+      "impactScore": -0.08,
+      "priceSource": "coinbase:BTC-USD",
+      "priceSymbol": "BTC-USD",
+      "priceAtDetect": 75279.16,
+      "createdAt": "2026-11-06T14:33:50.876Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-11-06T14:34:50.876Z",
+          "capturedAt": "2026-11-06T15:03:58.027Z",
+          "price": 75129.13,
+          "realizedPct": -0.199
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-11-06T14:38:50.876Z",
+          "capturedAt": "2026-11-06T15:03:58.027Z",
+          "price": 75129.13,
+          "realizedPct": -0.199
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-11-06T14:48:50.876Z",
+          "capturedAt": "2026-11-06T15:03:58.027Z",
+          "price": 75129.13,
+          "realizedPct": -0.199
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-11-06T15:03:50.876Z",
+          "capturedAt": "2026-11-06T15:03:58.027Z",
+          "price": 75129.13,
+          "realizedPct": -0.199
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-11-06T15:33:50.876Z",
+          "capturedAt": "2026-11-06T15:36:08.735Z",
+          "price": 75238.04,
+          "realizedPct": -0.055
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-11-06T18:33:50.876Z",
+          "capturedAt": "2026-11-06T18:36:10.334Z",
+          "price": 75838.81,
+          "realizedPct": 0.743
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-11-07T14:33:50.876Z",
+          "capturedAt": "2026-11-07T18:15:57.224Z",
+          "price": 75774.21,
+          "realizedPct": 0.658
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-11-13T14:33:50.876Z",
+          "capturedAt": "2026-11-13T14:41:57.944Z",
+          "price": 69218.75,
+          "realizedPct": -8.051
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2026-12-06T14:33:50.876Z",
+          "capturedAt": "2026-12-06T17:50:00.609Z",
+          "price": 46350.67,
+          "realizedPct": -38.428
+        }
+      ],
+      "reaction": {
+        "state": "COMPLETE",
+        "mfePct": 0.743,
+        "maePct": -38.428
+      },
+      "completedAt": "2026-12-06T17:50:00.609Z"
+    },
     {
       "key": "news:crypto:Bank of England hikes interest rate for the first time since Iran war, warns inflation will near 5%",
       "tabId": "crypto",
@@ -29168,81 +29173,6 @@
       "settleAt": "2026-09-23T13:40:52.045Z",
       "priceAtSettle": 84271.6,
       "realizedPct": -1.36,
-      "verdict": "correct",
-      "settledAt": "2026-09-23T17:45:11.841Z"
-    },
-    {
-      "key": "news:crypto:Silver Price Forecast: Daily range holds, but 4-hour chart turns bearish",
-      "tabId": "crypto",
-      "kind": "news",
-      "title": "Silver Price Forecast: Daily range holds, but 4-hour chart turns bearish",
-      "url": "https://www.fxstreet.com/news/silver-price-forecast-daily-range-holds-but-4-hour-chart-turns-bearish-202609231219",
-      "predictedPct": -0.14,
-      "priceAtDetect": 85434.83,
-      "createdAt": "2026-09-23T12:55:52.045Z",
-      "settleAt": "2026-09-23T13:40:52.045Z",
-      "priceAtSettle": 84271.6,
-      "realizedPct": -1.36,
-      "verdict": "correct",
-      "settledAt": "2026-09-23T17:45:11.841Z"
-    },
-    {
-      "key": "news:crypto:Gold falls as Fed rate hike bets lift US Dollar to two-month high",
-      "tabId": "crypto",
-      "kind": "news",
-      "title": "Gold falls as Fed rate hike bets lift US Dollar to two-month high",
-      "url": "https://www.fxstreet.com/news/gold-falls-as-fed-rate-hike-bets-lift-us-dollar-to-two-month-high-202609231100",
-      "predictedPct": -0.14,
-      "priceAtDetect": 85434.83,
-      "createdAt": "2026-09-23T12:55:52.044Z",
-      "settleAt": "2026-09-23T13:40:52.044Z",
-      "priceAtSettle": 84271.6,
-      "realizedPct": -1.36,
-      "verdict": "correct",
-      "settledAt": "2026-09-23T17:45:11.841Z"
-    },
-    {
-      "key": "news:crypto:Sterling today: Pound slips as dollar resilience builds on hawkish Fed bets",
-      "tabId": "crypto",
-      "kind": "news",
-      "title": "Sterling today: Pound slips as dollar resilience builds on hawkish Fed bets",
-      "url": "https://www.investing.com/news/forex-news/sterling-today-pound-slips-as-dollar-resilience-builds-on-hawkish-fed-bets-4912384",
-      "predictedPct": -0.14,
-      "priceAtDetect": 85434.83,
-      "createdAt": "2026-09-23T12:55:52.044Z",
-      "settleAt": "2026-09-23T13:40:52.044Z",
-      "priceAtSettle": 84271.6,
-      "realizedPct": -1.36,
-      "verdict": "correct",
-      "settledAt": "2026-09-23T17:45:11.841Z"
-    },
-    {
-      "key": "news:crypto:U.S. bonds consolidates as energy de-escalation signals balance hawkish bets",
-      "tabId": "crypto",
-      "kind": "news",
-      "title": "U.S. bonds consolidates as energy de-escalation signals balance hawkish bets",
-      "url": "https://www.investing.com/news/forex-news/euro-yields-drop-as-crude-gas-pull-back-on-prospective-usiran-breakthrough-4912156",
-      "predictedPct": -0.08,
-      "priceAtDetect": 85434.83,
-      "createdAt": "2026-09-23T12:55:52.044Z",
-      "settleAt": "2026-09-23T13:40:52.044Z",
-      "priceAtSettle": 84271.6,
-      "realizedPct": -1.36,
-      "verdict": "correct",
-      "settledAt": "2026-09-23T17:45:11.841Z"
-    },
-    {
-      "key": "news:gold:Silver price falls as Fed tightening bets, US-Iran talks curb safe-haven demand",
-      "tabId": "gold",
-      "kind": "news",
-      "title": "Silver price falls as Fed tightening bets, US-Iran talks curb safe-haven demand",
-      "url": "https://www.fxstreet.com/news/silver-price-falls-as-fed-tightening-bets-us-iran-talks-curb-safe-haven-demand-202609231105",
-      "predictedPct": -0.15,
-      "priceAtDetect": 4339.5,
-      "createdAt": "2026-09-23T12:55:52.044Z",
-      "settleAt": "2026-09-23T13:40:52.044Z",
-      "priceAtSettle": 4316.3,
-      "realizedPct": -0.53,
       "verdict": "correct",
       "settledAt": "2026-09-23T17:45:11.841Z"
     }
