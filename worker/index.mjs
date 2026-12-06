@@ -198,8 +198,7 @@ async function liveCalendar() {
 // feed class TradingView charts; listed since 2003, ~24k ticks/hour), built by
 // build-candles.js and committed every 30 min by the local poller. Served via
 // the GitHub/jsDelivr CDN proxy = no rate limits, no 429s, ~200ms.
-// Fallback: live keyless Yahoo v8 GC=F (rate-limited; last-ditch only).
-// The app's live-tick merge completes the freshest bar on top of either source.
+// Spot only: fail closed if no validated spot snapshot is available.
 const TF_LIMIT = { M5: 240, M15: 240, M30: 240, H1: 240, H4: 240, D1: 240, W1: 240, MN1: 240 };
 const TF_YAHOO = {
   M5: { interval: "5m", range: "1mo", baseMs: 300000, limit: 240 },
@@ -264,69 +263,17 @@ async function candlesRoute(url) {
     try {
       const snap = await snapResp.json();
       const bars = snap && snap.bars && snap.bars[tf];
-      if (Array.isArray(bars) && bars.length) {
+      if (snap.source === 'dukascopy xauusd (bid, spot)' && Array.isArray(bars) && bars.length && bars.every((b,i)=>b&&[b.t,b.o,b.h,b.l,b.c].every(Number.isFinite)&&b.t>0&&b.t<=Date.now()&&Math.min(b.o,b.h,b.l,b.c)>0&&b.h>=Math.max(b.o,b.c,b.l)&&b.l<=Math.min(b.o,b.c,b.h)&&(!i||b.t>bars[i-1].t))) {
         return new Response(JSON.stringify(candlePayload(
           tf, bars.slice(-limit),
           (snap.source || "candles-auto.json (dukascopy)") + " @ " + (snap.generatedAt || "?"),
           snap.generatedAt
         )), { status: 200, headers: jsonHead });
       }
-    } catch (e) { /* malformed snapshot -> yahoo fallback */ }
+    } catch (e) { /* malformed snapshot -> fail closed */ }
   }
 
-  // 2) Fallback: live keyless Yahoo (rate-limited; one 422 range-shrink + one
-  //    429 retry, then 502 with the reason for observability).
-  let upstream;
-  let range = cfg.range;
-  try {
-    for (let attempt = 0; attempt < 3; attempt++) {
-      upstream = await fetch(`${YAHOO_BASE}GC=F?interval=${cfg.interval}&range=${range}`, {
-        cache: "no-store",
-        headers: { "User-Agent": YAHOO_UA, "Accept": "application/json" }
-      });
-      if (upstream.status === 422 && cfg.fallbackRange && range !== cfg.fallbackRange) {
-        range = cfg.fallbackRange; // >10k-bar response cap
-        continue;
-      }
-      if (upstream.status === 429) {
-        await new Promise((r) => setTimeout(r, 400));
-        continue;
-      }
-      break;
-    }
-  } catch (e) {
-    upstream = null;
-  }
-  let doc = null;
-  if (upstream && upstream.ok) {
-    try { doc = await upstream.json(); } catch (e) { doc = null; }
-    if (!doc || !doc.chart || !doc.chart.result || !doc.chart.result[0] ||
-        !Array.isArray(doc.chart.result[0].timestamp) || doc.chart.error) doc = null;
-  }
-  if (!doc) {
-    const st = upstream ? upstream.status : 0;
-    return new Response(JSON.stringify({ error: "no snapshot + yahoo " + st, ok: false }), { status: 502, headers: jsonHead });
-  }
-  const res = doc.chart.result[0];
-  const q = res.indicators && res.indicators.quote && res.indicators.quote[0];
-  if (!q) return new Response(JSON.stringify({ error: "no quote", ok: false }), { status: 502, headers: jsonHead });
-  const raw = [];
-  for (let i = 0; i < res.timestamp.length; i++) {
-    const o = q.open[i], h = q.high[i], l = q.low[i], c = q.close[i];
-    if (o == null || h == null || l == null || c == null) continue;
-    raw.push({ t: res.timestamp[i] * 1000, o: +o, h: +h, l: +l, c: +c });
-  }
-  const bars = cfg.aggregate ? aggregateBars(raw, cfg.baseMs, cfg.limit) : raw.slice(-cfg.limit);
-  if (!bars.length) {
-    return new Response(JSON.stringify({ error: "no bars", ok: false }), { status: 502, headers: jsonHead });
-  }
-  const last = bars[bars.length - 1];
-  return new Response(JSON.stringify(candlePayload(
-    tf, bars,
-    "yahoo GC=F (futures proxy) @ " + new Date().toISOString(),
-    null,
-    res.meta ? res.meta.regularMarketPrice : last.c
-  )), { status: 200, headers: jsonHead });
+  return new Response(JSON.stringify({error:"validated XAU/USD spot snapshot unavailable",ok:false}),{status:503,headers:jsonHead});
 }
 
 export default {

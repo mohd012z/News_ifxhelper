@@ -50,7 +50,7 @@
     var rt = window.BBMARuntime || window.BBMA_RUNTIME || d;
     if (!SD || !rt) return null;
     var sets = rt.candles || rt.ohlc || rt.marketCandles || {};
-    var raw = (sets.H1 || []).slice(-120);
+    var raw = (d.frames&&d.frames.H1&&d.frames.H1.quality==='FRESH' ? (sets.H1 || []) : []).filter(function(c){return Date.parse(c.time)+3600000<=Date.now();}).slice(-120);
     if (!raw.length) return null;
     var candles = raw.map(function (c) {
       var ms = (typeof c.time === 'number') ? c.time : Date.parse(c.time);
@@ -249,7 +249,7 @@
     if (!el) return;
     render();
     setInterval(render, 30000);
-    document.addEventListener('bbma-runtime-updated', render);
+    window.addEventListener('bbma-runtime-updated', render);
     // Re-render promptly when the XAU data signature changes — the runtime seeds
     // a synthetic baseline on load and swaps in real Dukascopy candles shortly
     // after; a signature poll catches that transition (and live price drift) far

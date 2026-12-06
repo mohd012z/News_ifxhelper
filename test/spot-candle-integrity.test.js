@@ -1,0 +1,33 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const html=fs.readFileSync('index.html','utf8');
+const bb=html.match(/<section id="bbma-dashboard"[\s\S]*?<\/section>/)[0];
+const news=html.match(/<section id="bbma-news-section"[\s\S]*?<\/section>/)[0];
+for(const id of ['bbma-news','bbma-news-symbol-advisor']){
+ assert(!bb.includes('id="'+id+'"'));assert(news.includes('id="'+id+'"'));
+}
+assert(bb.includes('id="bbma-proximity"'));assert(news.includes('data-sec="news"'));
+const now=Date.now(),source='dukascopy xauusd (bid, spot)',window={addEventListener(){},dispatchEvent(){}};
+const ctx={window,CustomEvent:function(){},fetch:async()=>({ok:false}),setInterval(){},setTimeout(){},clearTimeout(){},console};
+vm.runInNewContext(fs.readFileSync('bbma-runtime.js','utf8'),ctx);
+const rt=window.BBMARuntime;
+assert.equal(rt.frames.H1.length,0,'no synthetic startup');
+const row={t:now-3600000,o:100,h:110,l:90,c:105};
+assert.equal(rt.seedReal('H1',[row],'yahoo GC=F'),false);
+assert.equal(rt.seedReal('H1',[row],source+' + yahoo GC=F backfill'),false);
+assert.equal(rt.seedReal('H1',[{...row,h:99}],source),false);
+assert.equal(rt.seedReal('H1',[{...row,o:null}],source),false);
+assert.equal(rt.seedReal('H1',[row,row],source),false);
+assert.equal(rt.seedReal('H1',[row,{...row,t:now-7200000}],source),true);
+assert(rt.frames.H1[0]._b<rt.frames.H1[1]._b);
+const before=JSON.stringify(rt.frames.H1);rt.ingest(900,new Date(now).toISOString());
+assert.equal(JSON.stringify(rt.frames.H1),before,'independent quote cannot alter OHLC');
+assert.equal(window.BBMA_RUNTIME.alerts.length,0,'no fabricated alerts');
+assert(!window.BBMA_RUNTIME.event,'no fabricated event');
+assert.equal(rt.seedReal('H1',[{...row,t:now-7200000}],source),false,'reject older snapshot');
+const fv=fs.readFileSync('bbma-fullview.js','utf8');
+assert(fv.includes('function barKey(bars)'));assert(fv.includes('b.open,b.high,b.low,b.close'));
+const dashboard=fs.readFileSync('bbma-dashboard-ui.js','utf8');
+assert(dashboard.includes('var ev=nextCalendarEvent()'));
+assert(dashboard.includes("ns.dataset.sec='news'"));
+console.log('News routes and spot candle integrity passed');
