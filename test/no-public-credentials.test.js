@@ -14,5 +14,7 @@ assert(data.includes('No provider API keys embedded in public client assets'),'c
 assert(!/wss:\/\/ws\.twelvedata\.com\/v1\/quotes\/price\?apikey=[A-Za-z0-9_-]+/.test(data+app+live),'literal Twelve Data websocket credential must not appear in client files');
 
 const runtime=fs.readFileSync(path.join(root,'bbma-runtime.js'),'utf8');
-assert(/gold-api\.com\/price\/XAU[\s\S]{0,120}1000\)/.test(runtime),'real-time 1s gold tick loop missing from bbma-runtime.js');
+const tickLoops=[...runtime.matchAll(/^setInterval\(function\(\)\{\r?\n([\s\S]*?)^\},(\d+)\);/gm)];
+assert(tickLoops.some(([,body,ms])=>ms==='1000'&&body.includes("fetch('https://api.gold-api.com/price/XAU'")&&body.includes('ingest(p,')),
+  'real-time 1s key-free gold tick loop missing from bbma-runtime.js');
 console.log('public credential regression tests passed');

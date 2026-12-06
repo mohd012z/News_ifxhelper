@@ -31,7 +31,7 @@ FRAMES.forEach((f,i)=>mtf.timeframes[f.tf]={
  *   line1 label + direction + symbol + tier + movement
  *   line2 order call (+ reason)
  *   line3 📊 BBMA <sym> ... (compact one-liner, or n/a when source down)
- *   line4 🧮 MTF ATR14: N/9 ... (one line, only when actionable)
+ *   line4 🧮 MTF ATR14: N/9 ... (one line, with explicit unavailable or stale states)
  *   line5 headline + source + time
  * Per-TF ATR detail and the stale-headline row list are GONE from the card. */
 const render=(spot=mtf,n=news)=>newsCard({},tab,n,{},futures,{},spot).caption;
@@ -44,14 +44,18 @@ assert(!ok.includes('auto-classified news'),'old verbose header removed');
 assert(ok.includes('Fresh hawkish Fed text'),'headline retained');
 assert(!ok.includes('undefined'),'no undefined leakage');
 
-/* ATR unavailable -> one compact line (or hidden when headline fresh). */
+/* ATR unavailable -> a fresh headline still gets one compact line, with no inferred broker targets. */
 const noBroker=render(null);
-assert(noBroker.includes('MTF ATR14'),'compact ATR line still present (0/9)');
+assert(noBroker.includes('MTF ATR14: 0/9 available — no verified price targets'));
+assert(!noBroker.includes('Entry/SL/TP on the intraday chart'));
 assert(!noBroker.includes('M1: — BROKER_SPOT_NOT_CONFIGURED'),'per-TF reason rows removed');
 
 /* Stale headline -> no price-targets line, no per-TF STALE rows. */
 const stale=render(mtf,{...news,publishedAt:date(300)});
 assert(!stale.includes('STALE_OR_UNDATED_HEADLINE'),'per-TF stale rows removed');
 assert(!stale.includes('M1 ATR14'));
+assert(stale.includes('stale/undated headline (no price targets)'));
+assert(render(mtf,{...news,publishedAt:null}).includes('stale/undated headline (no price targets)'));
+assert(render(mtf,{...news,publishedAt:new Date(now+60000).toISOString()}).includes('stale/undated headline (no price targets)'));
 
 console.log('Telegram compact news card tests passed');
