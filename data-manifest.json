@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "generationId": "bbma-0cb8900d7ad7e355ff0d",
-  "generatedAt": "2026-12-05T11:48:55.584Z",
+  "generatedAt": "2026-12-06T06:49:43.678Z",
   "lineage": {
     "status": "CONSISTENT",
     "generationId": "bbma-0cb8900d7ad7e355ff0d",
@@ -12,9 +12,9 @@
     {
       "file": "news-auto.js",
       "available": true,
-      "bytes": 358048,
-      "sha256": "dcb18b552a5a8c0aea4d5955d2bd5dd70426d8ffd5d180b1f0ca310517445309",
-      "modifiedAt": "2026-12-05T11:48:55.496Z"
+      "bytes": 343101,
+      "sha256": "0e3bd5c99161f11e6c94c05f805c5502d24340c5a99e58a3b3ba0f44be71c428",
+      "modifiedAt": "2026-12-06T06:49:43.678Z"
     },
     {
       "file": "macro-auto.js",
