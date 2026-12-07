@@ -1,97 +1,6 @@
 {
   "pending": [
     {
-      "key": "news:crypto:Gold prices fall as blowout U.S. jobs report boosts Fed rate hike bets",
-      "tabId": "crypto",
-      "kind": "news",
-      "title": "Gold prices fall as blowout U.S. jobs report boosts Fed rate hike bets",
-      "url": "https://www.investing.com/news/commodities-news/gold-heads-for-best-week-since-august-as-us-political-shift-lifts-bonds-5006271",
-      "impactScore": -0.08,
-      "priceSource": "coinbase:BTC-USD",
-      "priceSymbol": "BTC-USD",
-      "priceAtDetect": 75847.63,
-      "createdAt": "2026-11-07T00:17:29.968Z",
-      "checkpoints": [
-        {
-          "key": "M1",
-          "minutes": 1,
-          "dueAt": "2026-11-07T00:18:29.968Z",
-          "capturedAt": "2026-11-07T00:51:30.956Z",
-          "price": 75780.18,
-          "realizedPct": -0.089
-        },
-        {
-          "key": "M5",
-          "minutes": 5,
-          "dueAt": "2026-11-07T00:22:29.968Z",
-          "capturedAt": "2026-11-07T00:51:30.956Z",
-          "price": 75780.18,
-          "realizedPct": -0.089
-        },
-        {
-          "key": "M15",
-          "minutes": 15,
-          "dueAt": "2026-11-07T00:32:29.968Z",
-          "capturedAt": "2026-11-07T00:51:30.956Z",
-          "price": 75780.18,
-          "realizedPct": -0.089
-        },
-        {
-          "key": "M30",
-          "minutes": 30,
-          "dueAt": "2026-11-07T00:47:29.968Z",
-          "capturedAt": "2026-11-07T00:51:30.956Z",
-          "price": 75780.18,
-          "realizedPct": -0.089
-        },
-        {
-          "key": "H1",
-          "minutes": 60,
-          "dueAt": "2026-11-07T01:17:29.968Z",
-          "capturedAt": "2026-11-07T02:36:13.236Z",
-          "price": 75924.47,
-          "realizedPct": 0.101
-        },
-        {
-          "key": "H4",
-          "minutes": 240,
-          "dueAt": "2026-11-07T04:17:29.968Z",
-          "capturedAt": "2026-11-07T05:26:03.250Z",
-          "price": 75929.25,
-          "realizedPct": 0.108
-        },
-        {
-          "key": "D1",
-          "minutes": 1440,
-          "dueAt": "2026-11-08T00:17:29.968Z",
-          "capturedAt": "2026-11-08T01:01:49.446Z",
-          "price": 75697.05,
-          "realizedPct": -0.199
-        },
-        {
-          "key": "W1",
-          "minutes": 10080,
-          "dueAt": "2026-11-14T00:17:29.968Z",
-          "capturedAt": "2026-11-14T00:42:10.567Z",
-          "price": 68204.67,
-          "realizedPct": -10.077
-        },
-        {
-          "key": "MN1",
-          "minutes": 43200,
-          "dueAt": "2026-12-07T00:17:29.968Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
-        }
-      ],
-      "reaction": {
-        "state": "OBSERVING",
-        "mfePct": 0.108,
-        "maePct": -10.077
-      }
-    },
-    {
       "key": "news:forex:Gold prices fall as blowout U.S. jobs report boosts Fed rate hike bets",
       "tabId": "forex",
       "kind": "news",
@@ -9102,6 +9011,98 @@
     }
   ],
   "results": [
+    {
+      "key": "news:crypto:Gold prices fall as blowout U.S. jobs report boosts Fed rate hike bets",
+      "tabId": "crypto",
+      "kind": "news",
+      "title": "Gold prices fall as blowout U.S. jobs report boosts Fed rate hike bets",
+      "url": "https://www.investing.com/news/commodities-news/gold-heads-for-best-week-since-august-as-us-political-shift-lifts-bonds-5006271",
+      "impactScore": -0.08,
+      "priceSource": "coinbase:BTC-USD",
+      "priceSymbol": "BTC-USD",
+      "priceAtDetect": 75847.63,
+      "createdAt": "2026-11-07T00:17:29.968Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-11-07T00:18:29.968Z",
+          "capturedAt": "2026-11-07T00:51:30.956Z",
+          "price": 75780.18,
+          "realizedPct": -0.089
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-11-07T00:22:29.968Z",
+          "capturedAt": "2026-11-07T00:51:30.956Z",
+          "price": 75780.18,
+          "realizedPct": -0.089
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-11-07T00:32:29.968Z",
+          "capturedAt": "2026-11-07T00:51:30.956Z",
+          "price": 75780.18,
+          "realizedPct": -0.089
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-11-07T00:47:29.968Z",
+          "capturedAt": "2026-11-07T00:51:30.956Z",
+          "price": 75780.18,
+          "realizedPct": -0.089
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-11-07T01:17:29.968Z",
+          "capturedAt": "2026-11-07T02:36:13.236Z",
+          "price": 75924.47,
+          "realizedPct": 0.101
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-11-07T04:17:29.968Z",
+          "capturedAt": "2026-11-07T05:26:03.250Z",
+          "price": 75929.25,
+          "realizedPct": 0.108
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-11-08T00:17:29.968Z",
+          "capturedAt": "2026-11-08T01:01:49.446Z",
+          "price": 75697.05,
+          "realizedPct": -0.199
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-11-14T00:17:29.968Z",
+          "capturedAt": "2026-11-14T00:42:10.567Z",
+          "price": 68204.67,
+          "realizedPct": -10.077
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2026-12-07T00:17:29.968Z",
+          "capturedAt": "2026-12-07T00:45:43.943Z",
+          "price": 46526.5,
+          "realizedPct": -38.658
+        }
+      ],
+      "reaction": {
+        "state": "COMPLETE",
+        "mfePct": 0.108,
+        "maePct": -38.658
+      },
+      "completedAt": "2026-12-07T00:45:43.943Z"
+    },
     {
       "key": "news:forex:Malaysian Ringgit: Range consolidation view against US Dollar – Commerzbank",
       "tabId": "forex",
@@ -28649,21 +28650,6 @@
       "title": "Silver Price Forecast: Fed hawks knock XAG/USD toward $64 support",
       "url": "https://www.fxstreet.com/news/silver-price-forecast-fed-hawks-knock-xag-usd-toward-64-support-202609231823",
       "predictedPct": -0.15,
-      "priceAtDetect": 1.1383,
-      "createdAt": "2026-09-23T21:09:56.066Z",
-      "settleAt": "2026-09-23T21:54:56.066Z",
-      "priceAtSettle": 1.1386,
-      "realizedPct": 0.03,
-      "verdict": "flat",
-      "settledAt": "2026-09-23T23:52:19.899Z"
-    },
-    {
-      "key": "news:forex:Gold buckles as 5% yields and Fed hawks take control",
-      "tabId": "forex",
-      "kind": "news",
-      "title": "Gold buckles as 5% yields and Fed hawks take control",
-      "url": "https://www.fxstreet.com/news/gold-buckles-as-5-yields-and-fed-hawks-take-control-202609231837",
-      "predictedPct": -0.08,
       "priceAtDetect": 1.1383,
       "createdAt": "2026-09-23T21:09:56.066Z",
       "settleAt": "2026-09-23T21:54:56.066Z",
