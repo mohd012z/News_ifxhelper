@@ -4689,5 +4689,179 @@
     ],
     "status": "PENDING",
     "id": "b2ccc3d695432f684e78"
+  },
+  {
+    "schemaVersion": 4,
+    "generationId": "bbma-aad18e224641a63aac9c",
+    "sourceGeneratedAt": "2026-12-07T05:17:21.315Z",
+    "symbol": "GC=F",
+    "tf": "M1",
+    "candleTime": "2026-12-07T10:28:15.000Z",
+    "createdAt": "2026-12-07T10:38:21.883Z",
+    "marketMode": "NORMAL",
+    "event": {
+      "title": "Consumer Credit m/m",
+      "currency": "USD",
+      "impact": "LOW",
+      "actual": null,
+      "forecast": "14.2B",
+      "previous": "27.8B",
+      "time": "2026-12-07T20:00:00.000Z"
+    },
+    "location": "INSIDE_BB",
+    "bbma": {
+      "trend": "UP",
+      "extreme": "NONE",
+      "momentum": "NONE",
+      "reentry": "NONE",
+      "csak": "NONE"
+    },
+    "squeeze": "NORMAL",
+    "state": "UP_BIAS",
+    "confidence": 100,
+    "reasons": [
+      "trend_up"
+    ],
+    "status": "PENDING",
+    "id": "c59fa4efdd81c845a264"
+  },
+  {
+    "schemaVersion": 4,
+    "generationId": "bbma-aad18e224641a63aac9c",
+    "sourceGeneratedAt": "2026-12-07T05:17:21.315Z",
+    "symbol": "GC=F",
+    "tf": "M5",
+    "candleTime": "2026-12-07T10:25:00.000Z",
+    "createdAt": "2026-12-07T10:38:21.884Z",
+    "marketMode": "NORMAL",
+    "event": {
+      "title": "Consumer Credit m/m",
+      "currency": "USD",
+      "impact": "LOW",
+      "actual": null,
+      "forecast": "14.2B",
+      "previous": "27.8B",
+      "time": "2026-12-07T20:00:00.000Z"
+    },
+    "location": "MID_BB",
+    "bbma": {
+      "trend": "MIXED",
+      "extreme": "NONE",
+      "momentum": "NONE",
+      "reentry": "NONE",
+      "csak": "NONE"
+    },
+    "squeeze": "SQUEEZE",
+    "state": "RANGE_OR_BREAKOUT_WATCH",
+    "confidence": 100,
+    "reasons": [
+      "squeeze_pre_breakout"
+    ],
+    "status": "PENDING",
+    "id": "7c9d3dcd3e5664bb8720"
+  },
+  {
+    "schemaVersion": 4,
+    "generationId": "bbma-aad18e224641a63aac9c",
+    "sourceGeneratedAt": "2026-12-07T05:17:21.315Z",
+    "symbol": "GC=F",
+    "tf": "M15",
+    "candleTime": "2026-12-07T10:15:00.000Z",
+    "createdAt": "2026-12-07T10:38:21.884Z",
+    "marketMode": "NORMAL",
+    "event": {
+      "title": "Consumer Credit m/m",
+      "currency": "USD",
+      "impact": "LOW",
+      "actual": null,
+      "forecast": "14.2B",
+      "previous": "27.8B",
+      "time": "2026-12-07T20:00:00.000Z"
+    },
+    "location": "INSIDE_BB",
+    "bbma": {
+      "trend": "MIXED",
+      "extreme": "NONE",
+      "momentum": "NONE",
+      "reentry": "NONE",
+      "csak": "NONE"
+    },
+    "squeeze": "NORMAL",
+    "state": "RANGE_OR_BREAKOUT_WATCH",
+    "confidence": 100,
+    "reasons": [],
+    "status": "PENDING",
+    "id": "cc368116083b3c56789b"
+  },
+  {
+    "schemaVersion": 4,
+    "generationId": "bbma-aad18e224641a63aac9c",
+    "sourceGeneratedAt": "2026-12-07T05:17:21.315Z",
+    "symbol": "GC=F",
+    "tf": "M30",
+    "candleTime": "2026-12-07T10:00:00.000Z",
+    "createdAt": "2026-12-07T10:38:21.884Z",
+    "marketMode": "NORMAL",
+    "event": {
+      "title": "Consumer Credit m/m",
+      "currency": "USD",
+      "impact": "LOW",
+      "actual": null,
+      "forecast": "14.2B",
+      "previous": "27.8B",
+      "time": "2026-12-07T20:00:00.000Z"
+    },
+    "location": "INSIDE_BB",
+    "bbma": {
+      "trend": "MIXED",
+      "extreme": "NONE",
+      "momentum": "NONE",
+      "reentry": "NONE",
+      "csak": "CSAK_DOWN"
+    },
+    "squeeze": "SQUEEZE",
+    "state": "RANGE_OR_BREAKOUT_WATCH",
+    "confidence": 100,
+    "reasons": [
+      "squeeze_pre_breakout"
+    ],
+    "status": "PENDING",
+    "id": "2f5757b02d1518ded419"
+  },
+  {
+    "schemaVersion": 4,
+    "generationId": "bbma-aad18e224641a63aac9c",
+    "sourceGeneratedAt": "2026-12-07T05:17:21.315Z",
+    "symbol": "GC=F",
+    "tf": "H1",
+    "candleTime": "2026-12-07T09:00:00.000Z",
+    "createdAt": "2026-12-07T10:38:21.884Z",
+    "marketMode": "NORMAL",
+    "event": {
+      "title": "Consumer Credit m/m",
+      "currency": "USD",
+      "impact": "LOW",
+      "actual": null,
+      "forecast": "14.2B",
+      "previous": "27.8B",
+      "time": "2026-12-07T20:00:00.000Z"
+    },
+    "location": "INSIDE_BB",
+    "bbma": {
+      "trend": "UP",
+      "extreme": "NONE",
+      "momentum": "NONE",
+      "reentry": "REENTRY_UP_ZONE",
+      "csak": "NONE"
+    },
+    "squeeze": "UNKNOWN",
+    "state": "UP_BIAS",
+    "confidence": 100,
+    "reasons": [
+      "trend_up",
+      "reentry_up"
+    ],
+    "status": "PENDING",
+    "id": "7c06b8c2f6b2ebcfa8e3"
   }
 ]

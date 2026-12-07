@@ -5,11 +5,11 @@
     "accuracyPct": 39.5
   },
   "lineage": {
-    "liveGenerationId": "bbma-c8f70dcafe15604b0dce",
+    "liveGenerationId": "bbma-aad18e224641a63aac9c",
     "history": {
       "status": "MIXED",
       "generationId": null,
-      "generations": 21,
+      "generations": 22,
       "missing": 0
     },
     "status": "LIVE_LINKED"
@@ -176,10 +176,10 @@
       "accuracyPct": 77.8
     }
   },
-  "generatedAt": "2026-11-06T08:37:41.855Z",
-  "pending": 29,
+  "generatedAt": "2026-12-07T10:38:21.885Z",
+  "pending": 34,
   "settled": 81,
   "schemaVersion": 3,
-  "generationId": "bbma-c8f70dcafe15604b0dce",
-  "sourceGeneratedAt": "2026-11-06T03:39:19.262Z"
+  "generationId": "bbma-aad18e224641a63aac9c",
+  "sourceGeneratedAt": "2026-12-07T05:17:21.315Z"
 }
