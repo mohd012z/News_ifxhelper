@@ -9,6 +9,44 @@
 (function(){'use strict';
 var TFS={M5:300000,M15:900000,M30:1800000,H1:3600000,H4:14400000,D1:86400000,W1:604800000,MN1:2592000000};
 var frames={},lastPrice=null,lastAt=null,max=240,realTfs={};
+var brokerMode=false,brokerToken="",brokerState="NO_DATA",brokerIdentity="",brokerQuote=null,brokerPolls=0,brokerInflight=false;
+try{brokerMode=new URLSearchParams(location.search).get("feed")==="mt5";}catch(e){}
+function brokerBanner(){
+  if(!brokerMode||typeof document==="undefined")return;
+  var el=document.getElementById("mt5-feed-banner");
+  if(!el){el=document.createElement("div");el.id="mt5-feed-banner";el.setAttribute("role","status");el.style.cssText="padding:8px 12px;font:12px system-ui;background:#132b3b;color:#eaf7ff";document.body.prepend(el);}
+  el.textContent="MT5 BROKER ONLY · "+brokerState+(brokerIdentity?" · "+brokerIdentity:"")+
+    (brokerQuote?" · Bid "+brokerQuote.bid+" / Ask "+brokerQuote.ask:"")+" · Candle axis: broker server clock, NOT UTC/MYT";
+}
+function pollBroker(){
+  if(!brokerMode||brokerInflight||document.hidden)return;
+  if(!brokerToken){brokerState="AUTH_REQUIRED";publish();brokerBanner();return;}
+  brokerInflight=true;
+  var full=(brokerPolls%6===0);
+  fetchWithTimeoutBroker(location.origin+"/api/mt5/snapshot?symbol=XAUUSD&history="+(full?"1":"0"))
+    .then(function(r){if(!r.ok)throw Error("HTTP "+r.status);return r.json();})
+    .then(function(d){
+      if(!d.ok||d.symbol!=="XAUUSD"||!d.broker||!d.brokerSymbol||!d.quote||!d.frames)throw Error("Invalid broker snapshot");
+      var identity=d.broker+" / "+d.brokerSymbol;
+      if(brokerIdentity&&brokerIdentity!==identity)throw Error("Feed identity changed");
+      brokerIdentity=identity;brokerQuote=d.quote;
+      Object.keys(TFS).forEach(function(tf){
+        var a=d.frames[tf];if(!Array.isArray(a)||!a.length)return;
+        var map=new Map((frames[tf]||[]).map(function(c){return [c._b,c];}));
+        a.forEach(function(c){if(!Number.isSafeInteger(c.t)||![c.o,c.h,c.l,c.c].every(Number.isFinite))return;
+          map.set(c.t,{_b:c.t,time:new Date(c.t).toISOString(),open:c.o,high:c.h,low:c.l,close:c.c,volume:c.v,source:"MT5_BROKER"});
+        });
+        frames[tf]=Array.from(map.values()).sort(function(a,b){return a._b-b._b;}).slice(-max);realTfs[tf]=frames[tf].length>=50;
+      });
+      lastPrice=d.quote.bid;lastAt=new Date(d.receivedAt).toISOString();
+      brokerState=d.state==="LIVE"?(Object.keys(TFS).every(function(tf){return realTfs[tf]&&Array.isArray(d.liveTfs)&&d.liveTfs.indexOf(tf)>=0;})?"LIVE":"WARMING_UP"):d.state;
+      brokerPolls++;
+    }).catch(function(){brokerState="STALE_OR_UNAVAILABLE";}).finally(function(){brokerInflight=false;publish();brokerBanner();});
+}
+function fetchWithTimeoutBroker(url){
+  var ctl=new AbortController(),timeout=setTimeout(function(){ctl.abort();},8000);
+  return fetch(url,{cache:"no-store",headers:{Authorization:"Bearer "+brokerToken},signal:ctl.signal}).finally(function(){clearTimeout(timeout);});
+}
 
 function bucket(t,ms){return Math.floor(t/ms)*ms;}
 
@@ -39,9 +77,8 @@ function genBaseline(price,now){
   });
 }
 var now=Date.now(),basePrice=2658.50,reseded=false;
-genBaseline(basePrice,now);
-lastPrice=basePrice;
-lastAt=new Date(now).toISOString();
+if(brokerMode){Object.keys(TFS).forEach(function(tf){frames[tf]=[];});}
+else {genBaseline(basePrice,now);lastPrice=basePrice;lastAt=new Date(now).toISOString();}
 
 // --- Real history (TradingView-consistent) ---------------------------------
 // The worker's /api/candles proxies keyless Yahoo GC=F (COMEX gold futures —
@@ -58,6 +95,7 @@ function rebucket(bars,baseMs){
   return out.slice(-max);
 }
 function seedFromReal(tf,bars){
+  if(brokerMode)return false;
   if(!bars||!bars.length)return false;
   var clean=bars.filter(function(b){return isFinite(b.o)&&isFinite(b.h)&&isFinite(b.l)&&isFinite(b.c);});
   if(!clean.length)return false;
@@ -118,6 +156,7 @@ function workerCandles(tf){
     });
 }
 function loadRealHistory(){
+  if(brokerMode){pollBroker();return;}
   Object.keys(TFS).forEach(function(tf){
     workerCandles(tf).then(function(bars){
       if(seedFromReal(tf,bars)){try{publish();}catch(e){}}
@@ -198,8 +237,8 @@ function publish(){
   var mytTime=new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Kuala_Lumpur',hour:'2-digit',minute:'2-digit'})+' MYT';
   var out={
     symbol:'XAU/USD',
-    price:lastPrice?lastPrice.toFixed(2):'2658.50',
-    last:lastPrice?lastPrice.toFixed(2):'2658.50',
+    price:lastPrice?lastPrice.toFixed(2):(brokerMode?null:'2658.50'),
+    last:lastPrice?lastPrice.toFixed(2):(brokerMode?null:'2658.50'),
     at:lastAt||new Date().toISOString(),
     updatedMYT:mytTime,
     alertState:'PRE-EVENT',
@@ -231,15 +270,21 @@ function publish(){
     }
   };
 
-  Object.keys(frames).forEach(function(tf){out.frames[tf]=classify(frames[tf]);});
+  if(brokerMode){
+    out.fresh=brokerState==="LIVE";out.freshness=brokerState;out.alertState=out.fresh?"PRE-EVENT":"STALE";
+    out.source="MT5_BROKER_ONLY";out.broker=brokerIdentity;out.quote=brokerQuote;out.timeBasis="broker_server_clock_not_utc";
+    out.alerts=[];out.alertHistory=[];out.event=null;
+  }
+  Object.keys(frames).forEach(function(tf){out.frames[tf]=classify(brokerMode&&(!out.fresh||frames[tf].length<50)?[]:frames[tf]);});
   out.mtf=out.frames;
   out.timeframes=out.frames;
   window.BBMA_RUNTIME=out;
   window.BBMA_DASHBOARD=out;
-  try{window.dispatchEvent(new CustomEvent('bbma-runtime-updated',{detail:out}));}catch(e){}
+  try{window.dispatchEvent(new CustomEvent('bbma-runtime-updated',{detail:out}));if(brokerMode)document.dispatchEvent(new CustomEvent('bbma-runtime-updated',{detail:out}));}catch(e){}
 }
 
 function ingest(p,at){
+  if(brokerMode)return;
   p=Number(p);
   if(!isFinite(p)||p<=0)return;
   var t=at?new Date(at).getTime():Date.now();
@@ -259,6 +304,12 @@ function ingest(p,at){
 }
 
 window.BBMARuntime={ingest:ingest,snapshot:function(){return window.BBMA_RUNTIME||null;},frames:frames,loadRealHistory:loadRealHistory,realTfs:realTfs,seedReal:function(tf,bars){var ok=seedFromReal(tf,bars);if(ok){try{publish();}catch(e){}}return ok;}};
+if(brokerMode){
+  brokerToken=window.prompt('MT5 private read token (never enter broker password)')||'';
+  publish();brokerBanner();pollBroker();setInterval(pollBroker,10000);
+  document.addEventListener('visibilitychange',function(){if(!document.hidden){brokerPolls=0;pollBroker();}});
+  return;
+}
 window.addEventListener('xau-live-tick',function(e){var d=e.detail||{};ingest(d.price,d.at);});
 
 setInterval(function(){
