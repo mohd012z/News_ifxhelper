@@ -1,97 +1,6 @@
 {
   "pending": [
     {
-      "key": "news:forex:Gold prices fall as blowout U.S. jobs report boosts Fed rate hike bets",
-      "tabId": "forex",
-      "kind": "news",
-      "title": "Gold prices fall as blowout U.S. jobs report boosts Fed rate hike bets",
-      "url": "https://www.investing.com/news/commodities-news/gold-heads-for-best-week-since-august-as-us-political-shift-lifts-bonds-5006271",
-      "impactScore": -0.08,
-      "priceSource": "yahoo:EURUSD=X",
-      "priceSymbol": "EURUSD=X",
-      "priceAtDetect": 1.1141,
-      "createdAt": "2026-11-08T19:00:56.423Z",
-      "checkpoints": [
-        {
-          "key": "M1",
-          "minutes": 1,
-          "dueAt": "2026-11-08T19:01:56.423Z",
-          "capturedAt": "2026-11-08T19:30:54.260Z",
-          "price": 1.1142,
-          "realizedPct": 0.009
-        },
-        {
-          "key": "M5",
-          "minutes": 5,
-          "dueAt": "2026-11-08T19:05:56.423Z",
-          "capturedAt": "2026-11-08T19:30:54.260Z",
-          "price": 1.1142,
-          "realizedPct": 0.009
-        },
-        {
-          "key": "M15",
-          "minutes": 15,
-          "dueAt": "2026-11-08T19:15:56.423Z",
-          "capturedAt": "2026-11-08T19:30:54.260Z",
-          "price": 1.1142,
-          "realizedPct": 0.009
-        },
-        {
-          "key": "M30",
-          "minutes": 30,
-          "dueAt": "2026-11-08T19:30:56.423Z",
-          "capturedAt": "2026-11-08T19:35:57.759Z",
-          "price": 1.1142,
-          "realizedPct": 0.009
-        },
-        {
-          "key": "H1",
-          "minutes": 60,
-          "dueAt": "2026-11-08T20:00:56.423Z",
-          "capturedAt": "2026-11-08T20:25:26.242Z",
-          "price": 1.1142,
-          "realizedPct": 0.009
-        },
-        {
-          "key": "H4",
-          "minutes": 240,
-          "dueAt": "2026-11-08T23:00:56.423Z",
-          "capturedAt": "2026-11-08T23:00:56.667Z",
-          "price": 1.1151,
-          "realizedPct": 0.09
-        },
-        {
-          "key": "D1",
-          "minutes": 1440,
-          "dueAt": "2026-11-09T19:00:56.423Z",
-          "capturedAt": "2026-11-09T19:16:36.495Z",
-          "price": 1.1208,
-          "realizedPct": 0.601
-        },
-        {
-          "key": "W1",
-          "minutes": 10080,
-          "dueAt": "2026-11-15T19:00:56.423Z",
-          "capturedAt": "2026-11-15T19:19:00.187Z",
-          "price": 1.1031,
-          "realizedPct": -0.987
-        },
-        {
-          "key": "MN1",
-          "minutes": 43200,
-          "dueAt": "2026-12-08T19:00:56.423Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
-        }
-      ],
-      "reaction": {
-        "state": "OBSERVING",
-        "mfePct": 0.601,
-        "maePct": -0.987
-      }
-    },
-    {
       "key": "news:crypto:EUR/JPY Price Forecast: Holds gains above 176.50, but downside bias prevails below 100-day SMA",
       "tabId": "crypto",
       "kind": "news",
@@ -9008,9 +8917,359 @@
         "mfePct": -0.089,
         "maePct": -1.663
       }
+    },
+    {
+      "key": "news:gold:Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+      "tabId": "gold",
+      "kind": "news",
+      "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+      "url": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
+      "impactScore": -0.08,
+      "priceSource": "yahoo:GC=F",
+      "priceSymbol": "GC=F",
+      "priceAtDetect": 3793.6,
+      "createdAt": "2026-12-08T19:46:44.214Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-08T19:47:44.214Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-08T19:51:44.214Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-08T20:01:44.214Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-08T20:16:44.214Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-08T20:46:44.214Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-08T23:46:44.214Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-09T19:46:44.214Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-15T19:46:44.214Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-07T19:46:44.214Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ]
+    },
+    {
+      "key": "news:crypto:Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+      "tabId": "crypto",
+      "kind": "news",
+      "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+      "url": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
+      "impactScore": -0.08,
+      "priceSource": "coinbase:BTC-USD",
+      "priceSymbol": "BTC-USD",
+      "priceAtDetect": 47603.79,
+      "createdAt": "2026-12-08T19:46:44.214Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-08T19:47:44.214Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-08T19:51:44.214Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-08T20:01:44.214Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-08T20:16:44.214Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-08T20:46:44.214Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-08T23:46:44.214Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-09T19:46:44.214Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-15T19:46:44.214Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-07T19:46:44.214Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ]
+    },
+    {
+      "key": "news:forex:Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+      "tabId": "forex",
+      "kind": "news",
+      "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+      "url": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
+      "impactScore": -0.08,
+      "priceSource": "yahoo:EURUSD=X",
+      "priceSymbol": "EURUSD=X",
+      "priceAtDetect": 1.0868,
+      "createdAt": "2026-12-08T19:46:44.214Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-08T19:47:44.214Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-08T19:51:44.214Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-08T20:01:44.214Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-08T20:16:44.214Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-08T20:46:44.214Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-08T23:46:44.214Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-09T19:46:44.214Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-15T19:46:44.214Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-07T19:46:44.214Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ]
     }
   ],
   "results": [
+    {
+      "key": "news:forex:Gold prices fall as blowout U.S. jobs report boosts Fed rate hike bets",
+      "tabId": "forex",
+      "kind": "news",
+      "title": "Gold prices fall as blowout U.S. jobs report boosts Fed rate hike bets",
+      "url": "https://www.investing.com/news/commodities-news/gold-heads-for-best-week-since-august-as-us-political-shift-lifts-bonds-5006271",
+      "impactScore": -0.08,
+      "priceSource": "yahoo:EURUSD=X",
+      "priceSymbol": "EURUSD=X",
+      "priceAtDetect": 1.1141,
+      "createdAt": "2026-11-08T19:00:56.423Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-11-08T19:01:56.423Z",
+          "capturedAt": "2026-11-08T19:30:54.260Z",
+          "price": 1.1142,
+          "realizedPct": 0.009
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-11-08T19:05:56.423Z",
+          "capturedAt": "2026-11-08T19:30:54.260Z",
+          "price": 1.1142,
+          "realizedPct": 0.009
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-11-08T19:15:56.423Z",
+          "capturedAt": "2026-11-08T19:30:54.260Z",
+          "price": 1.1142,
+          "realizedPct": 0.009
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-11-08T19:30:56.423Z",
+          "capturedAt": "2026-11-08T19:35:57.759Z",
+          "price": 1.1142,
+          "realizedPct": 0.009
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-11-08T20:00:56.423Z",
+          "capturedAt": "2026-11-08T20:25:26.242Z",
+          "price": 1.1142,
+          "realizedPct": 0.009
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-11-08T23:00:56.423Z",
+          "capturedAt": "2026-11-08T23:00:56.667Z",
+          "price": 1.1151,
+          "realizedPct": 0.09
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-11-09T19:00:56.423Z",
+          "capturedAt": "2026-11-09T19:16:36.495Z",
+          "price": 1.1208,
+          "realizedPct": 0.601
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-11-15T19:00:56.423Z",
+          "capturedAt": "2026-11-15T19:19:00.187Z",
+          "price": 1.1031,
+          "realizedPct": -0.987
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2026-12-08T19:00:56.423Z",
+          "capturedAt": "2026-12-08T19:46:44.214Z",
+          "price": 1.0868,
+          "realizedPct": -2.45
+        }
+      ],
+      "reaction": {
+        "state": "COMPLETE",
+        "mfePct": 0.601,
+        "maePct": -2.45
+      },
+      "completedAt": "2026-12-08T19:46:44.214Z"
+    },
     {
       "key": "news:crypto:Gold prices fall as blowout U.S. jobs report boosts Fed rate hike bets",
       "tabId": "crypto",
@@ -28634,21 +28893,6 @@
       "kind": "news",
       "title": "Japanese Yen declines as upbeat US PMI lifts the US Dollar and yields",
       "url": "https://www.fxstreet.com/news/japanese-yen-declines-as-upbeat-us-pmi-lifts-the-us-dollar-yields-202609231808",
-      "predictedPct": -0.15,
-      "priceAtDetect": 1.1383,
-      "createdAt": "2026-09-23T21:09:56.066Z",
-      "settleAt": "2026-09-23T21:54:56.066Z",
-      "priceAtSettle": 1.1386,
-      "realizedPct": 0.03,
-      "verdict": "flat",
-      "settledAt": "2026-09-23T23:52:19.899Z"
-    },
-    {
-      "key": "news:forex:Silver Price Forecast: Fed hawks knock XAG/USD toward $64 support",
-      "tabId": "forex",
-      "kind": "news",
-      "title": "Silver Price Forecast: Fed hawks knock XAG/USD toward $64 support",
-      "url": "https://www.fxstreet.com/news/silver-price-forecast-fed-hawks-knock-xag-usd-toward-64-support-202609231823",
       "predictedPct": -0.15,
       "priceAtDetect": 1.1383,
       "createdAt": "2026-09-23T21:09:56.066Z",
