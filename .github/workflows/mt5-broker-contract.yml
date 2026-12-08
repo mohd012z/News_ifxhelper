@@ -1,0 +1,22 @@
+name: MT5 broker contract
+on:
+  push:
+    branches: ["staging/mt5-broker-feed-dec09"]
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  contracts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: |
+          node --check worker/index.mjs
+          node --check worker/mt5-feed.mjs
+          node --check bbma-runtime.js
+          node test/mt5-broker-feed.test.mjs
+          node test/cloudflare-worker.test.mjs
