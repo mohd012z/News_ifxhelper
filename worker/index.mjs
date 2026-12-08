@@ -1,6 +1,8 @@
+import { brokerRoute, Mt5Feed } from "./mt5-feed.mjs";
+export { Mt5Feed };
 const RAW_BASE = "https://raw.githubusercontent.com/mohd012z/News_ifxhelper/main/";
 const FF_WEEK = "https://nfs.faireconomy.media/ff_calendar_thisweek.json";
-const WORKER_VERSION = "2026-11-12-fullview-v17";
+const WORKER_VERSION = "2026-12-09-fullview-v18";
 const YAHOO_BASE = "https://query1.finance.yahoo.com/v8/finance/chart/";
 const YAHOO_UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36";
 
@@ -78,11 +80,11 @@ function headersFor(path, upstream) {
   return h;
 }
 
-async function fetchRaw(path) {
+async function fetchRaw(path, assetRef = "main") {
   const volatile = VOLATILE.has(path) || path.startsWith("data/");
   const refresh = volatile ? "?cf_refresh=" + Math.floor(Date.now() / 60000) : "";
   // Primary: raw.githubusercontent (fast, cache-busted for volatile files).
-  const target = RAW_BASE + path.split("/").map(encodeURIComponent).join("/") + refresh;
+  const target = RAW_BASE.replace("/main/", "/" + assetRef + "/") + path.split("/").map(encodeURIComponent).join("/") + refresh;
   let upstream = await fetch(target, {
     cache: "no-store"
   });
@@ -92,7 +94,7 @@ async function fetchRaw(path) {
     // the jsDelivr GitHub mirror (Cloudflare-hosted, resilient to the same DNS issue).
     try {
       const fb = await fetch(
-        "https://cdn.jsdelivr.net/gh/mohd012z/News_ifxhelper@main/" + path.split("/").map(encodeURIComponent).join("/") + refresh,
+        "https://cdn.jsdelivr.net/gh/mohd012z/News_ifxhelper@" + assetRef + "/" + path.split("/").map(encodeURIComponent).join("/") + refresh,
         { cache: "no-store" }
       );
       if (fb.ok) {
@@ -330,8 +332,10 @@ async function candlesRoute(url) {
 }
 
 export default {
-  async fetch(request) {
+  async fetch(request, env = {}) {
     const url = new URL(request.url);
+    if (url.pathname.startsWith("/api/mt5/")) return brokerRoute(request, env);
+    const assetRef = env.MT5_STAGING_ASSETS === "1" ? "staging/mt5-broker-feed-dec09" : "main";
 
     if (request.method === "OPTIONS") {
       return new Response(null, {
@@ -374,11 +378,11 @@ export default {
     const path = cleanPath(url.pathname);
     if (!path) return new Response("Bad Request", { status: 400 });
 
-    let upstream = await fetchRaw(path);
+    let upstream = await fetchRaw(path, assetRef);
 
     // SPA-style route fallback only for extensionless paths. Asset requests must never receive HTML.
     if (upstream.status === 404 && !ext(path)) {
-      upstream = await fetchRaw("index.html");
+      upstream = await fetchRaw("index.html", assetRef);
       if (!upstream.ok) return new Response("Upstream unavailable", { status: 502 });
       return new Response(request.method === "HEAD" ? null : upstream.body, {
         status: 200,
