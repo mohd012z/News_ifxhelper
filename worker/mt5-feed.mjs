@@ -94,7 +94,7 @@ export class Mt5Feed {
         for(const [key,bars] of records)frames[key.slice(2)]=bars;
       }
       for(const [tf,bars] of Object.entries(old.frames))frames[tf]=mergeBars(frames[tf],bars);
-      return json({ok:true,symbol:old.symbol,broker:old.broker,brokerSymbol:old.brokerSymbol,quote:old.quote,receivedAt:old.receivedAt,quoteObservedAt:old.quoteObservedAt,state:quoteState(old,Date.now()),frames,timeBasis:"broker_server_clock_not_utc"});
+      return json({ok:true,symbol:old.symbol,broker:old.broker,brokerSymbol:old.brokerSymbol,quote:old.quote,receivedAt:old.receivedAt,quoteObservedAt:old.quoteObservedAt,state:quoteState(old,Date.now()),frames,liveTfs:Object.keys(old.frames),timeBasis:"broker_server_clock_not_utc"});
     }catch(e){return json({ok:false,error:"storage unavailable"},503);}
   }
 }
