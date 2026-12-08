@@ -1,0 +1,15 @@
+name = "ifxhelper-mt5-staging"
+main = "worker/index.mjs"
+compatibility_date = "2026-10-01"
+workers_dev = true
+
+[vars]
+MT5_STAGING_ASSETS = "1"
+
+[[durable_objects.bindings]]
+name = "MT5_FEED"
+class_name = "Mt5Feed"
+
+[[migrations]]
+tag = "mt5-feed-v1"
+new_sqlite_classes = ["Mt5Feed"]
