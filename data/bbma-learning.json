@@ -4757,8 +4757,18 @@
     "reasons": [
       "squeeze_pre_breakout"
     ],
-    "status": "PENDING",
-    "id": "7c9d3dcd3e5664bb8720"
+    "status": "SETTLED",
+    "id": "7c9d3dcd3e5664bb8720",
+    "settledAt": "2026-12-08T12:29:18.998Z",
+    "nextCandleTime": "2026-12-07T10:30:00.000Z",
+    "actualDirection": "DOWN",
+    "predictedDirection": "FLAT",
+    "correct": false,
+    "nextReturnPct": -0.3154,
+    "mfePct": 0.0289,
+    "maePct": -0.318,
+    "rangePct": 0.3469,
+    "closeLocationPct": 0.76
   },
   {
     "schemaVersion": 4,
@@ -4790,8 +4800,18 @@
     "state": "RANGE_OR_BREAKOUT_WATCH",
     "confidence": 100,
     "reasons": [],
-    "status": "PENDING",
-    "id": "cc368116083b3c56789b"
+    "status": "SETTLED",
+    "id": "cc368116083b3c56789b",
+    "settledAt": "2026-12-08T12:29:18.998Z",
+    "nextCandleTime": "2026-12-07T10:30:00.000Z",
+    "actualDirection": "DOWN",
+    "predictedDirection": "FLAT",
+    "correct": false,
+    "nextReturnPct": -0.2681,
+    "mfePct": 0.0289,
+    "maePct": -0.3417,
+    "rangePct": 0.3706,
+    "closeLocationPct": 19.86
   },
   {
     "schemaVersion": 4,
@@ -4825,8 +4845,18 @@
     "reasons": [
       "squeeze_pre_breakout"
     ],
-    "status": "PENDING",
-    "id": "2f5757b02d1518ded419"
+    "status": "SETTLED",
+    "id": "2f5757b02d1518ded419",
+    "settledAt": "2026-12-08T12:29:18.998Z",
+    "nextCandleTime": "2026-12-07T10:30:00.000Z",
+    "actualDirection": "DOWN",
+    "predictedDirection": "FLAT",
+    "correct": false,
+    "nextReturnPct": -0.2076,
+    "mfePct": 0.0289,
+    "maePct": -0.3417,
+    "rangePct": 0.3706,
+    "closeLocationPct": 36.17
   },
   {
     "schemaVersion": 4,
@@ -4861,7 +4891,190 @@
       "trend_up",
       "reentry_up"
     ],
+    "status": "SETTLED",
+    "id": "7c06b8c2f6b2ebcfa8e3",
+    "settledAt": "2026-12-08T12:29:18.999Z",
+    "nextCandleTime": "2026-12-07T10:00:00.000Z",
+    "actualDirection": "DOWN",
+    "predictedDirection": "UP",
+    "correct": false,
+    "nextReturnPct": -0.1131,
+    "mfePct": 0.221,
+    "maePct": -0.2473,
+    "rangePct": 0.4683,
+    "closeLocationPct": 28.65
+  },
+  {
+    "schemaVersion": 4,
+    "generationId": "bbma-27d9896917bbb86ba422",
+    "sourceGeneratedAt": "2026-12-08T05:44:28.706Z",
+    "symbol": "GC=F",
+    "tf": "M1",
+    "candleTime": "2026-12-08T12:19:15.000Z",
+    "createdAt": "2026-12-08T12:29:18.999Z",
+    "marketMode": "NORMAL",
+    "event": {
+      "title": "NFIB Small Business Index",
+      "currency": "USD",
+      "impact": "LOW",
+      "actual": null,
+      "forecast": "98.0",
+      "previous": "97.8",
+      "time": "2026-12-08T11:00:00.000Z"
+    },
+    "location": "EMA50",
+    "bbma": {
+      "trend": "MIXED",
+      "extreme": "NONE",
+      "momentum": "NONE",
+      "reentry": "NONE",
+      "csak": "NONE"
+    },
+    "squeeze": "TIGHT",
+    "state": "RANGE_OR_BREAKOUT_WATCH",
+    "confidence": 100,
+    "reasons": [],
     "status": "PENDING",
-    "id": "7c06b8c2f6b2ebcfa8e3"
+    "id": "4988d8c2e86b0ad07e0d"
+  },
+  {
+    "schemaVersion": 4,
+    "generationId": "bbma-27d9896917bbb86ba422",
+    "sourceGeneratedAt": "2026-12-08T05:44:28.706Z",
+    "symbol": "GC=F",
+    "tf": "M5",
+    "candleTime": "2026-12-08T12:15:00.000Z",
+    "createdAt": "2026-12-08T12:29:18.999Z",
+    "marketMode": "NORMAL",
+    "event": {
+      "title": "NFIB Small Business Index",
+      "currency": "USD",
+      "impact": "LOW",
+      "actual": null,
+      "forecast": "98.0",
+      "previous": "97.8",
+      "time": "2026-12-08T11:00:00.000Z"
+    },
+    "location": "MID_BB",
+    "bbma": {
+      "trend": "DOWN",
+      "extreme": "NONE",
+      "momentum": "NONE",
+      "reentry": "REENTRY_DOWN_ZONE",
+      "csak": "NONE"
+    },
+    "squeeze": "NORMAL",
+    "state": "DOWN_BIAS",
+    "confidence": 100,
+    "reasons": [
+      "trend_down",
+      "reentry_down"
+    ],
+    "status": "PENDING",
+    "id": "c7896efc0a15abb5e76b"
+  },
+  {
+    "schemaVersion": 4,
+    "generationId": "bbma-27d9896917bbb86ba422",
+    "sourceGeneratedAt": "2026-12-08T05:44:28.706Z",
+    "symbol": "GC=F",
+    "tf": "M15",
+    "candleTime": "2026-12-08T12:00:00.000Z",
+    "createdAt": "2026-12-08T12:29:18.999Z",
+    "marketMode": "NORMAL",
+    "event": {
+      "title": "NFIB Small Business Index",
+      "currency": "USD",
+      "impact": "LOW",
+      "actual": null,
+      "forecast": "98.0",
+      "previous": "97.8",
+      "time": "2026-12-08T11:00:00.000Z"
+    },
+    "location": "EMA50",
+    "bbma": {
+      "trend": "DOWN",
+      "extreme": "NONE",
+      "momentum": "NONE",
+      "reentry": "NONE",
+      "csak": "NONE"
+    },
+    "squeeze": "SQUEEZE",
+    "state": "RANGE_OR_BREAKOUT_WATCH",
+    "confidence": 50,
+    "reasons": [
+      "trend_down",
+      "squeeze_pre_breakout"
+    ],
+    "status": "PENDING",
+    "id": "c16e2e0785d1fbc9ac61"
+  },
+  {
+    "schemaVersion": 4,
+    "generationId": "bbma-27d9896917bbb86ba422",
+    "sourceGeneratedAt": "2026-12-08T05:44:28.706Z",
+    "symbol": "GC=F",
+    "tf": "M30",
+    "candleTime": "2026-12-08T11:30:00.000Z",
+    "createdAt": "2026-12-08T12:29:18.999Z",
+    "marketMode": "NORMAL",
+    "event": {
+      "title": "NFIB Small Business Index",
+      "currency": "USD",
+      "impact": "LOW",
+      "actual": null,
+      "forecast": "98.0",
+      "previous": "97.8",
+      "time": "2026-12-08T11:00:00.000Z"
+    },
+    "location": "MID_BB",
+    "bbma": {
+      "trend": "MIXED",
+      "extreme": "NONE",
+      "momentum": "NONE",
+      "reentry": "NONE",
+      "csak": "CSAK_DOWN"
+    },
+    "squeeze": "TIGHT",
+    "state": "RANGE_OR_BREAKOUT_WATCH",
+    "confidence": 100,
+    "reasons": [],
+    "status": "PENDING",
+    "id": "7d32fd277387b9a5e1c7"
+  },
+  {
+    "schemaVersion": 4,
+    "generationId": "bbma-27d9896917bbb86ba422",
+    "sourceGeneratedAt": "2026-12-08T05:44:28.706Z",
+    "symbol": "GC=F",
+    "tf": "H1",
+    "candleTime": "2026-12-08T11:00:00.000Z",
+    "createdAt": "2026-12-08T12:29:18.999Z",
+    "marketMode": "NORMAL",
+    "event": {
+      "title": "NFIB Small Business Index",
+      "currency": "USD",
+      "impact": "LOW",
+      "actual": null,
+      "forecast": "98.0",
+      "previous": "97.8",
+      "time": "2026-12-08T11:00:00.000Z"
+    },
+    "location": "INSIDE_BB",
+    "bbma": {
+      "trend": "UP",
+      "extreme": "NONE",
+      "momentum": "NONE",
+      "reentry": "NONE",
+      "csak": "NONE"
+    },
+    "squeeze": "UNKNOWN",
+    "state": "UP_BIAS",
+    "confidence": 100,
+    "reasons": [
+      "trend_up"
+    ],
+    "status": "PENDING",
+    "id": "ff0531fb7acc3f78ec9c"
   }
 ]
