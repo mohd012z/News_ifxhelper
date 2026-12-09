@@ -8966,17 +8966,17 @@
           "key": "H1",
           "minutes": 60,
           "dueAt": "2026-12-08T20:46:44.214Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:43:32.421Z",
+          "price": 3808.4,
+          "realizedPct": 0.39
         },
         {
           "key": "H4",
           "minutes": 240,
           "dueAt": "2026-12-08T23:46:44.214Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:43:32.421Z",
+          "price": 3808.4,
+          "realizedPct": 0.39
         },
         {
           "key": "D1",
@@ -9005,7 +9005,7 @@
       ],
       "reaction": {
         "state": "OBSERVING",
-        "mfePct": -0.105,
+        "mfePct": 0.39,
         "maePct": -0.105
       }
     },
@@ -9057,17 +9057,17 @@
           "key": "H1",
           "minutes": 60,
           "dueAt": "2026-12-08T20:46:44.214Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:43:32.421Z",
+          "price": 47440.52,
+          "realizedPct": -0.343
         },
         {
           "key": "H4",
           "minutes": 240,
           "dueAt": "2026-12-08T23:46:44.214Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:43:32.421Z",
+          "price": 47440.52,
+          "realizedPct": -0.343
         },
         {
           "key": "D1",
@@ -9097,7 +9097,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": 0.046,
-        "maePct": 0.046
+        "maePct": -0.343
       }
     },
     {
@@ -9148,17 +9148,17 @@
           "key": "H1",
           "minutes": 60,
           "dueAt": "2026-12-08T20:46:44.214Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:43:32.421Z",
+          "price": 1.0868,
+          "realizedPct": 0
         },
         {
           "key": "H4",
           "minutes": 240,
           "dueAt": "2026-12-08T23:46:44.214Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:43:32.421Z",
+          "price": 1.0868,
+          "realizedPct": 0
         },
         {
           "key": "D1",
@@ -9188,7 +9188,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": 0.028,
-        "maePct": 0.028
+        "maePct": 0
       }
     },
     {
@@ -9207,49 +9207,49 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-08T20:29:31.999Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:43:32.421Z",
+          "price": 3808.4,
+          "realizedPct": 0.496
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-08T20:33:31.999Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:43:32.421Z",
+          "price": 3808.4,
+          "realizedPct": 0.496
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-08T20:43:31.999Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:43:32.421Z",
+          "price": 3808.4,
+          "realizedPct": 0.496
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-08T20:58:31.999Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:43:32.421Z",
+          "price": 3808.4,
+          "realizedPct": 0.496
         },
         {
           "key": "H1",
           "minutes": 60,
           "dueAt": "2026-12-08T21:28:31.999Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:43:32.421Z",
+          "price": 3808.4,
+          "realizedPct": 0.496
         },
         {
           "key": "H4",
           "minutes": 240,
           "dueAt": "2026-12-09T00:28:31.999Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:43:32.421Z",
+          "price": 3808.4,
+          "realizedPct": 0.496
         },
         {
           "key": "D1",
@@ -9275,7 +9275,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": 0.496,
+        "maePct": 0.496
+      }
     },
     {
       "key": "news:crypto:Nomura raises Bank of England rate hike forecast to three",
@@ -9293,49 +9298,49 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-08T20:29:31.999Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:43:32.421Z",
+          "price": 47440.52,
+          "realizedPct": -0.388
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-08T20:33:31.999Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:43:32.421Z",
+          "price": 47440.52,
+          "realizedPct": -0.388
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-08T20:43:31.999Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:43:32.421Z",
+          "price": 47440.52,
+          "realizedPct": -0.388
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-08T20:58:31.999Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:43:32.421Z",
+          "price": 47440.52,
+          "realizedPct": -0.388
         },
         {
           "key": "H1",
           "minutes": 60,
           "dueAt": "2026-12-08T21:28:31.999Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:43:32.421Z",
+          "price": 47440.52,
+          "realizedPct": -0.388
         },
         {
           "key": "H4",
           "minutes": 240,
           "dueAt": "2026-12-09T00:28:31.999Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:43:32.421Z",
+          "price": 47440.52,
+          "realizedPct": -0.388
         },
         {
           "key": "D1",
@@ -9361,7 +9366,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.388,
+        "maePct": -0.388
+      }
     },
     {
       "key": "news:forex:Nomura raises Bank of England rate hike forecast to three",
@@ -9379,49 +9389,49 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-08T20:29:31.999Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:43:32.421Z",
+          "price": 1.0868,
+          "realizedPct": -0.028
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-08T20:33:31.999Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:43:32.421Z",
+          "price": 1.0868,
+          "realizedPct": -0.028
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-08T20:43:31.999Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:43:32.421Z",
+          "price": 1.0868,
+          "realizedPct": -0.028
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-08T20:58:31.999Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:43:32.421Z",
+          "price": 1.0868,
+          "realizedPct": -0.028
         },
         {
           "key": "H1",
           "minutes": 60,
           "dueAt": "2026-12-08T21:28:31.999Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:43:32.421Z",
+          "price": 1.0868,
+          "realizedPct": -0.028
         },
         {
           "key": "H4",
           "minutes": 240,
           "dueAt": "2026-12-09T00:28:31.999Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:43:32.421Z",
+          "price": 1.0868,
+          "realizedPct": -0.028
         },
         {
           "key": "D1",
@@ -9443,6 +9453,269 @@
           "key": "MN1",
           "minutes": 43200,
           "dueAt": "2027-01-07T20:28:31.999Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.028,
+        "maePct": -0.028
+      }
+    },
+    {
+      "key": "news:gold:Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+      "tabId": "gold",
+      "kind": "news",
+      "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+      "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+      "impactScore": -0.08,
+      "priceSource": "yahoo:GC=F",
+      "priceSymbol": "GC=F",
+      "priceAtDetect": 3808.4,
+      "createdAt": "2026-12-09T04:43:32.421Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-09T04:44:32.421Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-09T04:48:32.421Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-09T04:58:32.421Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-09T05:13:32.421Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-09T05:43:32.421Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-09T08:43:32.421Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-10T04:43:32.421Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-16T04:43:32.421Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-08T04:43:32.421Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ]
+    },
+    {
+      "key": "news:crypto:Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+      "tabId": "crypto",
+      "kind": "news",
+      "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+      "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+      "impactScore": -0.08,
+      "priceSource": "coinbase:BTC-USD",
+      "priceSymbol": "BTC-USD",
+      "priceAtDetect": 47440.52,
+      "createdAt": "2026-12-09T04:43:32.421Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-09T04:44:32.421Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-09T04:48:32.421Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-09T04:58:32.421Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-09T05:13:32.421Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-09T05:43:32.421Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-09T08:43:32.421Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-10T04:43:32.421Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-16T04:43:32.421Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-08T04:43:32.421Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ]
+    },
+    {
+      "key": "news:forex:Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+      "tabId": "forex",
+      "kind": "news",
+      "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+      "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+      "impactScore": -0.08,
+      "priceSource": "yahoo:EURUSD=X",
+      "priceSymbol": "EURUSD=X",
+      "priceAtDetect": 1.0868,
+      "createdAt": "2026-12-09T04:43:32.421Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-09T04:44:32.421Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-09T04:48:32.421Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-09T04:58:32.421Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-09T05:13:32.421Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-09T05:43:32.421Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-09T08:43:32.421Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-10T04:43:32.421Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-16T04:43:32.421Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-08T04:43:32.421Z",
           "capturedAt": null,
           "price": null,
           "realizedPct": null
