@@ -4970,8 +4970,18 @@
       "trend_down",
       "reentry_down"
     ],
-    "status": "PENDING",
-    "id": "c7896efc0a15abb5e76b"
+    "status": "SETTLED",
+    "id": "c7896efc0a15abb5e76b",
+    "settledAt": "2026-12-09T13:49:48.941Z",
+    "nextCandleTime": "2026-12-08T12:20:00.000Z",
+    "actualDirection": "UP",
+    "predictedDirection": "DOWN",
+    "correct": false,
+    "nextReturnPct": 0.0474,
+    "mfePct": 0.0711,
+    "maePct": -0.0579,
+    "rangePct": 0.1291,
+    "closeLocationPct": 81.63
   },
   {
     "schemaVersion": 4,
@@ -5006,8 +5016,18 @@
       "trend_down",
       "squeeze_pre_breakout"
     ],
-    "status": "PENDING",
-    "id": "c16e2e0785d1fbc9ac61"
+    "status": "SETTLED",
+    "id": "c16e2e0785d1fbc9ac61",
+    "settledAt": "2026-12-09T13:49:48.941Z",
+    "nextCandleTime": "2026-12-08T12:15:00.000Z",
+    "actualDirection": "DOWN",
+    "predictedDirection": "FLAT",
+    "correct": false,
+    "nextReturnPct": -0.0526,
+    "mfePct": 0.0342,
+    "maePct": -0.1736,
+    "rangePct": 0.2079,
+    "closeLocationPct": 58.23
   },
   {
     "schemaVersion": 4,
@@ -5039,8 +5059,18 @@
     "state": "RANGE_OR_BREAKOUT_WATCH",
     "confidence": 100,
     "reasons": [],
-    "status": "PENDING",
-    "id": "7d32fd277387b9a5e1c7"
+    "status": "SETTLED",
+    "id": "7d32fd277387b9a5e1c7",
+    "settledAt": "2026-12-09T13:49:48.941Z",
+    "nextCandleTime": "2026-12-08T12:00:00.000Z",
+    "actualDirection": "DOWN",
+    "predictedDirection": "FLAT",
+    "correct": false,
+    "nextReturnPct": -0.2495,
+    "mfePct": 0.0105,
+    "maePct": -0.3702,
+    "rangePct": 0.3808,
+    "closeLocationPct": 31.72
   },
   {
     "schemaVersion": 4,
@@ -5074,7 +5104,196 @@
     "reasons": [
       "trend_up"
     ],
+    "status": "SETTLED",
+    "id": "ff0531fb7acc3f78ec9c",
+    "settledAt": "2026-12-09T13:49:48.941Z",
+    "nextCandleTime": "2026-12-08T12:00:00.000Z",
+    "actualDirection": "DOWN",
+    "predictedDirection": "UP",
+    "correct": false,
+    "nextReturnPct": -0.2967,
+    "mfePct": 0.0105,
+    "maePct": -0.47,
+    "rangePct": 0.4805,
+    "closeLocationPct": 36.06
+  },
+  {
+    "schemaVersion": 4,
+    "generationId": "bbma-d770b16a92dee7606cde",
+    "sourceGeneratedAt": "2026-12-09T02:37:07.288Z",
+    "symbol": "GC=F",
+    "tf": "M1",
+    "candleTime": "2026-12-09T13:39:42.000Z",
+    "createdAt": "2026-12-09T13:49:48.942Z",
+    "marketMode": "NORMAL",
+    "event": {
+      "title": "API Weekly Statistical Bulletin",
+      "currency": "USD",
+      "impact": "LOW",
+      "actual": null,
+      "forecast": "",
+      "previous": "",
+      "time": "2026-12-08T21:30:00.000Z"
+    },
+    "location": "INSIDE_BB",
+    "bbma": {
+      "trend": "UP",
+      "extreme": "NONE",
+      "momentum": "NONE",
+      "reentry": "NONE",
+      "csak": "NONE"
+    },
+    "squeeze": "SQUEEZE",
+    "state": "RANGE_OR_BREAKOUT_WATCH",
+    "confidence": 50,
+    "reasons": [
+      "trend_up",
+      "squeeze_pre_breakout"
+    ],
     "status": "PENDING",
-    "id": "ff0531fb7acc3f78ec9c"
+    "id": "1f000e303ec089a45e83"
+  },
+  {
+    "schemaVersion": 4,
+    "generationId": "bbma-d770b16a92dee7606cde",
+    "sourceGeneratedAt": "2026-12-09T02:37:07.288Z",
+    "symbol": "GC=F",
+    "tf": "M5",
+    "candleTime": "2026-12-09T13:35:00.000Z",
+    "createdAt": "2026-12-09T13:49:48.942Z",
+    "marketMode": "NORMAL",
+    "event": {
+      "title": "API Weekly Statistical Bulletin",
+      "currency": "USD",
+      "impact": "LOW",
+      "actual": null,
+      "forecast": "",
+      "previous": "",
+      "time": "2026-12-08T21:30:00.000Z"
+    },
+    "location": "INSIDE_BB",
+    "bbma": {
+      "trend": "DOWN",
+      "extreme": "NONE",
+      "momentum": "NONE",
+      "reentry": "NONE",
+      "csak": "NONE"
+    },
+    "squeeze": "NORMAL",
+    "state": "DOWN_BIAS",
+    "confidence": 100,
+    "reasons": [
+      "trend_down"
+    ],
+    "status": "PENDING",
+    "id": "456873c23171886447cf"
+  },
+  {
+    "schemaVersion": 4,
+    "generationId": "bbma-d770b16a92dee7606cde",
+    "sourceGeneratedAt": "2026-12-09T02:37:07.288Z",
+    "symbol": "GC=F",
+    "tf": "M15",
+    "candleTime": "2026-12-09T13:15:00.000Z",
+    "createdAt": "2026-12-09T13:49:48.942Z",
+    "marketMode": "NORMAL",
+    "event": {
+      "title": "API Weekly Statistical Bulletin",
+      "currency": "USD",
+      "impact": "LOW",
+      "actual": null,
+      "forecast": "",
+      "previous": "",
+      "time": "2026-12-08T21:30:00.000Z"
+    },
+    "location": "INSIDE_BB",
+    "bbma": {
+      "trend": "DOWN",
+      "extreme": "EXTREME_LOW",
+      "momentum": "NONE",
+      "reentry": "NONE",
+      "csak": "NONE"
+    },
+    "squeeze": "NORMAL",
+    "state": "DOWN_BIAS",
+    "confidence": 100,
+    "reasons": [
+      "trend_down"
+    ],
+    "status": "PENDING",
+    "id": "103313a6228537dc45f3"
+  },
+  {
+    "schemaVersion": 4,
+    "generationId": "bbma-d770b16a92dee7606cde",
+    "sourceGeneratedAt": "2026-12-09T02:37:07.288Z",
+    "symbol": "GC=F",
+    "tf": "M30",
+    "candleTime": "2026-12-09T13:00:00.000Z",
+    "createdAt": "2026-12-09T13:49:48.942Z",
+    "marketMode": "NORMAL",
+    "event": {
+      "title": "API Weekly Statistical Bulletin",
+      "currency": "USD",
+      "impact": "LOW",
+      "actual": null,
+      "forecast": "",
+      "previous": "",
+      "time": "2026-12-08T21:30:00.000Z"
+    },
+    "location": "BELOW_LOW_BB",
+    "bbma": {
+      "trend": "DOWN",
+      "extreme": "EXTREME_LOW",
+      "momentum": "MOMENTUM_DOWN",
+      "reentry": "NONE",
+      "csak": "CSAK_DOWN"
+    },
+    "squeeze": "NORMAL",
+    "state": "DOWN_BIAS",
+    "confidence": 100,
+    "reasons": [
+      "trend_down",
+      "bb_momentum_down"
+    ],
+    "status": "PENDING",
+    "id": "842b9760694f931b4d54"
+  },
+  {
+    "schemaVersion": 4,
+    "generationId": "bbma-d770b16a92dee7606cde",
+    "sourceGeneratedAt": "2026-12-09T02:37:07.288Z",
+    "symbol": "GC=F",
+    "tf": "H1",
+    "candleTime": "2026-12-09T12:00:00.000Z",
+    "createdAt": "2026-12-09T13:49:48.942Z",
+    "marketMode": "NORMAL",
+    "event": {
+      "title": "API Weekly Statistical Bulletin",
+      "currency": "USD",
+      "impact": "LOW",
+      "actual": null,
+      "forecast": "",
+      "previous": "",
+      "time": "2026-12-08T21:30:00.000Z"
+    },
+    "location": "BELOW_LOW_BB",
+    "bbma": {
+      "trend": "DOWN",
+      "extreme": "EXTREME_LOW",
+      "momentum": "MOMENTUM_DOWN",
+      "reentry": "REENTRY_DOWN_ZONE",
+      "csak": "CSAK_DOWN"
+    },
+    "squeeze": "NORMAL",
+    "state": "DOWN_BIAS",
+    "confidence": 100,
+    "reasons": [
+      "trend_down",
+      "bb_momentum_down",
+      "reentry_down"
+    ],
+    "status": "PENDING",
+    "id": "1c4b8729335041da81ae"
   }
 ]
