@@ -9480,25 +9480,25 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-09T04:44:32.421Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:59:54.901Z",
+          "price": 3806.5,
+          "realizedPct": -0.05
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-09T04:48:32.421Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:59:54.902Z",
+          "price": 3806.5,
+          "realizedPct": -0.05
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-09T04:58:32.421Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:59:54.902Z",
+          "price": 3806.5,
+          "realizedPct": -0.05
         },
         {
           "key": "M30",
@@ -9548,7 +9548,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.05,
+        "maePct": -0.05
+      }
     },
     {
       "key": "news:crypto:Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
@@ -9566,25 +9571,25 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-09T04:44:32.421Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:59:54.902Z",
+          "price": 47517.31,
+          "realizedPct": 0.162
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-09T04:48:32.421Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:59:54.902Z",
+          "price": 47517.31,
+          "realizedPct": 0.162
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-09T04:58:32.421Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:59:54.902Z",
+          "price": 47517.31,
+          "realizedPct": 0.162
         },
         {
           "key": "M30",
@@ -9634,7 +9639,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": 0.162,
+        "maePct": 0.162
+      }
     },
     {
       "key": "news:forex:Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
@@ -9652,25 +9662,25 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-09T04:44:32.421Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:59:54.902Z",
+          "price": 1.0867,
+          "realizedPct": -0.009
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-09T04:48:32.421Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:59:54.902Z",
+          "price": 1.0867,
+          "realizedPct": -0.009
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-09T04:58:32.421Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T04:59:54.902Z",
+          "price": 1.0867,
+          "realizedPct": -0.009
         },
         {
           "key": "M30",
@@ -9720,7 +9730,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.009,
+        "maePct": -0.009
+      }
     }
   ],
   "results": [
