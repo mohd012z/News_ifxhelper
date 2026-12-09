@@ -1,1280 +1,6 @@
 {
   "pending": [
     {
-      "key": "news:crypto:EUR/JPY Price Forecast: Holds gains above 176.50, but downside bias prevails below 100-day SMA",
-      "tabId": "crypto",
-      "kind": "news",
-      "title": "EUR/JPY Price Forecast: Holds gains above 176.50, but downside bias prevails below 100-day SMA",
-      "url": "https://www.fxstreet.com/news/eur-jpy-price-forecast-holds-gains-above-17650-but-downside-bias-prevails-below-100-day-sma-202611090445",
-      "impactScore": -0.08,
-      "priceSource": "coinbase:BTC-USD",
-      "priceSymbol": "BTC-USD",
-      "priceAtDetect": 74393.53,
-      "createdAt": "2026-11-09T05:31:06.810Z",
-      "checkpoints": [
-        {
-          "key": "M1",
-          "minutes": 1,
-          "dueAt": "2026-11-09T05:32:06.810Z",
-          "capturedAt": "2026-11-09T05:37:24.873Z",
-          "price": 74235.57,
-          "realizedPct": -0.212
-        },
-        {
-          "key": "M5",
-          "minutes": 5,
-          "dueAt": "2026-11-09T05:36:06.810Z",
-          "capturedAt": "2026-11-09T05:37:24.873Z",
-          "price": 74235.57,
-          "realizedPct": -0.212
-        },
-        {
-          "key": "M15",
-          "minutes": 15,
-          "dueAt": "2026-11-09T05:46:06.810Z",
-          "capturedAt": "2026-11-09T06:14:07.351Z",
-          "price": 74499.37,
-          "realizedPct": 0.142
-        },
-        {
-          "key": "M30",
-          "minutes": 30,
-          "dueAt": "2026-11-09T06:01:06.810Z",
-          "capturedAt": "2026-11-09T06:14:07.351Z",
-          "price": 74499.37,
-          "realizedPct": 0.142
-        },
-        {
-          "key": "H1",
-          "minutes": 60,
-          "dueAt": "2026-11-09T06:31:06.810Z",
-          "capturedAt": "2026-11-09T06:44:06.103Z",
-          "price": 74035.75,
-          "realizedPct": -0.481
-        },
-        {
-          "key": "H4",
-          "minutes": 240,
-          "dueAt": "2026-11-09T09:31:06.810Z",
-          "capturedAt": "2026-11-09T09:46:37.197Z",
-          "price": 74170.16,
-          "realizedPct": -0.3
-        },
-        {
-          "key": "D1",
-          "minutes": 1440,
-          "dueAt": "2026-11-10T05:31:06.810Z",
-          "capturedAt": "2026-11-10T05:46:45.646Z",
-          "price": 74810.29,
-          "realizedPct": 0.56
-        },
-        {
-          "key": "W1",
-          "minutes": 10080,
-          "dueAt": "2026-11-16T05:31:06.810Z",
-          "capturedAt": "2026-11-16T05:49:05.325Z",
-          "price": 64580.22,
-          "realizedPct": -13.191
-        },
-        {
-          "key": "MN1",
-          "minutes": 43200,
-          "dueAt": "2026-12-09T05:31:06.810Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
-        }
-      ],
-      "reaction": {
-        "state": "OBSERVING",
-        "mfePct": 0.56,
-        "maePct": -13.191
-      }
-    },
-    {
-      "key": "news:forex:EUR/JPY Price Forecast: Holds gains above 176.50, but downside bias prevails below 100-day SMA",
-      "tabId": "forex",
-      "kind": "news",
-      "title": "EUR/JPY Price Forecast: Holds gains above 176.50, but downside bias prevails below 100-day SMA",
-      "url": "https://www.fxstreet.com/news/eur-jpy-price-forecast-holds-gains-above-17650-but-downside-bias-prevails-below-100-day-sma-202611090445",
-      "impactScore": -0.15,
-      "priceSource": "yahoo:EURUSD=X",
-      "priceSymbol": "EURUSD=X",
-      "priceAtDetect": 1.1163,
-      "createdAt": "2026-11-09T05:31:06.810Z",
-      "checkpoints": [
-        {
-          "key": "M1",
-          "minutes": 1,
-          "dueAt": "2026-11-09T05:32:06.810Z",
-          "capturedAt": "2026-11-09T05:37:24.873Z",
-          "price": 1.1163,
-          "realizedPct": 0
-        },
-        {
-          "key": "M5",
-          "minutes": 5,
-          "dueAt": "2026-11-09T05:36:06.810Z",
-          "capturedAt": "2026-11-09T05:37:24.873Z",
-          "price": 1.1163,
-          "realizedPct": 0
-        },
-        {
-          "key": "M15",
-          "minutes": 15,
-          "dueAt": "2026-11-09T05:46:06.810Z",
-          "capturedAt": "2026-11-09T06:14:07.351Z",
-          "price": 1.1167,
-          "realizedPct": 0.036
-        },
-        {
-          "key": "M30",
-          "minutes": 30,
-          "dueAt": "2026-11-09T06:01:06.810Z",
-          "capturedAt": "2026-11-09T06:14:07.351Z",
-          "price": 1.1167,
-          "realizedPct": 0.036
-        },
-        {
-          "key": "H1",
-          "minutes": 60,
-          "dueAt": "2026-11-09T06:31:06.810Z",
-          "capturedAt": "2026-11-09T06:44:06.103Z",
-          "price": 1.1168,
-          "realizedPct": 0.045
-        },
-        {
-          "key": "H4",
-          "minutes": 240,
-          "dueAt": "2026-11-09T09:31:06.810Z",
-          "capturedAt": "2026-11-09T09:46:37.197Z",
-          "price": 1.1192,
-          "realizedPct": 0.26
-        },
-        {
-          "key": "D1",
-          "minutes": 1440,
-          "dueAt": "2026-11-10T05:31:06.810Z",
-          "capturedAt": "2026-11-10T05:46:45.646Z",
-          "price": 1.1227,
-          "realizedPct": 0.573
-        },
-        {
-          "key": "W1",
-          "minutes": 10080,
-          "dueAt": "2026-11-16T05:31:06.810Z",
-          "capturedAt": "2026-11-16T05:49:05.325Z",
-          "price": 1.1025,
-          "realizedPct": -1.236
-        },
-        {
-          "key": "MN1",
-          "minutes": 43200,
-          "dueAt": "2026-12-09T05:31:06.810Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
-        }
-      ],
-      "reaction": {
-        "state": "OBSERVING",
-        "mfePct": 0.573,
-        "maePct": -1.236
-      }
-    },
-    {
-      "key": "news:gold:Swiss Franc weakens as Fed hawkish outlook lifts USD/CHF",
-      "tabId": "gold",
-      "kind": "news",
-      "title": "Swiss Franc weakens as Fed hawkish outlook lifts USD/CHF",
-      "url": "https://www.fxstreet.com/news/swiss-franc-weakens-as-fed-hawkish-outlook-lifts-usd-chf-202611090519",
-      "impactScore": -0.21,
-      "priceSource": "yahoo:GC=F",
-      "priceSymbol": "GC=F",
-      "priceAtDetect": 4128.6,
-      "createdAt": "2026-11-09T06:14:07.352Z",
-      "checkpoints": [
-        {
-          "key": "M1",
-          "minutes": 1,
-          "dueAt": "2026-11-09T06:15:07.352Z",
-          "capturedAt": "2026-11-09T06:44:06.103Z",
-          "price": 4119.3,
-          "realizedPct": -0.225
-        },
-        {
-          "key": "M5",
-          "minutes": 5,
-          "dueAt": "2026-11-09T06:19:07.352Z",
-          "capturedAt": "2026-11-09T06:44:06.103Z",
-          "price": 4119.3,
-          "realizedPct": -0.225
-        },
-        {
-          "key": "M15",
-          "minutes": 15,
-          "dueAt": "2026-11-09T06:29:07.352Z",
-          "capturedAt": "2026-11-09T06:44:06.103Z",
-          "price": 4119.3,
-          "realizedPct": -0.225
-        },
-        {
-          "key": "M30",
-          "minutes": 30,
-          "dueAt": "2026-11-09T06:44:07.352Z",
-          "capturedAt": "2026-11-09T07:14:06.415Z",
-          "price": 4116,
-          "realizedPct": -0.305
-        },
-        {
-          "key": "H1",
-          "minutes": 60,
-          "dueAt": "2026-11-09T07:14:07.352Z",
-          "capturedAt": "2026-11-09T07:18:33.416Z",
-          "price": 4114.4,
-          "realizedPct": -0.344
-        },
-        {
-          "key": "H4",
-          "minutes": 240,
-          "dueAt": "2026-11-09T10:14:07.352Z",
-          "capturedAt": "2026-11-09T10:16:37.330Z",
-          "price": 4106.9,
-          "realizedPct": -0.526
-        },
-        {
-          "key": "D1",
-          "minutes": 1440,
-          "dueAt": "2026-11-10T06:14:07.352Z",
-          "capturedAt": "2026-11-10T06:16:46.266Z",
-          "price": 4130.5,
-          "realizedPct": 0.046
-        },
-        {
-          "key": "W1",
-          "minutes": 10080,
-          "dueAt": "2026-11-16T06:14:07.352Z",
-          "capturedAt": "2026-11-16T06:19:05.518Z",
-          "price": 3854.1,
-          "realizedPct": -6.649
-        },
-        {
-          "key": "MN1",
-          "minutes": 43200,
-          "dueAt": "2026-12-09T06:14:07.352Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
-        }
-      ],
-      "reaction": {
-        "state": "OBSERVING",
-        "mfePct": 0.046,
-        "maePct": -6.649
-      }
-    },
-    {
-      "key": "news:crypto:Swiss Franc weakens as Fed hawkish outlook lifts USD/CHF",
-      "tabId": "crypto",
-      "kind": "news",
-      "title": "Swiss Franc weakens as Fed hawkish outlook lifts USD/CHF",
-      "url": "https://www.fxstreet.com/news/swiss-franc-weakens-as-fed-hawkish-outlook-lifts-usd-chf-202611090519",
-      "impactScore": -0.24,
-      "priceSource": "coinbase:BTC-USD",
-      "priceSymbol": "BTC-USD",
-      "priceAtDetect": 74499.37,
-      "createdAt": "2026-11-09T06:14:07.352Z",
-      "checkpoints": [
-        {
-          "key": "M1",
-          "minutes": 1,
-          "dueAt": "2026-11-09T06:15:07.352Z",
-          "capturedAt": "2026-11-09T06:44:06.103Z",
-          "price": 74035.75,
-          "realizedPct": -0.622
-        },
-        {
-          "key": "M5",
-          "minutes": 5,
-          "dueAt": "2026-11-09T06:19:07.352Z",
-          "capturedAt": "2026-11-09T06:44:06.103Z",
-          "price": 74035.75,
-          "realizedPct": -0.622
-        },
-        {
-          "key": "M15",
-          "minutes": 15,
-          "dueAt": "2026-11-09T06:29:07.352Z",
-          "capturedAt": "2026-11-09T06:44:06.103Z",
-          "price": 74035.75,
-          "realizedPct": -0.622
-        },
-        {
-          "key": "M30",
-          "minutes": 30,
-          "dueAt": "2026-11-09T06:44:07.352Z",
-          "capturedAt": "2026-11-09T07:14:06.415Z",
-          "price": 73900,
-          "realizedPct": -0.805
-        },
-        {
-          "key": "H1",
-          "minutes": 60,
-          "dueAt": "2026-11-09T07:14:07.352Z",
-          "capturedAt": "2026-11-09T07:18:33.416Z",
-          "price": 73916.24,
-          "realizedPct": -0.783
-        },
-        {
-          "key": "H4",
-          "minutes": 240,
-          "dueAt": "2026-11-09T10:14:07.352Z",
-          "capturedAt": "2026-11-09T10:16:37.330Z",
-          "price": 74047.06,
-          "realizedPct": -0.607
-        },
-        {
-          "key": "D1",
-          "minutes": 1440,
-          "dueAt": "2026-11-10T06:14:07.352Z",
-          "capturedAt": "2026-11-10T06:16:46.266Z",
-          "price": 74485.56,
-          "realizedPct": -0.019
-        },
-        {
-          "key": "W1",
-          "minutes": 10080,
-          "dueAt": "2026-11-16T06:14:07.352Z",
-          "capturedAt": "2026-11-16T06:19:05.518Z",
-          "price": 64334.06,
-          "realizedPct": -13.645
-        },
-        {
-          "key": "MN1",
-          "minutes": 43200,
-          "dueAt": "2026-12-09T06:14:07.352Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
-        }
-      ],
-      "reaction": {
-        "state": "OBSERVING",
-        "mfePct": -0.019,
-        "maePct": -13.645
-      }
-    },
-    {
-      "key": "news:forex:Swiss Franc weakens as Fed hawkish outlook lifts USD/CHF",
-      "tabId": "forex",
-      "kind": "news",
-      "title": "Swiss Franc weakens as Fed hawkish outlook lifts USD/CHF",
-      "url": "https://www.fxstreet.com/news/swiss-franc-weakens-as-fed-hawkish-outlook-lifts-usd-chf-202611090519",
-      "impactScore": -0.26,
-      "priceSource": "yahoo:EURUSD=X",
-      "priceSymbol": "EURUSD=X",
-      "priceAtDetect": 1.1167,
-      "createdAt": "2026-11-09T06:14:07.352Z",
-      "checkpoints": [
-        {
-          "key": "M1",
-          "minutes": 1,
-          "dueAt": "2026-11-09T06:15:07.352Z",
-          "capturedAt": "2026-11-09T06:44:06.103Z",
-          "price": 1.1168,
-          "realizedPct": 0.009
-        },
-        {
-          "key": "M5",
-          "minutes": 5,
-          "dueAt": "2026-11-09T06:19:07.352Z",
-          "capturedAt": "2026-11-09T06:44:06.103Z",
-          "price": 1.1168,
-          "realizedPct": 0.009
-        },
-        {
-          "key": "M15",
-          "minutes": 15,
-          "dueAt": "2026-11-09T06:29:07.352Z",
-          "capturedAt": "2026-11-09T06:44:06.103Z",
-          "price": 1.1168,
-          "realizedPct": 0.009
-        },
-        {
-          "key": "M30",
-          "minutes": 30,
-          "dueAt": "2026-11-09T06:44:07.352Z",
-          "capturedAt": "2026-11-09T07:14:06.415Z",
-          "price": 1.1169,
-          "realizedPct": 0.018
-        },
-        {
-          "key": "H1",
-          "minutes": 60,
-          "dueAt": "2026-11-09T07:14:07.352Z",
-          "capturedAt": "2026-11-09T07:18:33.416Z",
-          "price": 1.1169,
-          "realizedPct": 0.018
-        },
-        {
-          "key": "H4",
-          "minutes": 240,
-          "dueAt": "2026-11-09T10:14:07.352Z",
-          "capturedAt": "2026-11-09T10:16:37.330Z",
-          "price": 1.1198,
-          "realizedPct": 0.278
-        },
-        {
-          "key": "D1",
-          "minutes": 1440,
-          "dueAt": "2026-11-10T06:14:07.352Z",
-          "capturedAt": "2026-11-10T06:16:46.266Z",
-          "price": 1.1232,
-          "realizedPct": 0.582
-        },
-        {
-          "key": "W1",
-          "minutes": 10080,
-          "dueAt": "2026-11-16T06:14:07.352Z",
-          "capturedAt": "2026-11-16T06:19:05.518Z",
-          "price": 1.1023,
-          "realizedPct": -1.29
-        },
-        {
-          "key": "MN1",
-          "minutes": 43200,
-          "dueAt": "2026-12-09T06:14:07.352Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
-        }
-      ],
-      "reaction": {
-        "state": "OBSERVING",
-        "mfePct": 0.582,
-        "maePct": -1.29
-      }
-    },
-    {
-      "key": "news:gold:GBP/USD Price Forecast: Holds firm above 1.3350, but remains capped below key moving average",
-      "tabId": "gold",
-      "kind": "news",
-      "title": "GBP/USD Price Forecast: Holds firm above 1.3350, but remains capped below key moving average",
-      "url": "https://www.fxstreet.com/news/gbp-usd-price-forecast-holds-firm-above-13350-but-remains-capped-below-key-moving-average-202611090653",
-      "impactScore": -0.12,
-      "priceSource": "yahoo:GC=F",
-      "priceSymbol": "GC=F",
-      "priceAtDetect": 4116,
-      "createdAt": "2026-11-09T07:14:06.416Z",
-      "checkpoints": [
-        {
-          "key": "M1",
-          "minutes": 1,
-          "dueAt": "2026-11-09T07:15:06.416Z",
-          "capturedAt": "2026-11-09T07:18:33.416Z",
-          "price": 4114.4,
-          "realizedPct": -0.039
-        },
-        {
-          "key": "M5",
-          "minutes": 5,
-          "dueAt": "2026-11-09T07:19:06.416Z",
-          "capturedAt": "2026-11-09T07:48:35.620Z",
-          "price": 4102.5,
-          "realizedPct": -0.328
-        },
-        {
-          "key": "M15",
-          "minutes": 15,
-          "dueAt": "2026-11-09T07:29:06.416Z",
-          "capturedAt": "2026-11-09T07:48:35.620Z",
-          "price": 4102.5,
-          "realizedPct": -0.328
-        },
-        {
-          "key": "M30",
-          "minutes": 30,
-          "dueAt": "2026-11-09T07:44:06.416Z",
-          "capturedAt": "2026-11-09T07:48:35.620Z",
-          "price": 4102.5,
-          "realizedPct": -0.328
-        },
-        {
-          "key": "H1",
-          "minutes": 60,
-          "dueAt": "2026-11-09T08:14:06.416Z",
-          "capturedAt": "2026-11-09T08:18:37.813Z",
-          "price": 4100.4,
-          "realizedPct": -0.379
-        },
-        {
-          "key": "H4",
-          "minutes": 240,
-          "dueAt": "2026-11-09T11:14:06.416Z",
-          "capturedAt": "2026-11-09T11:16:39.598Z",
-          "price": 4108.4,
-          "realizedPct": -0.185
-        },
-        {
-          "key": "D1",
-          "minutes": 1440,
-          "dueAt": "2026-11-10T07:14:06.416Z",
-          "capturedAt": "2026-11-10T07:16:47.655Z",
-          "price": 4130.8,
-          "realizedPct": 0.36
-        },
-        {
-          "key": "W1",
-          "minutes": 10080,
-          "dueAt": "2026-11-16T07:14:06.416Z",
-          "capturedAt": "2026-11-16T07:19:07.053Z",
-          "price": 3856,
-          "realizedPct": -6.317
-        },
-        {
-          "key": "MN1",
-          "minutes": 43200,
-          "dueAt": "2026-12-09T07:14:06.416Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
-        }
-      ],
-      "reaction": {
-        "state": "OBSERVING",
-        "mfePct": 0.36,
-        "maePct": -6.317
-      }
-    },
-    {
-      "key": "news:crypto:GBP/USD Price Forecast: Holds firm above 1.3350, but remains capped below key moving average",
-      "tabId": "crypto",
-      "kind": "news",
-      "title": "GBP/USD Price Forecast: Holds firm above 1.3350, but remains capped below key moving average",
-      "url": "https://www.fxstreet.com/news/gbp-usd-price-forecast-holds-firm-above-13350-but-remains-capped-below-key-moving-average-202611090653",
-      "impactScore": -0.14,
-      "priceSource": "coinbase:BTC-USD",
-      "priceSymbol": "BTC-USD",
-      "priceAtDetect": 73900,
-      "createdAt": "2026-11-09T07:14:06.416Z",
-      "checkpoints": [
-        {
-          "key": "M1",
-          "minutes": 1,
-          "dueAt": "2026-11-09T07:15:06.416Z",
-          "capturedAt": "2026-11-09T07:18:33.416Z",
-          "price": 73916.24,
-          "realizedPct": 0.022
-        },
-        {
-          "key": "M5",
-          "minutes": 5,
-          "dueAt": "2026-11-09T07:19:06.416Z",
-          "capturedAt": "2026-11-09T07:48:35.620Z",
-          "price": 73820.78,
-          "realizedPct": -0.107
-        },
-        {
-          "key": "M15",
-          "minutes": 15,
-          "dueAt": "2026-11-09T07:29:06.416Z",
-          "capturedAt": "2026-11-09T07:48:35.620Z",
-          "price": 73820.78,
-          "realizedPct": -0.107
-        },
-        {
-          "key": "M30",
-          "minutes": 30,
-          "dueAt": "2026-11-09T07:44:06.416Z",
-          "capturedAt": "2026-11-09T07:48:35.620Z",
-          "price": 73820.78,
-          "realizedPct": -0.107
-        },
-        {
-          "key": "H1",
-          "minutes": 60,
-          "dueAt": "2026-11-09T08:14:06.416Z",
-          "capturedAt": "2026-11-09T08:18:37.813Z",
-          "price": 73979.75,
-          "realizedPct": 0.108
-        },
-        {
-          "key": "H4",
-          "minutes": 240,
-          "dueAt": "2026-11-09T11:14:06.416Z",
-          "capturedAt": "2026-11-09T11:16:39.598Z",
-          "price": 74036.24,
-          "realizedPct": 0.184
-        },
-        {
-          "key": "D1",
-          "minutes": 1440,
-          "dueAt": "2026-11-10T07:14:06.416Z",
-          "capturedAt": "2026-11-10T07:16:47.655Z",
-          "price": 74626.89,
-          "realizedPct": 0.984
-        },
-        {
-          "key": "W1",
-          "minutes": 10080,
-          "dueAt": "2026-11-16T07:14:06.416Z",
-          "capturedAt": "2026-11-16T07:19:07.053Z",
-          "price": 64367.69,
-          "realizedPct": -12.899
-        },
-        {
-          "key": "MN1",
-          "minutes": 43200,
-          "dueAt": "2026-12-09T07:14:06.416Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
-        }
-      ],
-      "reaction": {
-        "state": "OBSERVING",
-        "mfePct": 0.984,
-        "maePct": -12.899
-      }
-    },
-    {
-      "key": "news:forex:GBP/USD Price Forecast: Holds firm above 1.3350, but remains capped below key moving average",
-      "tabId": "forex",
-      "kind": "news",
-      "title": "GBP/USD Price Forecast: Holds firm above 1.3350, but remains capped below key moving average",
-      "url": "https://www.fxstreet.com/news/gbp-usd-price-forecast-holds-firm-above-13350-but-remains-capped-below-key-moving-average-202611090653",
-      "impactScore": -0.15,
-      "priceSource": "yahoo:EURUSD=X",
-      "priceSymbol": "EURUSD=X",
-      "priceAtDetect": 1.1169,
-      "createdAt": "2026-11-09T07:14:06.416Z",
-      "checkpoints": [
-        {
-          "key": "M1",
-          "minutes": 1,
-          "dueAt": "2026-11-09T07:15:06.416Z",
-          "capturedAt": "2026-11-09T07:18:33.416Z",
-          "price": 1.1169,
-          "realizedPct": 0
-        },
-        {
-          "key": "M5",
-          "minutes": 5,
-          "dueAt": "2026-11-09T07:19:06.416Z",
-          "capturedAt": "2026-11-09T07:48:35.620Z",
-          "price": 1.1172,
-          "realizedPct": 0.027
-        },
-        {
-          "key": "M15",
-          "minutes": 15,
-          "dueAt": "2026-11-09T07:29:06.416Z",
-          "capturedAt": "2026-11-09T07:48:35.620Z",
-          "price": 1.1172,
-          "realizedPct": 0.027
-        },
-        {
-          "key": "M30",
-          "minutes": 30,
-          "dueAt": "2026-11-09T07:44:06.416Z",
-          "capturedAt": "2026-11-09T07:48:35.620Z",
-          "price": 1.1172,
-          "realizedPct": 0.027
-        },
-        {
-          "key": "H1",
-          "minutes": 60,
-          "dueAt": "2026-11-09T08:14:06.416Z",
-          "capturedAt": "2026-11-09T08:18:37.813Z",
-          "price": 1.1182,
-          "realizedPct": 0.116
-        },
-        {
-          "key": "H4",
-          "minutes": 240,
-          "dueAt": "2026-11-09T11:14:06.416Z",
-          "capturedAt": "2026-11-09T11:16:39.598Z",
-          "price": 1.1197,
-          "realizedPct": 0.251
-        },
-        {
-          "key": "D1",
-          "minutes": 1440,
-          "dueAt": "2026-11-10T07:14:06.416Z",
-          "capturedAt": "2026-11-10T07:16:47.655Z",
-          "price": 1.1235,
-          "realizedPct": 0.591
-        },
-        {
-          "key": "W1",
-          "minutes": 10080,
-          "dueAt": "2026-11-16T07:14:06.416Z",
-          "capturedAt": "2026-11-16T07:19:07.053Z",
-          "price": 1.1022,
-          "realizedPct": -1.316
-        },
-        {
-          "key": "MN1",
-          "minutes": 43200,
-          "dueAt": "2026-12-09T07:14:06.416Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
-        }
-      ],
-      "reaction": {
-        "state": "OBSERVING",
-        "mfePct": 0.591,
-        "maePct": -1.316
-      }
-    },
-    {
-      "key": "news:gold:Federal Reserve: December rate hike view reinforced – Commerzbank",
-      "tabId": "gold",
-      "kind": "news",
-      "title": "Federal Reserve: December rate hike view reinforced – Commerzbank",
-      "url": "https://www.fxstreet.com/news/federal-reserve-december-rate-hike-view-reinforced-commerzbank-202611090801",
-      "impactScore": -0.08,
-      "priceSource": "yahoo:GC=F",
-      "priceSymbol": "GC=F",
-      "priceAtDetect": 4100.4,
-      "createdAt": "2026-11-09T08:18:37.814Z",
-      "checkpoints": [
-        {
-          "key": "M1",
-          "minutes": 1,
-          "dueAt": "2026-11-09T08:19:37.814Z",
-          "capturedAt": "2026-11-09T08:27:03.484Z",
-          "price": 4098.6,
-          "realizedPct": -0.044
-        },
-        {
-          "key": "M5",
-          "minutes": 5,
-          "dueAt": "2026-11-09T08:23:37.814Z",
-          "capturedAt": "2026-11-09T08:27:03.484Z",
-          "price": 4098.6,
-          "realizedPct": -0.044
-        },
-        {
-          "key": "M15",
-          "minutes": 15,
-          "dueAt": "2026-11-09T08:33:37.814Z",
-          "capturedAt": "2026-11-09T08:57:04.470Z",
-          "price": 4107.2,
-          "realizedPct": 0.166
-        },
-        {
-          "key": "M30",
-          "minutes": 30,
-          "dueAt": "2026-11-09T08:48:37.814Z",
-          "capturedAt": "2026-11-09T08:57:04.470Z",
-          "price": 4107.2,
-          "realizedPct": 0.166
-        },
-        {
-          "key": "H1",
-          "minutes": 60,
-          "dueAt": "2026-11-09T09:18:37.814Z",
-          "capturedAt": "2026-11-09T09:46:37.197Z",
-          "price": 4105,
-          "realizedPct": 0.112
-        },
-        {
-          "key": "H4",
-          "minutes": 240,
-          "dueAt": "2026-11-09T12:18:37.814Z",
-          "capturedAt": "2026-11-09T12:46:36.540Z",
-          "price": 4124.7,
-          "realizedPct": 0.593
-        },
-        {
-          "key": "D1",
-          "minutes": 1440,
-          "dueAt": "2026-11-10T08:18:37.814Z",
-          "capturedAt": "2026-11-10T08:46:48.762Z",
-          "price": 4126.3,
-          "realizedPct": 0.632
-        },
-        {
-          "key": "W1",
-          "minutes": 10080,
-          "dueAt": "2026-11-16T08:18:37.814Z",
-          "capturedAt": "2026-11-16T08:19:08.006Z",
-          "price": 3860.5,
-          "realizedPct": -5.851
-        },
-        {
-          "key": "MN1",
-          "minutes": 43200,
-          "dueAt": "2026-12-09T08:18:37.814Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
-        }
-      ],
-      "reaction": {
-        "state": "OBSERVING",
-        "mfePct": 0.632,
-        "maePct": -5.851
-      }
-    },
-    {
-      "key": "news:crypto:Federal Reserve: December rate hike view reinforced – Commerzbank",
-      "tabId": "crypto",
-      "kind": "news",
-      "title": "Federal Reserve: December rate hike view reinforced – Commerzbank",
-      "url": "https://www.fxstreet.com/news/federal-reserve-december-rate-hike-view-reinforced-commerzbank-202611090801",
-      "impactScore": -0.08,
-      "priceSource": "coinbase:BTC-USD",
-      "priceSymbol": "BTC-USD",
-      "priceAtDetect": 73979.75,
-      "createdAt": "2026-11-09T08:18:37.814Z",
-      "checkpoints": [
-        {
-          "key": "M1",
-          "minutes": 1,
-          "dueAt": "2026-11-09T08:19:37.814Z",
-          "capturedAt": "2026-11-09T08:27:03.484Z",
-          "price": 74122.09,
-          "realizedPct": 0.192
-        },
-        {
-          "key": "M5",
-          "minutes": 5,
-          "dueAt": "2026-11-09T08:23:37.814Z",
-          "capturedAt": "2026-11-09T08:27:03.484Z",
-          "price": 74122.09,
-          "realizedPct": 0.192
-        },
-        {
-          "key": "M15",
-          "minutes": 15,
-          "dueAt": "2026-11-09T08:33:37.814Z",
-          "capturedAt": "2026-11-09T08:57:04.470Z",
-          "price": 74455.15,
-          "realizedPct": 0.643
-        },
-        {
-          "key": "M30",
-          "minutes": 30,
-          "dueAt": "2026-11-09T08:48:37.814Z",
-          "capturedAt": "2026-11-09T08:57:04.470Z",
-          "price": 74455.15,
-          "realizedPct": 0.643
-        },
-        {
-          "key": "H1",
-          "minutes": 60,
-          "dueAt": "2026-11-09T09:18:37.814Z",
-          "capturedAt": "2026-11-09T09:46:37.197Z",
-          "price": 74170.16,
-          "realizedPct": 0.257
-        },
-        {
-          "key": "H4",
-          "minutes": 240,
-          "dueAt": "2026-11-09T12:18:37.814Z",
-          "capturedAt": "2026-11-09T12:46:36.540Z",
-          "price": 74710.19,
-          "realizedPct": 0.987
-        },
-        {
-          "key": "D1",
-          "minutes": 1440,
-          "dueAt": "2026-11-10T08:18:37.814Z",
-          "capturedAt": "2026-11-10T08:46:48.762Z",
-          "price": 74452.87,
-          "realizedPct": 0.64
-        },
-        {
-          "key": "W1",
-          "minutes": 10080,
-          "dueAt": "2026-11-16T08:18:37.814Z",
-          "capturedAt": "2026-11-16T08:19:08.006Z",
-          "price": 64541.26,
-          "realizedPct": -12.758
-        },
-        {
-          "key": "MN1",
-          "minutes": 43200,
-          "dueAt": "2026-12-09T08:18:37.814Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
-        }
-      ],
-      "reaction": {
-        "state": "OBSERVING",
-        "mfePct": 0.987,
-        "maePct": -12.758
-      }
-    },
-    {
-      "key": "news:forex:Federal Reserve: December rate hike view reinforced – Commerzbank",
-      "tabId": "forex",
-      "kind": "news",
-      "title": "Federal Reserve: December rate hike view reinforced – Commerzbank",
-      "url": "https://www.fxstreet.com/news/federal-reserve-december-rate-hike-view-reinforced-commerzbank-202611090801",
-      "impactScore": -0.08,
-      "priceSource": "yahoo:EURUSD=X",
-      "priceSymbol": "EURUSD=X",
-      "priceAtDetect": 1.1182,
-      "createdAt": "2026-11-09T08:18:37.814Z",
-      "checkpoints": [
-        {
-          "key": "M1",
-          "minutes": 1,
-          "dueAt": "2026-11-09T08:19:37.814Z",
-          "capturedAt": "2026-11-09T08:27:03.484Z",
-          "price": 1.1187,
-          "realizedPct": 0.045
-        },
-        {
-          "key": "M5",
-          "minutes": 5,
-          "dueAt": "2026-11-09T08:23:37.814Z",
-          "capturedAt": "2026-11-09T08:27:03.484Z",
-          "price": 1.1187,
-          "realizedPct": 0.045
-        },
-        {
-          "key": "M15",
-          "minutes": 15,
-          "dueAt": "2026-11-09T08:33:37.814Z",
-          "capturedAt": "2026-11-09T08:57:04.471Z",
-          "price": 1.1189,
-          "realizedPct": 0.063
-        },
-        {
-          "key": "M30",
-          "minutes": 30,
-          "dueAt": "2026-11-09T08:48:37.814Z",
-          "capturedAt": "2026-11-09T08:57:04.471Z",
-          "price": 1.1189,
-          "realizedPct": 0.063
-        },
-        {
-          "key": "H1",
-          "minutes": 60,
-          "dueAt": "2026-11-09T09:18:37.814Z",
-          "capturedAt": "2026-11-09T09:46:37.197Z",
-          "price": 1.1192,
-          "realizedPct": 0.089
-        },
-        {
-          "key": "H4",
-          "minutes": 240,
-          "dueAt": "2026-11-09T12:18:37.814Z",
-          "capturedAt": "2026-11-09T12:46:36.540Z",
-          "price": 1.1191,
-          "realizedPct": 0.08
-        },
-        {
-          "key": "D1",
-          "minutes": 1440,
-          "dueAt": "2026-11-10T08:18:37.814Z",
-          "capturedAt": "2026-11-10T08:46:48.762Z",
-          "price": 1.1249,
-          "realizedPct": 0.599
-        },
-        {
-          "key": "W1",
-          "minutes": 10080,
-          "dueAt": "2026-11-16T08:18:37.814Z",
-          "capturedAt": "2026-11-16T08:19:08.006Z",
-          "price": 1.1017,
-          "realizedPct": -1.476
-        },
-        {
-          "key": "MN1",
-          "minutes": 43200,
-          "dueAt": "2026-12-09T08:18:37.814Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
-        }
-      ],
-      "reaction": {
-        "state": "OBSERVING",
-        "mfePct": 0.599,
-        "maePct": -1.476
-      }
-    },
-    {
-      "key": "news:gold:Gold rebounds as weaker dollar offsets bets on December Fed rate hike",
-      "tabId": "gold",
-      "kind": "news",
-      "title": "Gold rebounds as weaker dollar offsets bets on December Fed rate hike",
-      "url": "https://www.investing.com/news/commodities-news/gold-rebounds-above-4100-as-traders-await-us-inflation-data-after-jobs-beat-5010397",
-      "impactScore": -0.15,
-      "priceSource": "yahoo:GC=F",
-      "priceSymbol": "GC=F",
-      "priceAtDetect": 4105,
-      "createdAt": "2026-11-09T09:46:37.198Z",
-      "checkpoints": [
-        {
-          "key": "M1",
-          "minutes": 1,
-          "dueAt": "2026-11-09T09:47:37.198Z",
-          "capturedAt": "2026-11-09T10:16:37.330Z",
-          "price": 4106.9,
-          "realizedPct": 0.046
-        },
-        {
-          "key": "M5",
-          "minutes": 5,
-          "dueAt": "2026-11-09T09:51:37.198Z",
-          "capturedAt": "2026-11-09T10:16:37.331Z",
-          "price": 4106.9,
-          "realizedPct": 0.046
-        },
-        {
-          "key": "M15",
-          "minutes": 15,
-          "dueAt": "2026-11-09T10:01:37.198Z",
-          "capturedAt": "2026-11-09T10:16:37.331Z",
-          "price": 4106.9,
-          "realizedPct": 0.046
-        },
-        {
-          "key": "M30",
-          "minutes": 30,
-          "dueAt": "2026-11-09T10:16:37.198Z",
-          "capturedAt": "2026-11-09T10:16:37.331Z",
-          "price": 4106.9,
-          "realizedPct": 0.046
-        },
-        {
-          "key": "H1",
-          "minutes": 60,
-          "dueAt": "2026-11-09T10:46:37.198Z",
-          "capturedAt": "2026-11-09T10:46:38.556Z",
-          "price": 4106.6,
-          "realizedPct": 0.039
-        },
-        {
-          "key": "H4",
-          "minutes": 240,
-          "dueAt": "2026-11-09T13:46:37.198Z",
-          "capturedAt": "2026-11-09T13:46:38.209Z",
-          "price": 4134.1,
-          "realizedPct": 0.709
-        },
-        {
-          "key": "D1",
-          "minutes": 1440,
-          "dueAt": "2026-11-10T09:46:37.198Z",
-          "capturedAt": "2026-11-10T09:46:49.995Z",
-          "price": 4095,
-          "realizedPct": -0.244
-        },
-        {
-          "key": "W1",
-          "minutes": 10080,
-          "dueAt": "2026-11-16T09:46:37.198Z",
-          "capturedAt": "2026-11-16T09:49:09.579Z",
-          "price": 3860.3,
-          "realizedPct": -5.961
-        },
-        {
-          "key": "MN1",
-          "minutes": 43200,
-          "dueAt": "2026-12-09T09:46:37.198Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
-        }
-      ],
-      "reaction": {
-        "state": "OBSERVING",
-        "mfePct": 0.709,
-        "maePct": -5.961
-      }
-    },
-    {
-      "key": "news:crypto:Gold rebounds as weaker dollar offsets bets on December Fed rate hike",
-      "tabId": "crypto",
-      "kind": "news",
-      "title": "Gold rebounds as weaker dollar offsets bets on December Fed rate hike",
-      "url": "https://www.investing.com/news/commodities-news/gold-rebounds-above-4100-as-traders-await-us-inflation-data-after-jobs-beat-5010397",
-      "impactScore": -0.14,
-      "priceSource": "coinbase:BTC-USD",
-      "priceSymbol": "BTC-USD",
-      "priceAtDetect": 74170.16,
-      "createdAt": "2026-11-09T09:46:37.199Z",
-      "checkpoints": [
-        {
-          "key": "M1",
-          "minutes": 1,
-          "dueAt": "2026-11-09T09:47:37.199Z",
-          "capturedAt": "2026-11-09T10:16:37.331Z",
-          "price": 74047.06,
-          "realizedPct": -0.166
-        },
-        {
-          "key": "M5",
-          "minutes": 5,
-          "dueAt": "2026-11-09T09:51:37.199Z",
-          "capturedAt": "2026-11-09T10:16:37.331Z",
-          "price": 74047.06,
-          "realizedPct": -0.166
-        },
-        {
-          "key": "M15",
-          "minutes": 15,
-          "dueAt": "2026-11-09T10:01:37.199Z",
-          "capturedAt": "2026-11-09T10:16:37.331Z",
-          "price": 74047.06,
-          "realizedPct": -0.166
-        },
-        {
-          "key": "M30",
-          "minutes": 30,
-          "dueAt": "2026-11-09T10:16:37.199Z",
-          "capturedAt": "2026-11-09T10:16:37.331Z",
-          "price": 74047.06,
-          "realizedPct": -0.166
-        },
-        {
-          "key": "H1",
-          "minutes": 60,
-          "dueAt": "2026-11-09T10:46:37.199Z",
-          "capturedAt": "2026-11-09T10:46:38.556Z",
-          "price": 74066,
-          "realizedPct": -0.14
-        },
-        {
-          "key": "H4",
-          "minutes": 240,
-          "dueAt": "2026-11-09T13:46:37.199Z",
-          "capturedAt": "2026-11-09T13:46:38.209Z",
-          "price": 74597.95,
-          "realizedPct": 0.577
-        },
-        {
-          "key": "D1",
-          "minutes": 1440,
-          "dueAt": "2026-11-10T09:46:37.199Z",
-          "capturedAt": "2026-11-10T09:46:49.995Z",
-          "price": 74405.45,
-          "realizedPct": 0.317
-        },
-        {
-          "key": "W1",
-          "minutes": 10080,
-          "dueAt": "2026-11-16T09:46:37.199Z",
-          "capturedAt": "2026-11-16T09:49:09.579Z",
-          "price": 64301.47,
-          "realizedPct": -13.305
-        },
-        {
-          "key": "MN1",
-          "minutes": 43200,
-          "dueAt": "2026-12-09T09:46:37.199Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
-        }
-      ],
-      "reaction": {
-        "state": "OBSERVING",
-        "mfePct": 0.577,
-        "maePct": -13.305
-      }
-    },
-    {
-      "key": "news:forex:Gold rebounds as weaker dollar offsets bets on December Fed rate hike",
-      "tabId": "forex",
-      "kind": "news",
-      "title": "Gold rebounds as weaker dollar offsets bets on December Fed rate hike",
-      "url": "https://www.investing.com/news/commodities-news/gold-rebounds-above-4100-as-traders-await-us-inflation-data-after-jobs-beat-5010397",
-      "impactScore": -0.08,
-      "priceSource": "yahoo:EURUSD=X",
-      "priceSymbol": "EURUSD=X",
-      "priceAtDetect": 1.1192,
-      "createdAt": "2026-11-09T09:46:37.199Z",
-      "checkpoints": [
-        {
-          "key": "M1",
-          "minutes": 1,
-          "dueAt": "2026-11-09T09:47:37.199Z",
-          "capturedAt": "2026-11-09T10:16:37.331Z",
-          "price": 1.1198,
-          "realizedPct": 0.054
-        },
-        {
-          "key": "M5",
-          "minutes": 5,
-          "dueAt": "2026-11-09T09:51:37.199Z",
-          "capturedAt": "2026-11-09T10:16:37.331Z",
-          "price": 1.1198,
-          "realizedPct": 0.054
-        },
-        {
-          "key": "M15",
-          "minutes": 15,
-          "dueAt": "2026-11-09T10:01:37.199Z",
-          "capturedAt": "2026-11-09T10:16:37.331Z",
-          "price": 1.1198,
-          "realizedPct": 0.054
-        },
-        {
-          "key": "M30",
-          "minutes": 30,
-          "dueAt": "2026-11-09T10:16:37.199Z",
-          "capturedAt": "2026-11-09T10:16:37.331Z",
-          "price": 1.1198,
-          "realizedPct": 0.054
-        },
-        {
-          "key": "H1",
-          "minutes": 60,
-          "dueAt": "2026-11-09T10:46:37.199Z",
-          "capturedAt": "2026-11-09T10:46:38.556Z",
-          "price": 1.1197,
-          "realizedPct": 0.045
-        },
-        {
-          "key": "H4",
-          "minutes": 240,
-          "dueAt": "2026-11-09T13:46:37.199Z",
-          "capturedAt": "2026-11-09T13:46:38.209Z",
-          "price": 1.1194,
-          "realizedPct": 0.018
-        },
-        {
-          "key": "D1",
-          "minutes": 1440,
-          "dueAt": "2026-11-10T09:46:37.199Z",
-          "capturedAt": "2026-11-10T09:46:49.995Z",
-          "price": 1.123,
-          "realizedPct": 0.34
-        },
-        {
-          "key": "W1",
-          "minutes": 10080,
-          "dueAt": "2026-11-16T09:46:37.199Z",
-          "capturedAt": "2026-11-16T09:49:09.579Z",
-          "price": 1.1011,
-          "realizedPct": -1.617
-        },
-        {
-          "key": "MN1",
-          "minutes": 43200,
-          "dueAt": "2026-12-09T09:46:37.199Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
-        }
-      ],
-      "reaction": {
-        "state": "OBSERVING",
-        "mfePct": 0.34,
-        "maePct": -1.617
-      }
-    },
-    {
       "key": "news:gold:US Dollar: Correction risk as rates ease – ING",
       "tabId": "gold",
       "kind": "news",
@@ -9504,25 +8230,25 @@
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-09T05:13:32.421Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T11:14:44.774Z",
+          "price": 3804,
+          "realizedPct": -0.116
         },
         {
           "key": "H1",
           "minutes": 60,
           "dueAt": "2026-12-09T05:43:32.421Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T11:14:44.774Z",
+          "price": 3804,
+          "realizedPct": -0.116
         },
         {
           "key": "H4",
           "minutes": 240,
           "dueAt": "2026-12-09T08:43:32.421Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T11:14:44.774Z",
+          "price": 3804,
+          "realizedPct": -0.116
         },
         {
           "key": "D1",
@@ -9552,7 +8278,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": -0.05,
-        "maePct": -0.05
+        "maePct": -0.116
       }
     },
     {
@@ -9595,25 +8321,25 @@
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-09T05:13:32.421Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T11:14:44.774Z",
+          "price": 48512.77,
+          "realizedPct": 2.26
         },
         {
           "key": "H1",
           "minutes": 60,
           "dueAt": "2026-12-09T05:43:32.421Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T11:14:44.774Z",
+          "price": 48512.77,
+          "realizedPct": 2.26
         },
         {
           "key": "H4",
           "minutes": 240,
           "dueAt": "2026-12-09T08:43:32.421Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T11:14:44.774Z",
+          "price": 48512.77,
+          "realizedPct": 2.26
         },
         {
           "key": "D1",
@@ -9642,7 +8368,7 @@
       ],
       "reaction": {
         "state": "OBSERVING",
-        "mfePct": 0.162,
+        "mfePct": 2.26,
         "maePct": 0.162
       }
     },
@@ -9686,25 +8412,25 @@
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-09T05:13:32.421Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T11:14:44.774Z",
+          "price": 1.0866,
+          "realizedPct": -0.018
         },
         {
           "key": "H1",
           "minutes": 60,
           "dueAt": "2026-12-09T05:43:32.421Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T11:14:44.774Z",
+          "price": 1.0866,
+          "realizedPct": -0.018
         },
         {
           "key": "H4",
           "minutes": 240,
           "dueAt": "2026-12-09T08:43:32.421Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-09T11:14:44.774Z",
+          "price": 1.0866,
+          "realizedPct": -0.018
         },
         {
           "key": "D1",
@@ -9734,11 +8460,1299 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": -0.009,
-        "maePct": -0.009
+        "maePct": -0.018
       }
     }
   ],
   "results": [
+    {
+      "key": "news:forex:Gold rebounds as weaker dollar offsets bets on December Fed rate hike",
+      "tabId": "forex",
+      "kind": "news",
+      "title": "Gold rebounds as weaker dollar offsets bets on December Fed rate hike",
+      "url": "https://www.investing.com/news/commodities-news/gold-rebounds-above-4100-as-traders-await-us-inflation-data-after-jobs-beat-5010397",
+      "impactScore": -0.08,
+      "priceSource": "yahoo:EURUSD=X",
+      "priceSymbol": "EURUSD=X",
+      "priceAtDetect": 1.1192,
+      "createdAt": "2026-11-09T09:46:37.199Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-11-09T09:47:37.199Z",
+          "capturedAt": "2026-11-09T10:16:37.331Z",
+          "price": 1.1198,
+          "realizedPct": 0.054
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-11-09T09:51:37.199Z",
+          "capturedAt": "2026-11-09T10:16:37.331Z",
+          "price": 1.1198,
+          "realizedPct": 0.054
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-11-09T10:01:37.199Z",
+          "capturedAt": "2026-11-09T10:16:37.331Z",
+          "price": 1.1198,
+          "realizedPct": 0.054
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-11-09T10:16:37.199Z",
+          "capturedAt": "2026-11-09T10:16:37.331Z",
+          "price": 1.1198,
+          "realizedPct": 0.054
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-11-09T10:46:37.199Z",
+          "capturedAt": "2026-11-09T10:46:38.556Z",
+          "price": 1.1197,
+          "realizedPct": 0.045
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-11-09T13:46:37.199Z",
+          "capturedAt": "2026-11-09T13:46:38.209Z",
+          "price": 1.1194,
+          "realizedPct": 0.018
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-11-10T09:46:37.199Z",
+          "capturedAt": "2026-11-10T09:46:49.995Z",
+          "price": 1.123,
+          "realizedPct": 0.34
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-11-16T09:46:37.199Z",
+          "capturedAt": "2026-11-16T09:49:09.579Z",
+          "price": 1.1011,
+          "realizedPct": -1.617
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2026-12-09T09:46:37.199Z",
+          "capturedAt": "2026-12-09T11:14:44.774Z",
+          "price": 1.0866,
+          "realizedPct": -2.913
+        }
+      ],
+      "reaction": {
+        "state": "COMPLETE",
+        "mfePct": 0.34,
+        "maePct": -2.913
+      },
+      "completedAt": "2026-12-09T11:14:44.774Z"
+    },
+    {
+      "key": "news:crypto:Gold rebounds as weaker dollar offsets bets on December Fed rate hike",
+      "tabId": "crypto",
+      "kind": "news",
+      "title": "Gold rebounds as weaker dollar offsets bets on December Fed rate hike",
+      "url": "https://www.investing.com/news/commodities-news/gold-rebounds-above-4100-as-traders-await-us-inflation-data-after-jobs-beat-5010397",
+      "impactScore": -0.14,
+      "priceSource": "coinbase:BTC-USD",
+      "priceSymbol": "BTC-USD",
+      "priceAtDetect": 74170.16,
+      "createdAt": "2026-11-09T09:46:37.199Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-11-09T09:47:37.199Z",
+          "capturedAt": "2026-11-09T10:16:37.331Z",
+          "price": 74047.06,
+          "realizedPct": -0.166
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-11-09T09:51:37.199Z",
+          "capturedAt": "2026-11-09T10:16:37.331Z",
+          "price": 74047.06,
+          "realizedPct": -0.166
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-11-09T10:01:37.199Z",
+          "capturedAt": "2026-11-09T10:16:37.331Z",
+          "price": 74047.06,
+          "realizedPct": -0.166
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-11-09T10:16:37.199Z",
+          "capturedAt": "2026-11-09T10:16:37.331Z",
+          "price": 74047.06,
+          "realizedPct": -0.166
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-11-09T10:46:37.199Z",
+          "capturedAt": "2026-11-09T10:46:38.556Z",
+          "price": 74066,
+          "realizedPct": -0.14
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-11-09T13:46:37.199Z",
+          "capturedAt": "2026-11-09T13:46:38.209Z",
+          "price": 74597.95,
+          "realizedPct": 0.577
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-11-10T09:46:37.199Z",
+          "capturedAt": "2026-11-10T09:46:49.995Z",
+          "price": 74405.45,
+          "realizedPct": 0.317
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-11-16T09:46:37.199Z",
+          "capturedAt": "2026-11-16T09:49:09.579Z",
+          "price": 64301.47,
+          "realizedPct": -13.305
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2026-12-09T09:46:37.199Z",
+          "capturedAt": "2026-12-09T11:14:44.774Z",
+          "price": 48512.77,
+          "realizedPct": -34.593
+        }
+      ],
+      "reaction": {
+        "state": "COMPLETE",
+        "mfePct": 0.577,
+        "maePct": -34.593
+      },
+      "completedAt": "2026-12-09T11:14:44.774Z"
+    },
+    {
+      "key": "news:gold:Gold rebounds as weaker dollar offsets bets on December Fed rate hike",
+      "tabId": "gold",
+      "kind": "news",
+      "title": "Gold rebounds as weaker dollar offsets bets on December Fed rate hike",
+      "url": "https://www.investing.com/news/commodities-news/gold-rebounds-above-4100-as-traders-await-us-inflation-data-after-jobs-beat-5010397",
+      "impactScore": -0.15,
+      "priceSource": "yahoo:GC=F",
+      "priceSymbol": "GC=F",
+      "priceAtDetect": 4105,
+      "createdAt": "2026-11-09T09:46:37.198Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-11-09T09:47:37.198Z",
+          "capturedAt": "2026-11-09T10:16:37.330Z",
+          "price": 4106.9,
+          "realizedPct": 0.046
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-11-09T09:51:37.198Z",
+          "capturedAt": "2026-11-09T10:16:37.331Z",
+          "price": 4106.9,
+          "realizedPct": 0.046
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-11-09T10:01:37.198Z",
+          "capturedAt": "2026-11-09T10:16:37.331Z",
+          "price": 4106.9,
+          "realizedPct": 0.046
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-11-09T10:16:37.198Z",
+          "capturedAt": "2026-11-09T10:16:37.331Z",
+          "price": 4106.9,
+          "realizedPct": 0.046
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-11-09T10:46:37.198Z",
+          "capturedAt": "2026-11-09T10:46:38.556Z",
+          "price": 4106.6,
+          "realizedPct": 0.039
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-11-09T13:46:37.198Z",
+          "capturedAt": "2026-11-09T13:46:38.209Z",
+          "price": 4134.1,
+          "realizedPct": 0.709
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-11-10T09:46:37.198Z",
+          "capturedAt": "2026-11-10T09:46:49.995Z",
+          "price": 4095,
+          "realizedPct": -0.244
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-11-16T09:46:37.198Z",
+          "capturedAt": "2026-11-16T09:49:09.579Z",
+          "price": 3860.3,
+          "realizedPct": -5.961
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2026-12-09T09:46:37.198Z",
+          "capturedAt": "2026-12-09T11:14:44.774Z",
+          "price": 3804,
+          "realizedPct": -7.333
+        }
+      ],
+      "reaction": {
+        "state": "COMPLETE",
+        "mfePct": 0.709,
+        "maePct": -7.333
+      },
+      "completedAt": "2026-12-09T11:14:44.774Z"
+    },
+    {
+      "key": "news:forex:Federal Reserve: December rate hike view reinforced – Commerzbank",
+      "tabId": "forex",
+      "kind": "news",
+      "title": "Federal Reserve: December rate hike view reinforced – Commerzbank",
+      "url": "https://www.fxstreet.com/news/federal-reserve-december-rate-hike-view-reinforced-commerzbank-202611090801",
+      "impactScore": -0.08,
+      "priceSource": "yahoo:EURUSD=X",
+      "priceSymbol": "EURUSD=X",
+      "priceAtDetect": 1.1182,
+      "createdAt": "2026-11-09T08:18:37.814Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-11-09T08:19:37.814Z",
+          "capturedAt": "2026-11-09T08:27:03.484Z",
+          "price": 1.1187,
+          "realizedPct": 0.045
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-11-09T08:23:37.814Z",
+          "capturedAt": "2026-11-09T08:27:03.484Z",
+          "price": 1.1187,
+          "realizedPct": 0.045
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-11-09T08:33:37.814Z",
+          "capturedAt": "2026-11-09T08:57:04.471Z",
+          "price": 1.1189,
+          "realizedPct": 0.063
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-11-09T08:48:37.814Z",
+          "capturedAt": "2026-11-09T08:57:04.471Z",
+          "price": 1.1189,
+          "realizedPct": 0.063
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-11-09T09:18:37.814Z",
+          "capturedAt": "2026-11-09T09:46:37.197Z",
+          "price": 1.1192,
+          "realizedPct": 0.089
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-11-09T12:18:37.814Z",
+          "capturedAt": "2026-11-09T12:46:36.540Z",
+          "price": 1.1191,
+          "realizedPct": 0.08
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-11-10T08:18:37.814Z",
+          "capturedAt": "2026-11-10T08:46:48.762Z",
+          "price": 1.1249,
+          "realizedPct": 0.599
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-11-16T08:18:37.814Z",
+          "capturedAt": "2026-11-16T08:19:08.006Z",
+          "price": 1.1017,
+          "realizedPct": -1.476
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2026-12-09T08:18:37.814Z",
+          "capturedAt": "2026-12-09T11:14:44.774Z",
+          "price": 1.0866,
+          "realizedPct": -2.826
+        }
+      ],
+      "reaction": {
+        "state": "COMPLETE",
+        "mfePct": 0.599,
+        "maePct": -2.826
+      },
+      "completedAt": "2026-12-09T11:14:44.774Z"
+    },
+    {
+      "key": "news:crypto:Federal Reserve: December rate hike view reinforced – Commerzbank",
+      "tabId": "crypto",
+      "kind": "news",
+      "title": "Federal Reserve: December rate hike view reinforced – Commerzbank",
+      "url": "https://www.fxstreet.com/news/federal-reserve-december-rate-hike-view-reinforced-commerzbank-202611090801",
+      "impactScore": -0.08,
+      "priceSource": "coinbase:BTC-USD",
+      "priceSymbol": "BTC-USD",
+      "priceAtDetect": 73979.75,
+      "createdAt": "2026-11-09T08:18:37.814Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-11-09T08:19:37.814Z",
+          "capturedAt": "2026-11-09T08:27:03.484Z",
+          "price": 74122.09,
+          "realizedPct": 0.192
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-11-09T08:23:37.814Z",
+          "capturedAt": "2026-11-09T08:27:03.484Z",
+          "price": 74122.09,
+          "realizedPct": 0.192
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-11-09T08:33:37.814Z",
+          "capturedAt": "2026-11-09T08:57:04.470Z",
+          "price": 74455.15,
+          "realizedPct": 0.643
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-11-09T08:48:37.814Z",
+          "capturedAt": "2026-11-09T08:57:04.470Z",
+          "price": 74455.15,
+          "realizedPct": 0.643
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-11-09T09:18:37.814Z",
+          "capturedAt": "2026-11-09T09:46:37.197Z",
+          "price": 74170.16,
+          "realizedPct": 0.257
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-11-09T12:18:37.814Z",
+          "capturedAt": "2026-11-09T12:46:36.540Z",
+          "price": 74710.19,
+          "realizedPct": 0.987
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-11-10T08:18:37.814Z",
+          "capturedAt": "2026-11-10T08:46:48.762Z",
+          "price": 74452.87,
+          "realizedPct": 0.64
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-11-16T08:18:37.814Z",
+          "capturedAt": "2026-11-16T08:19:08.006Z",
+          "price": 64541.26,
+          "realizedPct": -12.758
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2026-12-09T08:18:37.814Z",
+          "capturedAt": "2026-12-09T11:14:44.774Z",
+          "price": 48512.77,
+          "realizedPct": -34.424
+        }
+      ],
+      "reaction": {
+        "state": "COMPLETE",
+        "mfePct": 0.987,
+        "maePct": -34.424
+      },
+      "completedAt": "2026-12-09T11:14:44.774Z"
+    },
+    {
+      "key": "news:gold:Federal Reserve: December rate hike view reinforced – Commerzbank",
+      "tabId": "gold",
+      "kind": "news",
+      "title": "Federal Reserve: December rate hike view reinforced – Commerzbank",
+      "url": "https://www.fxstreet.com/news/federal-reserve-december-rate-hike-view-reinforced-commerzbank-202611090801",
+      "impactScore": -0.08,
+      "priceSource": "yahoo:GC=F",
+      "priceSymbol": "GC=F",
+      "priceAtDetect": 4100.4,
+      "createdAt": "2026-11-09T08:18:37.814Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-11-09T08:19:37.814Z",
+          "capturedAt": "2026-11-09T08:27:03.484Z",
+          "price": 4098.6,
+          "realizedPct": -0.044
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-11-09T08:23:37.814Z",
+          "capturedAt": "2026-11-09T08:27:03.484Z",
+          "price": 4098.6,
+          "realizedPct": -0.044
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-11-09T08:33:37.814Z",
+          "capturedAt": "2026-11-09T08:57:04.470Z",
+          "price": 4107.2,
+          "realizedPct": 0.166
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-11-09T08:48:37.814Z",
+          "capturedAt": "2026-11-09T08:57:04.470Z",
+          "price": 4107.2,
+          "realizedPct": 0.166
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-11-09T09:18:37.814Z",
+          "capturedAt": "2026-11-09T09:46:37.197Z",
+          "price": 4105,
+          "realizedPct": 0.112
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-11-09T12:18:37.814Z",
+          "capturedAt": "2026-11-09T12:46:36.540Z",
+          "price": 4124.7,
+          "realizedPct": 0.593
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-11-10T08:18:37.814Z",
+          "capturedAt": "2026-11-10T08:46:48.762Z",
+          "price": 4126.3,
+          "realizedPct": 0.632
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-11-16T08:18:37.814Z",
+          "capturedAt": "2026-11-16T08:19:08.006Z",
+          "price": 3860.5,
+          "realizedPct": -5.851
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2026-12-09T08:18:37.814Z",
+          "capturedAt": "2026-12-09T11:14:44.774Z",
+          "price": 3804,
+          "realizedPct": -7.229
+        }
+      ],
+      "reaction": {
+        "state": "COMPLETE",
+        "mfePct": 0.632,
+        "maePct": -7.229
+      },
+      "completedAt": "2026-12-09T11:14:44.774Z"
+    },
+    {
+      "key": "news:forex:GBP/USD Price Forecast: Holds firm above 1.3350, but remains capped below key moving average",
+      "tabId": "forex",
+      "kind": "news",
+      "title": "GBP/USD Price Forecast: Holds firm above 1.3350, but remains capped below key moving average",
+      "url": "https://www.fxstreet.com/news/gbp-usd-price-forecast-holds-firm-above-13350-but-remains-capped-below-key-moving-average-202611090653",
+      "impactScore": -0.15,
+      "priceSource": "yahoo:EURUSD=X",
+      "priceSymbol": "EURUSD=X",
+      "priceAtDetect": 1.1169,
+      "createdAt": "2026-11-09T07:14:06.416Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-11-09T07:15:06.416Z",
+          "capturedAt": "2026-11-09T07:18:33.416Z",
+          "price": 1.1169,
+          "realizedPct": 0
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-11-09T07:19:06.416Z",
+          "capturedAt": "2026-11-09T07:48:35.620Z",
+          "price": 1.1172,
+          "realizedPct": 0.027
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-11-09T07:29:06.416Z",
+          "capturedAt": "2026-11-09T07:48:35.620Z",
+          "price": 1.1172,
+          "realizedPct": 0.027
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-11-09T07:44:06.416Z",
+          "capturedAt": "2026-11-09T07:48:35.620Z",
+          "price": 1.1172,
+          "realizedPct": 0.027
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-11-09T08:14:06.416Z",
+          "capturedAt": "2026-11-09T08:18:37.813Z",
+          "price": 1.1182,
+          "realizedPct": 0.116
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-11-09T11:14:06.416Z",
+          "capturedAt": "2026-11-09T11:16:39.598Z",
+          "price": 1.1197,
+          "realizedPct": 0.251
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-11-10T07:14:06.416Z",
+          "capturedAt": "2026-11-10T07:16:47.655Z",
+          "price": 1.1235,
+          "realizedPct": 0.591
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-11-16T07:14:06.416Z",
+          "capturedAt": "2026-11-16T07:19:07.053Z",
+          "price": 1.1022,
+          "realizedPct": -1.316
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2026-12-09T07:14:06.416Z",
+          "capturedAt": "2026-12-09T11:14:44.773Z",
+          "price": 1.0866,
+          "realizedPct": -2.713
+        }
+      ],
+      "reaction": {
+        "state": "COMPLETE",
+        "mfePct": 0.591,
+        "maePct": -2.713
+      },
+      "completedAt": "2026-12-09T11:14:44.773Z"
+    },
+    {
+      "key": "news:crypto:GBP/USD Price Forecast: Holds firm above 1.3350, but remains capped below key moving average",
+      "tabId": "crypto",
+      "kind": "news",
+      "title": "GBP/USD Price Forecast: Holds firm above 1.3350, but remains capped below key moving average",
+      "url": "https://www.fxstreet.com/news/gbp-usd-price-forecast-holds-firm-above-13350-but-remains-capped-below-key-moving-average-202611090653",
+      "impactScore": -0.14,
+      "priceSource": "coinbase:BTC-USD",
+      "priceSymbol": "BTC-USD",
+      "priceAtDetect": 73900,
+      "createdAt": "2026-11-09T07:14:06.416Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-11-09T07:15:06.416Z",
+          "capturedAt": "2026-11-09T07:18:33.416Z",
+          "price": 73916.24,
+          "realizedPct": 0.022
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-11-09T07:19:06.416Z",
+          "capturedAt": "2026-11-09T07:48:35.620Z",
+          "price": 73820.78,
+          "realizedPct": -0.107
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-11-09T07:29:06.416Z",
+          "capturedAt": "2026-11-09T07:48:35.620Z",
+          "price": 73820.78,
+          "realizedPct": -0.107
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-11-09T07:44:06.416Z",
+          "capturedAt": "2026-11-09T07:48:35.620Z",
+          "price": 73820.78,
+          "realizedPct": -0.107
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-11-09T08:14:06.416Z",
+          "capturedAt": "2026-11-09T08:18:37.813Z",
+          "price": 73979.75,
+          "realizedPct": 0.108
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-11-09T11:14:06.416Z",
+          "capturedAt": "2026-11-09T11:16:39.598Z",
+          "price": 74036.24,
+          "realizedPct": 0.184
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-11-10T07:14:06.416Z",
+          "capturedAt": "2026-11-10T07:16:47.655Z",
+          "price": 74626.89,
+          "realizedPct": 0.984
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-11-16T07:14:06.416Z",
+          "capturedAt": "2026-11-16T07:19:07.053Z",
+          "price": 64367.69,
+          "realizedPct": -12.899
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2026-12-09T07:14:06.416Z",
+          "capturedAt": "2026-12-09T11:14:44.773Z",
+          "price": 48512.77,
+          "realizedPct": -34.353
+        }
+      ],
+      "reaction": {
+        "state": "COMPLETE",
+        "mfePct": 0.984,
+        "maePct": -34.353
+      },
+      "completedAt": "2026-12-09T11:14:44.773Z"
+    },
+    {
+      "key": "news:gold:GBP/USD Price Forecast: Holds firm above 1.3350, but remains capped below key moving average",
+      "tabId": "gold",
+      "kind": "news",
+      "title": "GBP/USD Price Forecast: Holds firm above 1.3350, but remains capped below key moving average",
+      "url": "https://www.fxstreet.com/news/gbp-usd-price-forecast-holds-firm-above-13350-but-remains-capped-below-key-moving-average-202611090653",
+      "impactScore": -0.12,
+      "priceSource": "yahoo:GC=F",
+      "priceSymbol": "GC=F",
+      "priceAtDetect": 4116,
+      "createdAt": "2026-11-09T07:14:06.416Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-11-09T07:15:06.416Z",
+          "capturedAt": "2026-11-09T07:18:33.416Z",
+          "price": 4114.4,
+          "realizedPct": -0.039
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-11-09T07:19:06.416Z",
+          "capturedAt": "2026-11-09T07:48:35.620Z",
+          "price": 4102.5,
+          "realizedPct": -0.328
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-11-09T07:29:06.416Z",
+          "capturedAt": "2026-11-09T07:48:35.620Z",
+          "price": 4102.5,
+          "realizedPct": -0.328
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-11-09T07:44:06.416Z",
+          "capturedAt": "2026-11-09T07:48:35.620Z",
+          "price": 4102.5,
+          "realizedPct": -0.328
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-11-09T08:14:06.416Z",
+          "capturedAt": "2026-11-09T08:18:37.813Z",
+          "price": 4100.4,
+          "realizedPct": -0.379
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-11-09T11:14:06.416Z",
+          "capturedAt": "2026-11-09T11:16:39.598Z",
+          "price": 4108.4,
+          "realizedPct": -0.185
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-11-10T07:14:06.416Z",
+          "capturedAt": "2026-11-10T07:16:47.655Z",
+          "price": 4130.8,
+          "realizedPct": 0.36
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-11-16T07:14:06.416Z",
+          "capturedAt": "2026-11-16T07:19:07.053Z",
+          "price": 3856,
+          "realizedPct": -6.317
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2026-12-09T07:14:06.416Z",
+          "capturedAt": "2026-12-09T11:14:44.773Z",
+          "price": 3804,
+          "realizedPct": -7.58
+        }
+      ],
+      "reaction": {
+        "state": "COMPLETE",
+        "mfePct": 0.36,
+        "maePct": -7.58
+      },
+      "completedAt": "2026-12-09T11:14:44.773Z"
+    },
+    {
+      "key": "news:forex:Swiss Franc weakens as Fed hawkish outlook lifts USD/CHF",
+      "tabId": "forex",
+      "kind": "news",
+      "title": "Swiss Franc weakens as Fed hawkish outlook lifts USD/CHF",
+      "url": "https://www.fxstreet.com/news/swiss-franc-weakens-as-fed-hawkish-outlook-lifts-usd-chf-202611090519",
+      "impactScore": -0.26,
+      "priceSource": "yahoo:EURUSD=X",
+      "priceSymbol": "EURUSD=X",
+      "priceAtDetect": 1.1167,
+      "createdAt": "2026-11-09T06:14:07.352Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-11-09T06:15:07.352Z",
+          "capturedAt": "2026-11-09T06:44:06.103Z",
+          "price": 1.1168,
+          "realizedPct": 0.009
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-11-09T06:19:07.352Z",
+          "capturedAt": "2026-11-09T06:44:06.103Z",
+          "price": 1.1168,
+          "realizedPct": 0.009
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-11-09T06:29:07.352Z",
+          "capturedAt": "2026-11-09T06:44:06.103Z",
+          "price": 1.1168,
+          "realizedPct": 0.009
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-11-09T06:44:07.352Z",
+          "capturedAt": "2026-11-09T07:14:06.415Z",
+          "price": 1.1169,
+          "realizedPct": 0.018
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-11-09T07:14:07.352Z",
+          "capturedAt": "2026-11-09T07:18:33.416Z",
+          "price": 1.1169,
+          "realizedPct": 0.018
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-11-09T10:14:07.352Z",
+          "capturedAt": "2026-11-09T10:16:37.330Z",
+          "price": 1.1198,
+          "realizedPct": 0.278
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-11-10T06:14:07.352Z",
+          "capturedAt": "2026-11-10T06:16:46.266Z",
+          "price": 1.1232,
+          "realizedPct": 0.582
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-11-16T06:14:07.352Z",
+          "capturedAt": "2026-11-16T06:19:05.518Z",
+          "price": 1.1023,
+          "realizedPct": -1.29
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2026-12-09T06:14:07.352Z",
+          "capturedAt": "2026-12-09T11:14:44.773Z",
+          "price": 1.0866,
+          "realizedPct": -2.695
+        }
+      ],
+      "reaction": {
+        "state": "COMPLETE",
+        "mfePct": 0.582,
+        "maePct": -2.695
+      },
+      "completedAt": "2026-12-09T11:14:44.773Z"
+    },
+    {
+      "key": "news:crypto:Swiss Franc weakens as Fed hawkish outlook lifts USD/CHF",
+      "tabId": "crypto",
+      "kind": "news",
+      "title": "Swiss Franc weakens as Fed hawkish outlook lifts USD/CHF",
+      "url": "https://www.fxstreet.com/news/swiss-franc-weakens-as-fed-hawkish-outlook-lifts-usd-chf-202611090519",
+      "impactScore": -0.24,
+      "priceSource": "coinbase:BTC-USD",
+      "priceSymbol": "BTC-USD",
+      "priceAtDetect": 74499.37,
+      "createdAt": "2026-11-09T06:14:07.352Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-11-09T06:15:07.352Z",
+          "capturedAt": "2026-11-09T06:44:06.103Z",
+          "price": 74035.75,
+          "realizedPct": -0.622
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-11-09T06:19:07.352Z",
+          "capturedAt": "2026-11-09T06:44:06.103Z",
+          "price": 74035.75,
+          "realizedPct": -0.622
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-11-09T06:29:07.352Z",
+          "capturedAt": "2026-11-09T06:44:06.103Z",
+          "price": 74035.75,
+          "realizedPct": -0.622
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-11-09T06:44:07.352Z",
+          "capturedAt": "2026-11-09T07:14:06.415Z",
+          "price": 73900,
+          "realizedPct": -0.805
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-11-09T07:14:07.352Z",
+          "capturedAt": "2026-11-09T07:18:33.416Z",
+          "price": 73916.24,
+          "realizedPct": -0.783
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-11-09T10:14:07.352Z",
+          "capturedAt": "2026-11-09T10:16:37.330Z",
+          "price": 74047.06,
+          "realizedPct": -0.607
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-11-10T06:14:07.352Z",
+          "capturedAt": "2026-11-10T06:16:46.266Z",
+          "price": 74485.56,
+          "realizedPct": -0.019
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-11-16T06:14:07.352Z",
+          "capturedAt": "2026-11-16T06:19:05.518Z",
+          "price": 64334.06,
+          "realizedPct": -13.645
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2026-12-09T06:14:07.352Z",
+          "capturedAt": "2026-12-09T11:14:44.773Z",
+          "price": 48512.77,
+          "realizedPct": -34.882
+        }
+      ],
+      "reaction": {
+        "state": "COMPLETE",
+        "mfePct": -0.019,
+        "maePct": -34.882
+      },
+      "completedAt": "2026-12-09T11:14:44.773Z"
+    },
+    {
+      "key": "news:gold:Swiss Franc weakens as Fed hawkish outlook lifts USD/CHF",
+      "tabId": "gold",
+      "kind": "news",
+      "title": "Swiss Franc weakens as Fed hawkish outlook lifts USD/CHF",
+      "url": "https://www.fxstreet.com/news/swiss-franc-weakens-as-fed-hawkish-outlook-lifts-usd-chf-202611090519",
+      "impactScore": -0.21,
+      "priceSource": "yahoo:GC=F",
+      "priceSymbol": "GC=F",
+      "priceAtDetect": 4128.6,
+      "createdAt": "2026-11-09T06:14:07.352Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-11-09T06:15:07.352Z",
+          "capturedAt": "2026-11-09T06:44:06.103Z",
+          "price": 4119.3,
+          "realizedPct": -0.225
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-11-09T06:19:07.352Z",
+          "capturedAt": "2026-11-09T06:44:06.103Z",
+          "price": 4119.3,
+          "realizedPct": -0.225
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-11-09T06:29:07.352Z",
+          "capturedAt": "2026-11-09T06:44:06.103Z",
+          "price": 4119.3,
+          "realizedPct": -0.225
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-11-09T06:44:07.352Z",
+          "capturedAt": "2026-11-09T07:14:06.415Z",
+          "price": 4116,
+          "realizedPct": -0.305
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-11-09T07:14:07.352Z",
+          "capturedAt": "2026-11-09T07:18:33.416Z",
+          "price": 4114.4,
+          "realizedPct": -0.344
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-11-09T10:14:07.352Z",
+          "capturedAt": "2026-11-09T10:16:37.330Z",
+          "price": 4106.9,
+          "realizedPct": -0.526
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-11-10T06:14:07.352Z",
+          "capturedAt": "2026-11-10T06:16:46.266Z",
+          "price": 4130.5,
+          "realizedPct": 0.046
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-11-16T06:14:07.352Z",
+          "capturedAt": "2026-11-16T06:19:05.518Z",
+          "price": 3854.1,
+          "realizedPct": -6.649
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2026-12-09T06:14:07.352Z",
+          "capturedAt": "2026-12-09T11:14:44.773Z",
+          "price": 3804,
+          "realizedPct": -7.862
+        }
+      ],
+      "reaction": {
+        "state": "COMPLETE",
+        "mfePct": 0.046,
+        "maePct": -7.862
+      },
+      "completedAt": "2026-12-09T11:14:44.773Z"
+    },
+    {
+      "key": "news:forex:EUR/JPY Price Forecast: Holds gains above 176.50, but downside bias prevails below 100-day SMA",
+      "tabId": "forex",
+      "kind": "news",
+      "title": "EUR/JPY Price Forecast: Holds gains above 176.50, but downside bias prevails below 100-day SMA",
+      "url": "https://www.fxstreet.com/news/eur-jpy-price-forecast-holds-gains-above-17650-but-downside-bias-prevails-below-100-day-sma-202611090445",
+      "impactScore": -0.15,
+      "priceSource": "yahoo:EURUSD=X",
+      "priceSymbol": "EURUSD=X",
+      "priceAtDetect": 1.1163,
+      "createdAt": "2026-11-09T05:31:06.810Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-11-09T05:32:06.810Z",
+          "capturedAt": "2026-11-09T05:37:24.873Z",
+          "price": 1.1163,
+          "realizedPct": 0
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-11-09T05:36:06.810Z",
+          "capturedAt": "2026-11-09T05:37:24.873Z",
+          "price": 1.1163,
+          "realizedPct": 0
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-11-09T05:46:06.810Z",
+          "capturedAt": "2026-11-09T06:14:07.351Z",
+          "price": 1.1167,
+          "realizedPct": 0.036
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-11-09T06:01:06.810Z",
+          "capturedAt": "2026-11-09T06:14:07.351Z",
+          "price": 1.1167,
+          "realizedPct": 0.036
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-11-09T06:31:06.810Z",
+          "capturedAt": "2026-11-09T06:44:06.103Z",
+          "price": 1.1168,
+          "realizedPct": 0.045
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-11-09T09:31:06.810Z",
+          "capturedAt": "2026-11-09T09:46:37.197Z",
+          "price": 1.1192,
+          "realizedPct": 0.26
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-11-10T05:31:06.810Z",
+          "capturedAt": "2026-11-10T05:46:45.646Z",
+          "price": 1.1227,
+          "realizedPct": 0.573
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-11-16T05:31:06.810Z",
+          "capturedAt": "2026-11-16T05:49:05.325Z",
+          "price": 1.1025,
+          "realizedPct": -1.236
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2026-12-09T05:31:06.810Z",
+          "capturedAt": "2026-12-09T11:14:44.773Z",
+          "price": 1.0866,
+          "realizedPct": -2.661
+        }
+      ],
+      "reaction": {
+        "state": "COMPLETE",
+        "mfePct": 0.573,
+        "maePct": -2.661
+      },
+      "completedAt": "2026-12-09T11:14:44.773Z"
+    },
+    {
+      "key": "news:crypto:EUR/JPY Price Forecast: Holds gains above 176.50, but downside bias prevails below 100-day SMA",
+      "tabId": "crypto",
+      "kind": "news",
+      "title": "EUR/JPY Price Forecast: Holds gains above 176.50, but downside bias prevails below 100-day SMA",
+      "url": "https://www.fxstreet.com/news/eur-jpy-price-forecast-holds-gains-above-17650-but-downside-bias-prevails-below-100-day-sma-202611090445",
+      "impactScore": -0.08,
+      "priceSource": "coinbase:BTC-USD",
+      "priceSymbol": "BTC-USD",
+      "priceAtDetect": 74393.53,
+      "createdAt": "2026-11-09T05:31:06.810Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-11-09T05:32:06.810Z",
+          "capturedAt": "2026-11-09T05:37:24.873Z",
+          "price": 74235.57,
+          "realizedPct": -0.212
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-11-09T05:36:06.810Z",
+          "capturedAt": "2026-11-09T05:37:24.873Z",
+          "price": 74235.57,
+          "realizedPct": -0.212
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-11-09T05:46:06.810Z",
+          "capturedAt": "2026-11-09T06:14:07.351Z",
+          "price": 74499.37,
+          "realizedPct": 0.142
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-11-09T06:01:06.810Z",
+          "capturedAt": "2026-11-09T06:14:07.351Z",
+          "price": 74499.37,
+          "realizedPct": 0.142
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-11-09T06:31:06.810Z",
+          "capturedAt": "2026-11-09T06:44:06.103Z",
+          "price": 74035.75,
+          "realizedPct": -0.481
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-11-09T09:31:06.810Z",
+          "capturedAt": "2026-11-09T09:46:37.197Z",
+          "price": 74170.16,
+          "realizedPct": -0.3
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-11-10T05:31:06.810Z",
+          "capturedAt": "2026-11-10T05:46:45.646Z",
+          "price": 74810.29,
+          "realizedPct": 0.56
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-11-16T05:31:06.810Z",
+          "capturedAt": "2026-11-16T05:49:05.325Z",
+          "price": 64580.22,
+          "realizedPct": -13.191
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2026-12-09T05:31:06.810Z",
+          "capturedAt": "2026-12-09T11:14:44.773Z",
+          "price": 48512.77,
+          "realizedPct": -34.789
+        }
+      ],
+      "reaction": {
+        "state": "COMPLETE",
+        "mfePct": 0.56,
+        "maePct": -34.789
+      },
+      "completedAt": "2026-12-09T11:14:44.773Z"
+    },
     {
       "key": "news:forex:Gold prices fall as blowout U.S. jobs report boosts Fed rate hike bets",
       "tabId": "forex",
@@ -29252,216 +29266,6 @@
       "realizedPct": -0.1,
       "verdict": "wrong",
       "settledAt": "2026-09-24T14:03:35.539Z"
-    },
-    {
-      "key": "news:gold:Switzerland is keeping rates at 0% — for now",
-      "tabId": "gold",
-      "kind": "news",
-      "title": "Switzerland is keeping rates at 0% — for now",
-      "url": "https://www.cnbc.com/2026/09/24/swiss-national-bank-interest-rates-inflation.html",
-      "predictedPct": -0.08,
-      "priceAtDetect": 4305.7,
-      "createdAt": "2026-09-24T08:42:28.086Z",
-      "settleAt": "2026-09-24T09:27:28.086Z",
-      "priceAtSettle": 4301.2,
-      "realizedPct": -0.1,
-      "verdict": "correct",
-      "settledAt": "2026-09-24T14:03:35.539Z"
-    },
-    {
-      "key": "news:gold:Australian Dollar: RBA may follow hawkish market pricing – Commerzbank",
-      "tabId": "gold",
-      "kind": "news",
-      "title": "Australian Dollar: RBA may follow hawkish market pricing – Commerzbank",
-      "url": "https://www.fxstreet.com/news/australian-dollar-rba-may-follow-hawkish-market-pricing-commerzbank-202609240807",
-      "predictedPct": -0.36,
-      "priceAtDetect": 4305.7,
-      "createdAt": "2026-09-24T08:42:28.086Z",
-      "settleAt": "2026-09-24T09:27:28.086Z",
-      "priceAtSettle": 4301.2,
-      "realizedPct": -0.1,
-      "verdict": "correct",
-      "settledAt": "2026-09-24T14:03:35.539Z"
-    },
-    {
-      "key": "news:gold:Dow Jones futures drop as Fed rate hike expectations surge",
-      "tabId": "gold",
-      "kind": "news",
-      "title": "Dow Jones futures drop as Fed rate hike expectations surge",
-      "url": "https://www.fxstreet.com/news/dow-jones-futures-drop-as-fed-rate-hike-expectations-surge-202609240809",
-      "predictedPct": -0.08,
-      "priceAtDetect": 4305.7,
-      "createdAt": "2026-09-24T08:42:28.086Z",
-      "settleAt": "2026-09-24T09:27:28.086Z",
-      "priceAtSettle": 4301.2,
-      "realizedPct": -0.1,
-      "verdict": "correct",
-      "settledAt": "2026-09-24T14:03:35.539Z"
-    },
-    {
-      "key": "news:forex:Euro weakens below 1.1400 as Fed rate hike expectations reinforce US Dollar strength",
-      "tabId": "forex",
-      "kind": "news",
-      "title": "Euro weakens below 1.1400 as Fed rate hike expectations reinforce US Dollar strength",
-      "url": "https://www.fxstreet.com/news/euro-weakens-below-11400-as-fed-rate-hike-expectations-reinforce-us-dollar-strength-202609240057",
-      "predictedPct": -0.15,
-      "priceAtDetect": 1.1386,
-      "createdAt": "2026-09-24T03:26:52.671Z",
-      "settleAt": "2026-09-24T04:11:52.671Z",
-      "priceAtSettle": 1.139,
-      "realizedPct": 0.04,
-      "verdict": "flat",
-      "settledAt": "2026-09-24T08:42:28.085Z"
-    },
-    {
-      "key": "news:forex:Silver Price Forecast: XAG/USD falls to near $64.00 amid rising Fed rate hike odds",
-      "tabId": "forex",
-      "kind": "news",
-      "title": "Silver Price Forecast: XAG/USD falls to near $64.00 amid rising Fed rate hike odds",
-      "url": "https://www.fxstreet.com/news/silver-price-forecast-xag-usd-falls-to-near-6400-amid-rising-fed-rate-hike-odds-202609240305",
-      "predictedPct": -0.15,
-      "priceAtDetect": 1.1386,
-      "createdAt": "2026-09-24T03:26:52.671Z",
-      "settleAt": "2026-09-24T04:11:52.671Z",
-      "priceAtSettle": 1.139,
-      "realizedPct": 0.04,
-      "verdict": "flat",
-      "settledAt": "2026-09-24T08:42:28.085Z"
-    },
-    {
-      "key": "news:crypto:Euro weakens below 1.1400 as Fed rate hike expectations reinforce US Dollar strength",
-      "tabId": "crypto",
-      "kind": "news",
-      "title": "Euro weakens below 1.1400 as Fed rate hike expectations reinforce US Dollar strength",
-      "url": "https://www.fxstreet.com/news/euro-weakens-below-11400-as-fed-rate-hike-expectations-reinforce-us-dollar-strength-202609240057",
-      "predictedPct": -0.14,
-      "priceAtDetect": 84067.75,
-      "createdAt": "2026-09-24T03:26:52.671Z",
-      "settleAt": "2026-09-24T04:11:52.671Z",
-      "priceAtSettle": 83784.39,
-      "realizedPct": -0.34,
-      "verdict": "correct",
-      "settledAt": "2026-09-24T08:42:28.085Z"
-    },
-    {
-      "key": "news:crypto:Silver Price Forecast: XAG/USD falls to near $64.00 amid rising Fed rate hike odds",
-      "tabId": "crypto",
-      "kind": "news",
-      "title": "Silver Price Forecast: XAG/USD falls to near $64.00 amid rising Fed rate hike odds",
-      "url": "https://www.fxstreet.com/news/silver-price-forecast-xag-usd-falls-to-near-6400-amid-rising-fed-rate-hike-odds-202609240305",
-      "predictedPct": -0.14,
-      "priceAtDetect": 84067.75,
-      "createdAt": "2026-09-24T03:26:52.671Z",
-      "settleAt": "2026-09-24T04:11:52.671Z",
-      "priceAtSettle": 83784.39,
-      "realizedPct": -0.34,
-      "verdict": "correct",
-      "settledAt": "2026-09-24T08:42:28.085Z"
-    },
-    {
-      "key": "news:gold:Euro weakens below 1.1400 as Fed rate hike expectations reinforce US Dollar strength",
-      "tabId": "gold",
-      "kind": "news",
-      "title": "Euro weakens below 1.1400 as Fed rate hike expectations reinforce US Dollar strength",
-      "url": "https://www.fxstreet.com/news/euro-weakens-below-11400-as-fed-rate-hike-expectations-reinforce-us-dollar-strength-202609240057",
-      "predictedPct": -0.12,
-      "priceAtDetect": 4322.7,
-      "createdAt": "2026-09-24T03:26:52.671Z",
-      "settleAt": "2026-09-24T04:11:52.671Z",
-      "priceAtSettle": 4305.7,
-      "realizedPct": -0.39,
-      "verdict": "correct",
-      "settledAt": "2026-09-24T08:42:28.085Z"
-    },
-    {
-      "key": "news:gold:Silver Price Forecast: XAG/USD falls to near $64.00 amid rising Fed rate hike odds",
-      "tabId": "gold",
-      "kind": "news",
-      "title": "Silver Price Forecast: XAG/USD falls to near $64.00 amid rising Fed rate hike odds",
-      "url": "https://www.fxstreet.com/news/silver-price-forecast-xag-usd-falls-to-near-6400-amid-rising-fed-rate-hike-odds-202609240305",
-      "predictedPct": -0.12,
-      "priceAtDetect": 4322.7,
-      "createdAt": "2026-09-24T03:26:52.671Z",
-      "settleAt": "2026-09-24T04:11:52.671Z",
-      "priceAtSettle": 4305.7,
-      "realizedPct": -0.39,
-      "verdict": "correct",
-      "settledAt": "2026-09-24T08:42:28.085Z"
-    },
-    {
-      "key": "news:forex:Gold falls below $4,300 on Fed hawkish signals",
-      "tabId": "forex",
-      "kind": "news",
-      "title": "Gold falls below $4,300 on Fed hawkish signals",
-      "url": "https://www.fxstreet.com/news/gold-falls-below-4-300-on-fed-hawkish-signals-202609232321",
-      "predictedPct": -0.15,
-      "priceAtDetect": 1.1386,
-      "createdAt": "2026-09-23T23:52:19.900Z",
-      "settleAt": "2026-09-24T00:37:19.900Z",
-      "priceAtSettle": 1.1386,
-      "realizedPct": 0,
-      "verdict": "flat",
-      "settledAt": "2026-09-24T03:26:52.670Z"
-    },
-    {
-      "key": "news:crypto:Gold falls below $4,300 on Fed hawkish signals",
-      "tabId": "crypto",
-      "kind": "news",
-      "title": "Gold falls below $4,300 on Fed hawkish signals",
-      "url": "https://www.fxstreet.com/news/gold-falls-below-4-300-on-fed-hawkish-signals-202609232321",
-      "predictedPct": -0.14,
-      "priceAtDetect": 84356.05,
-      "createdAt": "2026-09-23T23:52:19.900Z",
-      "settleAt": "2026-09-24T00:37:19.900Z",
-      "priceAtSettle": 84067.75,
-      "realizedPct": -0.34,
-      "verdict": "correct",
-      "settledAt": "2026-09-24T03:26:52.670Z"
-    },
-    {
-      "key": "news:gold:Gold falls below $4,300 on Fed hawkish signals",
-      "tabId": "gold",
-      "kind": "news",
-      "title": "Gold falls below $4,300 on Fed hawkish signals",
-      "url": "https://www.fxstreet.com/news/gold-falls-below-4-300-on-fed-hawkish-signals-202609232321",
-      "predictedPct": -0.15,
-      "priceAtDetect": 4320.4,
-      "createdAt": "2026-09-23T23:52:19.900Z",
-      "settleAt": "2026-09-24T00:37:19.900Z",
-      "priceAtSettle": 4322.7,
-      "realizedPct": 0.05,
-      "verdict": "wrong",
-      "settledAt": "2026-09-24T03:26:52.670Z"
-    },
-    {
-      "key": "news:forex:Bond yields surge above 5% as Wall Street fears more Fed rate hikes",
-      "tabId": "forex",
-      "kind": "news",
-      "title": "Bond yields surge above 5% as Wall Street fears more Fed rate hikes",
-      "url": "https://www.marketwatch.com/story/bond-yields-surge-as-wall-street-fears-more-potential-federal-reserve-rate-hikes-eabcd3da?mod=mw_rss_topstories",
-      "predictedPct": -0.08,
-      "priceAtDetect": 1.1383,
-      "createdAt": "2026-09-23T21:09:56.066Z",
-      "settleAt": "2026-09-23T21:54:56.066Z",
-      "priceAtSettle": 1.1386,
-      "realizedPct": 0.03,
-      "verdict": "flat",
-      "settledAt": "2026-09-23T23:52:19.899Z"
-    },
-    {
-      "key": "news:forex:Japanese Yen declines as upbeat US PMI lifts the US Dollar and yields",
-      "tabId": "forex",
-      "kind": "news",
-      "title": "Japanese Yen declines as upbeat US PMI lifts the US Dollar and yields",
-      "url": "https://www.fxstreet.com/news/japanese-yen-declines-as-upbeat-us-pmi-lifts-the-us-dollar-yields-202609231808",
-      "predictedPct": -0.15,
-      "priceAtDetect": 1.1383,
-      "createdAt": "2026-09-23T21:09:56.066Z",
-      "settleAt": "2026-09-23T21:54:56.066Z",
-      "priceAtSettle": 1.1386,
-      "realizedPct": 0.03,
-      "verdict": "flat",
-      "settledAt": "2026-09-23T23:52:19.899Z"
     }
   ]
 }
