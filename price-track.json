@@ -7478,17 +7478,17 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-10T08:01:27.391Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-10T08:14:25.305Z",
+          "price": 3787.3,
+          "realizedPct": -0.187
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-10T08:05:27.391Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-10T08:14:25.305Z",
+          "price": 3787.3,
+          "realizedPct": -0.187
         },
         {
           "key": "M15",
@@ -7546,7 +7546,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.187,
+        "maePct": -0.187
+      }
     },
     {
       "key": "news:gold:Gold slides as Fed rate hike and outlook for further tightening hit bullion",
@@ -7564,17 +7569,17 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-10T08:01:27.391Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-10T08:14:25.305Z",
+          "price": 3787.3,
+          "realizedPct": -0.187
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-10T08:05:27.391Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-10T08:14:25.305Z",
+          "price": 3787.3,
+          "realizedPct": -0.187
         },
         {
           "key": "M15",
@@ -7632,7 +7637,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.187,
+        "maePct": -0.187
+      }
     },
     {
       "key": "news:gold:The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
@@ -7650,17 +7660,17 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-10T08:01:27.391Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-10T08:14:25.305Z",
+          "price": 3787.3,
+          "realizedPct": -0.187
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-10T08:05:27.391Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-10T08:14:25.305Z",
+          "price": 3787.3,
+          "realizedPct": -0.187
         },
         {
           "key": "M15",
@@ -7718,7 +7728,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.187,
+        "maePct": -0.187
+      }
     },
     {
       "key": "news:crypto:Short-term U.S. Treasury yields turn higher as Fed signals more rate hikes in 2027",
@@ -7736,17 +7751,17 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-10T08:01:27.391Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-10T08:14:25.305Z",
+          "price": 48146.8,
+          "realizedPct": -0.537
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-10T08:05:27.391Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-10T08:14:25.305Z",
+          "price": 48146.8,
+          "realizedPct": -0.537
         },
         {
           "key": "M15",
@@ -7804,7 +7819,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.537,
+        "maePct": -0.537
+      }
     },
     {
       "key": "news:crypto:Gold slides as Fed rate hike and outlook for further tightening hit bullion",
@@ -7822,17 +7842,17 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-10T08:01:27.391Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-10T08:14:25.305Z",
+          "price": 48146.8,
+          "realizedPct": -0.537
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-10T08:05:27.391Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-10T08:14:25.305Z",
+          "price": 48146.8,
+          "realizedPct": -0.537
         },
         {
           "key": "M15",
@@ -7890,7 +7910,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.537,
+        "maePct": -0.537
+      }
     },
     {
       "key": "news:crypto:The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
@@ -7908,17 +7933,17 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-10T08:01:27.391Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-10T08:14:25.305Z",
+          "price": 48146.8,
+          "realizedPct": -0.537
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-10T08:05:27.391Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-10T08:14:25.305Z",
+          "price": 48146.8,
+          "realizedPct": -0.537
         },
         {
           "key": "M15",
@@ -7976,7 +8001,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.537,
+        "maePct": -0.537
+      }
     },
     {
       "key": "news:forex:Short-term U.S. Treasury yields turn higher as Fed signals more rate hikes in 2027",
@@ -7994,17 +8024,17 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-10T08:01:27.391Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-10T08:14:25.305Z",
+          "price": 1.0859,
+          "realizedPct": -0.083
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-10T08:05:27.391Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-10T08:14:25.305Z",
+          "price": 1.0859,
+          "realizedPct": -0.083
         },
         {
           "key": "M15",
@@ -8062,7 +8092,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.083,
+        "maePct": -0.083
+      }
     },
     {
       "key": "news:forex:Gold slides as Fed rate hike and outlook for further tightening hit bullion",
@@ -8080,17 +8115,17 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-10T08:01:27.391Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-10T08:14:25.305Z",
+          "price": 1.0859,
+          "realizedPct": -0.083
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-10T08:05:27.391Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-10T08:14:25.305Z",
+          "price": 1.0859,
+          "realizedPct": -0.083
         },
         {
           "key": "M15",
@@ -8148,7 +8183,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.083,
+        "maePct": -0.083
+      }
     },
     {
       "key": "news:forex:The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
@@ -8166,17 +8206,17 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-10T08:01:27.391Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-10T08:14:25.305Z",
+          "price": 1.0859,
+          "realizedPct": -0.083
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-10T08:05:27.391Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-10T08:14:25.305Z",
+          "price": 1.0859,
+          "realizedPct": -0.083
         },
         {
           "key": "M15",
@@ -8234,7 +8274,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.083,
+        "maePct": -0.083
+      }
     }
   ],
   "results": [
