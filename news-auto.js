@@ -5,7 +5,7 @@
  * Regenerate: node build-news.js (run on the same daily cron as build-atr.js).
  */
 window.NEWS_AUTO = {
-  "generatedAt": "2026-12-10 08:14:25Z",
+  "generatedAt": "2026-12-10 14:26:06Z",
   "note": "Auto-collected: economic calendar is real structured data; news rows are country/currency-aware and instrument-filtered; mixed observed-vs-policy direction becomes CONFLICT/NEUTRAL. impactPct is retained only for UI compatibility and is an impact score, not a calibrated return forecast. Treat auto:true rows as a first pass.",
   "incoming": [
     {
@@ -35,7 +35,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.214Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -66,7 +66,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -97,7 +97,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -128,7 +128,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -159,7 +159,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -190,7 +190,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -221,7 +221,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -252,7 +252,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -283,7 +283,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -314,7 +314,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -345,7 +345,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -376,7 +376,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -407,7 +407,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -438,7 +438,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -469,7 +469,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -500,7 +500,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -531,7 +531,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -562,7 +562,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -593,7 +593,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -624,7 +624,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -655,7 +655,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -686,7 +686,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -717,7 +717,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -748,7 +748,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -779,7 +779,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -810,7 +810,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -841,7 +841,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     }
@@ -874,7 +874,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.140Z",
+      "fetchedAt": "2026-12-10T14:26:01.214Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -905,7 +905,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.140Z",
+      "fetchedAt": "2026-12-10T14:26:01.214Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -936,7 +936,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.140Z",
+      "fetchedAt": "2026-12-10T14:26:01.214Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -967,7 +967,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.140Z",
+      "fetchedAt": "2026-12-10T14:26:01.214Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -998,7 +998,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.214Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1029,7 +1029,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.214Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1060,7 +1060,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.214Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1091,7 +1091,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.214Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1122,7 +1122,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.214Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1153,7 +1153,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.214Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1184,7 +1184,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1215,7 +1215,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1246,7 +1246,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1277,7 +1277,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1308,7 +1308,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1339,7 +1339,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1370,7 +1370,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1401,7 +1401,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1432,7 +1432,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1463,7 +1463,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1494,7 +1494,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1525,7 +1525,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1556,7 +1556,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1587,7 +1587,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1618,7 +1618,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1649,7 +1649,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1680,7 +1680,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1711,7 +1711,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1742,7 +1742,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1773,7 +1773,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1804,7 +1804,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1835,7 +1835,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1866,7 +1866,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1897,7 +1897,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1928,7 +1928,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1959,7 +1959,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -1990,7 +1990,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2021,7 +2021,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2052,7 +2052,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2083,7 +2083,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2114,7 +2114,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.141Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2145,7 +2145,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2176,7 +2176,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2207,7 +2207,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2238,7 +2238,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2269,7 +2269,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2300,7 +2300,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2331,7 +2331,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2362,7 +2362,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2393,7 +2393,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2424,7 +2424,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2455,7 +2455,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2486,7 +2486,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2517,7 +2517,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2548,7 +2548,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.215Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2579,7 +2579,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2610,7 +2610,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2641,7 +2641,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2672,7 +2672,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2703,7 +2703,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2734,7 +2734,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2765,7 +2765,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2796,7 +2796,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2827,7 +2827,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2858,7 +2858,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2889,7 +2889,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2920,7 +2920,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2951,7 +2951,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -2982,7 +2982,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3013,7 +3013,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3044,7 +3044,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3075,7 +3075,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3106,7 +3106,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3137,7 +3137,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3168,69 +3168,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
-      "url": "https://www.forexfactory.com/calendar",
-      "auto": true
-    },
-    {
-      "date": "2026-12-10",
-      "timeMyt": "Thu, 2026-12-10 17:03",
-      "timeGmt": "Thu, 2026-12-10 09:03",
-      "displayTime": null,
-      "dateOnly": false,
-      "event": "[CNY] M2 Money Supply y/y",
-      "currency": "CNY",
-      "country": "China",
-      "importance": "low",
-      "actual": null,
-      "forecast": "7.1%",
-      "previous": "7.1%",
-      "release": {
-        "state": "RELEASE_PENDING",
-        "actualNumeric": null,
-        "forecastNumeric": 7.1,
-        "surpriseRaw": null,
-        "surprisePct": null
-      },
-      "note": "Forecast 7.1% - Prev 7.1%",
-      "focusTf": "Context",
-      "play": "Upcoming/pending - scenario context only until an actual result is available.",
-      "reminderLeadMin": 5,
-      "sourceHorizon": "this-week",
-      "source": "ForexFactory calendar JSON",
-      "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
-      "url": "https://www.forexfactory.com/calendar",
-      "auto": true
-    },
-    {
-      "date": "2026-12-10",
-      "timeMyt": "Thu, 2026-12-10 17:03",
-      "timeGmt": "Thu, 2026-12-10 09:03",
-      "displayTime": null,
-      "dateOnly": false,
-      "event": "[CNY] New Loans",
-      "currency": "CNY",
-      "country": "China",
-      "importance": "low",
-      "actual": null,
-      "forecast": "220B",
-      "previous": "-100B",
-      "release": {
-        "state": "RELEASE_PENDING",
-        "actualNumeric": null,
-        "forecastNumeric": 220000000000,
-        "surpriseRaw": null,
-        "surprisePct": null
-      },
-      "note": "Forecast 220B - Prev -100B",
-      "focusTf": "Context",
-      "play": "Upcoming/pending - scenario context only until an actual result is available.",
-      "reminderLeadMin": 5,
-      "sourceHorizon": "this-week",
-      "source": "ForexFactory calendar JSON",
-      "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3261,7 +3199,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3292,7 +3230,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3323,7 +3261,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3354,7 +3292,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3385,7 +3323,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3416,7 +3354,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3447,7 +3385,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3478,7 +3416,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3509,7 +3447,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3540,7 +3478,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3571,7 +3509,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3602,7 +3540,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3633,7 +3571,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3664,7 +3602,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3695,7 +3633,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3726,7 +3664,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3757,7 +3695,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3788,7 +3726,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3819,7 +3757,69 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
+      "url": "https://www.forexfactory.com/calendar",
+      "auto": true
+    },
+    {
+      "date": "2026-12-11",
+      "timeMyt": "Fri, 2026-12-11 17:03",
+      "timeGmt": "Fri, 2026-12-11 09:03",
+      "displayTime": null,
+      "dateOnly": false,
+      "event": "[CNY] M2 Money Supply y/y",
+      "currency": "CNY",
+      "country": "China",
+      "importance": "low",
+      "actual": null,
+      "forecast": "7.1%",
+      "previous": "7.1%",
+      "release": {
+        "state": "RELEASE_PENDING",
+        "actualNumeric": null,
+        "forecastNumeric": 7.1,
+        "surpriseRaw": null,
+        "surprisePct": null
+      },
+      "note": "Forecast 7.1% - Prev 7.1%",
+      "focusTf": "Context",
+      "play": "Upcoming/pending - scenario context only until an actual result is available.",
+      "reminderLeadMin": 5,
+      "sourceHorizon": "this-week",
+      "source": "ForexFactory calendar JSON",
+      "sourceClass": "CALENDAR_AGGREGATE_JSON",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
+      "url": "https://www.forexfactory.com/calendar",
+      "auto": true
+    },
+    {
+      "date": "2026-12-11",
+      "timeMyt": "Fri, 2026-12-11 17:03",
+      "timeGmt": "Fri, 2026-12-11 09:03",
+      "displayTime": null,
+      "dateOnly": false,
+      "event": "[CNY] New Loans",
+      "currency": "CNY",
+      "country": "China",
+      "importance": "low",
+      "actual": null,
+      "forecast": "220B",
+      "previous": "-100B",
+      "release": {
+        "state": "RELEASE_PENDING",
+        "actualNumeric": null,
+        "forecastNumeric": 220000000000,
+        "surpriseRaw": null,
+        "surprisePct": null
+      },
+      "note": "Forecast 220B - Prev -100B",
+      "focusTf": "Context",
+      "play": "Upcoming/pending - scenario context only until an actual result is available.",
+      "reminderLeadMin": 5,
+      "sourceHorizon": "this-week",
+      "source": "ForexFactory calendar JSON",
+      "sourceClass": "CALENDAR_AGGREGATE_JSON",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3850,7 +3850,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3881,7 +3881,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3912,7 +3912,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3943,7 +3943,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -3974,7 +3974,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -4005,7 +4005,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -4036,7 +4036,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -4067,7 +4067,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     },
@@ -4098,7 +4098,7 @@ window.NEWS_AUTO = {
       "sourceHorizon": "this-week",
       "source": "ForexFactory calendar JSON",
       "sourceClass": "CALENDAR_AGGREGATE_JSON",
-      "fetchedAt": "2026-12-10T08:14:20.142Z",
+      "fetchedAt": "2026-12-10T14:26:01.216Z",
       "url": "https://www.forexfactory.com/calendar",
       "auto": true
     }
@@ -4113,13 +4113,39 @@ window.NEWS_AUTO = {
     "gold": {
       "news": [
         {
-          "time": "Thu 10 Dec, 13:59 MYT",
-          "publishedAt": "2026-12-10T05:59:15.000Z",
+          "time": "Thu 10 Dec, 21:40 MYT",
+          "publishedAt": "2026-12-10T13:40:17.000Z",
           "tf": "Intraday",
-          "title": "Asia FX: Yen steadies near 161 as dollar firms after Fed hike",
+          "title": "U.S. two-year Treasury yields rise as core inflation heats up a day after Fed hike",
           "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
           "source": "Investing.com - Forex News",
-          "url": "https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107",
+          "url": "https://www.investing.com/news/forex-news/global-yields-cling-near-multimonth-lows-as-haven-flows-defy-fed-hike-5078455",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.8,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": true,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 20:12 MYT",
+          "publishedAt": "2026-12-10T12:12:19.000Z",
+          "tf": "Intraday",
+          "title": "Canadian dollar weakens as BoC signals pause",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "Investing.com - Forex News",
+          "url": "https://www.investing.com/news/forex-news/canadian-dollar-weakens-as-boc-signals-pause-5079062",
           "impact": "neutral",
           "signal": "NEUTRAL",
           "decisionState": "NEUTRAL",
@@ -4136,6 +4162,89 @@ window.NEWS_AUTO = {
           "policySide": null,
           "impactScore": 0,
           "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 18:49 MYT",
+          "publishedAt": "2026-12-10T10:49:00.000Z",
+          "tf": "Intraday",
+          "title": "RBNZ rate hike to 3% shifts NZD/AUD outlook, Citi says",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "Investing.com - Forex News",
+          "url": "https://www.investing.com/news/forex-news/rbnz-rate-hike-to-3-shifts-nzdaud-outlook-citi-says-93CH-5078735",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "LOW_RELEVANCE",
+          "relevance": 0.35,
+          "currencies": [
+            "AUD",
+            "NZD"
+          ],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": "hawkish",
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 18:35 MYT",
+          "publishedAt": "2026-12-10T10:35:35.000Z",
+          "tf": "Intraday",
+          "title": "BofA warns ECB may tighten EUR liquidity with reserve requirement rise",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "Investing.com - Forex News",
+          "url": "https://www.investing.com/news/forex-news/bofa-warns-ecb-may-tighten-eur-liquidity-with-reserve-requirement-rise-93CH-5078713",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.35,
+          "currencies": [
+            "EUR"
+          ],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 18:24 MYT",
+          "publishedAt": "2026-12-10T10:24:15.000Z",
+          "tf": "Intraday",
+          "title": "Dollar reclaims footing near 21-month high after hawkish Fed hike",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "Investing.com - Forex News",
+          "url": "https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107",
+          "impact": "bearish",
+          "signal": "SELL",
+          "decisionState": "DIRECTIONAL",
+          "relevance": 0.8,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": true,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": "hawkish",
+          "impactScore": -0.12,
+          "impactPct": -0.12,
           "auto": true
         },
         {
@@ -4243,117 +4352,10 @@ window.NEWS_AUTO = {
           "auto": true
         },
         {
-          "time": "Tue 8 Dec, 22:04 MYT",
-          "publishedAt": "2026-12-08T14:04:08.000Z",
+          "time": "Thu 10 Dec, 22:13 MYT",
+          "publishedAt": "2026-12-10T14:13:06.000Z",
           "tf": "Intraday",
-          "title": "Canadian dollar steadies as oil weighs, traders await central bank rate decisions",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "Investing.com - Forex News",
-          "url": "https://www.investing.com/news/forex-news/canadian-dollar-steadies-as-oil-weighs-traders-await-central-bank-rate-decisions-5073860",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.8,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": true,
-            "oil": true,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Tue 8 Dec, 21:29 MYT",
-          "publishedAt": "2026-12-08T13:29:32.000Z",
-          "tf": "Intraday",
-          "title": "U.S. yields edge higher ahead of auction and Fed decision",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "Investing.com - Forex News",
-          "url": "https://www.investing.com/news/forex-news/global-bonds-rally-as-rba-pause-and-tech-jitters-fuel-bids-ahead-of-fed-5072724",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.8,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": true,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Tue 8 Dec, 19:20 MYT",
-          "publishedAt": "2026-12-08T11:20:10.000Z",
-          "tf": "Intraday",
-          "title": "Sterling today: Pound steady as dollar braces for Fed decision",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "Investing.com - Forex News",
-          "url": "https://www.investing.com/news/forex-news/sterling-today-pound-steady-as-dollar-braces-for-fed-decision-5073145",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.8,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": true,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Tue 8 Dec, 18:39 MYT",
-          "publishedAt": "2026-12-08T10:39:03.000Z",
-          "tf": "Intraday",
-          "title": "Citi sees USD/JPY intervention likely below 164 level",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "Investing.com - Forex News",
-          "url": "https://www.investing.com/news/forex-news/citi-sees-usdjpy-intervention-likely-below-164-level-93CH-5072995",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.8,
-          "currencies": [
-            "USD",
-            "JPY"
-          ],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": true,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 15:36 MYT",
-          "publishedAt": "2026-12-10T07:36:32.000Z",
-          "tf": "Intraday",
-          "title": "Oil little changed as growth in supply caps prices",
+          "title": "Oil rises as tanker attack worries offset supply pressure",
           "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
           "source": "Investing.com - Commodities & Futures",
           "url": "https://www.investing.com/news/commodities-news/oil-drifts-down-on-supply-outlook-stronger-dollar-5078025",
@@ -4376,13 +4378,13 @@ window.NEWS_AUTO = {
           "auto": true
         },
         {
-          "time": "Thu 10 Dec, 15:07 MYT",
-          "publishedAt": "2026-12-10T07:07:30.000Z",
+          "time": "Thu 10 Dec, 21:36 MYT",
+          "publishedAt": "2026-12-10T13:36:26.000Z",
           "tf": "Intraday",
-          "title": "Oil prices steady as supply outlook, U.S. inventory build weigh",
+          "title": "Papuan students stage protests in multiple Indonesian cities, calling for referendum",
           "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
           "source": "Investing.com - Commodities & Futures",
-          "url": "https://www.investing.com/news/commodities-news/oil-prices-steady-as-supply-outlook-us-inventory-build-weigh-5077925",
+          "url": "https://www.investing.com/news/commodities-news/papuan-students-stage-protests-in-multiple-indonesian-cities-calling-for-referendum-5078515",
           "impact": "neutral",
           "signal": "NEUTRAL",
           "decisionState": "NEUTRAL",
@@ -4392,7 +4394,7 @@ window.NEWS_AUTO = {
             "gold": false,
             "yields": false,
             "usd": false,
-            "oil": true,
+            "oil": false,
             "risk": false,
             "crypto": false
           },
@@ -4402,13 +4404,143 @@ window.NEWS_AUTO = {
           "auto": true
         },
         {
-          "time": "Thu 10 Dec, 09:18 MYT",
-          "publishedAt": "2026-12-10T01:18:55.000Z",
+          "time": "Thu 10 Dec, 21:18 MYT",
+          "publishedAt": "2026-12-10T13:18:56.000Z",
+          "tf": "Intraday",
+          "title": "Russian aluminium stays at 97% of LME stocks in November",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "Investing.com - Commodities & Futures",
+          "url": "https://www.investing.com/news/commodities-news/russian-aluminium-stays-at-97-of-lme-stocks-in-november-93CH-5079345",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 20:56 MYT",
+          "publishedAt": "2026-12-10T12:56:28.000Z",
+          "tf": "Intraday",
+          "title": "Oil hovers around $90 with supply outlook, geopolitical tensions in focus",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "Investing.com - Commodities & Futures",
+          "url": "https://www.investing.com/news/commodities-news/oil-prices-steady-as-supply-outlook-us-inventory-build-weigh-5077925",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.6,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": true,
+            "risk": true,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 19:49 MYT",
+          "publishedAt": "2026-12-10T11:49:18.000Z",
+          "tf": "Intraday",
+          "title": "Morning Bid: Fed delivers lump of coal",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "Investing.com - Commodities & Futures",
+          "url": "https://www.investing.com/news/commodities-news/morning-bid-fed-delivers-lump-of-coal-5078948",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 18:43 MYT",
+          "publishedAt": "2026-12-10T10:43:12.000Z",
           "tf": "Intraday",
           "title": "US House passes energy-permitting bill fixes, sending to Trump",
           "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
           "source": "Investing.com - Commodities & Futures",
           "url": "https://www.investing.com/news/commodities-news/us-house-passes-energypermitting-bill-fixes-sending-to-trump-5077952",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 17:57 MYT",
+          "publishedAt": "2026-12-10T09:57:18.000Z",
+          "tf": "Intraday",
+          "title": "Europe gas claws back from 2-month lows on sub-60% storage drain",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "Investing.com - Commodities & Futures",
+          "url": "https://www.investing.com/news/commodities-news/europe-gas-claws-back-from-2month-lows-on-sub60-storage-drain-5078582",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 16:24 MYT",
+          "publishedAt": "2026-12-10T08:24:24.000Z",
+          "tf": "Intraday",
+          "title": "’Loss of innocence’: Saudis adjust to life in the shadow of war",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "Investing.com - Commodities & Futures",
+          "url": "https://www.investing.com/news/commodities-news/loss-of-innocence-saudis-adjust-to-life-in-the-shadow-of-war-5077110",
           "impact": "neutral",
           "signal": "NEUTRAL",
           "decisionState": "NEUTRAL",
@@ -4480,294 +4612,8 @@ window.NEWS_AUTO = {
           "auto": true
         },
         {
-          "time": "Thu 10 Dec, 06:19 MYT",
-          "publishedAt": "2026-12-09T22:19:17.000Z",
-          "tf": "Intraday",
-          "title": "Brent settles lower as solid U.S. crude build offsets tanker attacks",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "Investing.com - Commodities & Futures",
-          "url": "https://www.investing.com/news/commodities-news/oil-steadies-as-traders-weigh-tanker-attacks-against-supply-glut-concerns-5075212",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.5,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": true,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 05:56 MYT",
-          "publishedAt": "2026-12-09T21:56:20.000Z",
-          "tf": "Intraday",
-          "title": "ICE canola futures edge up as weaker Canadian dollar lends support",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "Investing.com - Commodities & Futures",
-          "url": "https://www.investing.com/news/commodities-news/ice-canola-futures-edge-up-as-weaker-canadian-dollar-lends-support-93CH-5077605",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.8,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": true,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 05:23 MYT",
-          "publishedAt": "2026-12-09T21:23:57.000Z",
-          "tf": "Intraday",
-          "title": "US wheat futures hit contract lows as global supply weighs",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "Investing.com - Commodities & Futures",
-          "url": "https://www.investing.com/news/commodities-news/us-wheat-futures-hit-contract-lows-as-global-supply-weighs-93CH-5077475",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.5,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 04:30 MYT",
-          "publishedAt": "2026-12-09T20:30:35.000Z",
-          "tf": "Intraday",
-          "title": "Oil settles $1 lower on hefty US crude stock build",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "Investing.com - Commodities & Futures",
-          "url": "https://www.investing.com/news/commodities-news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise-5075188",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.5,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": true,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 03:21 MYT",
-          "publishedAt": "2026-12-09T19:21:33.000Z",
-          "tf": "Intraday",
-          "title": "Gold slides as Fed rate hike and outlook for further tightening hit bullion",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "Investing.com - Commodities & Futures",
-          "url": "https://www.investing.com/news/commodities-news/gold-prices-steady-as-traders-await-fed-decision-assess-2027-rate-outlook-5075189",
-          "impact": "bearish",
-          "signal": "SELL",
-          "decisionState": "DIRECTIONAL",
-          "relevance": 1,
-          "currencies": [],
-          "drivers": {
-            "gold": true,
-            "yields": false,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": "hawkish",
-          "impactScore": -0.26,
-          "impactPct": -0.26,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 10:00 MYT",
-          "publishedAt": "2026-12-10T02:00:00.000Z",
-          "tf": "Intraday",
-          "title": "I&#x2019;m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "MarketWatch - Top Stories",
-          "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.5,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 09:45 MYT",
-          "publishedAt": "2026-12-10T01:45:00.000Z",
-          "tf": "Intraday",
-          "title": "I&#x2019;m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "MarketWatch - Top Stories",
-          "url": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.5,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 09:05 MYT",
-          "publishedAt": "2026-12-10T01:05:00.000Z",
-          "tf": "Intraday",
-          "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "MarketWatch - Top Stories",
-          "url": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.5,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 09:04 MYT",
-          "publishedAt": "2026-12-10T01:04:00.000Z",
-          "tf": "Intraday",
-          "title": "Broadcom&#x2019;s stock rises as the chip maker expects revenue to double",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "MarketWatch - Top Stories",
-          "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.5,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 09:03 MYT",
-          "publishedAt": "2026-12-10T01:03:00.000Z",
-          "tf": "Intraday",
-          "title": "Adobe&#x2019;s stock falls as weak outlook adds to the software sector&#x2019;s gloom",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "MarketWatch - Top Stories",
-          "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.5,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 07:24 MYT",
-          "publishedAt": "2026-12-09T23:24:00.000Z",
-          "tf": "Intraday",
-          "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already &#x2018;postquantum resilient&#x2019;",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "MarketWatch - Top Stories",
-          "url": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.5,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": true
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 06:52 MYT",
-          "publishedAt": "2026-12-09T22:52:00.000Z",
+          "time": "Thu 10 Dec, 22:17 MYT",
+          "publishedAt": "2026-12-10T14:17:00.000Z",
           "tf": "Intraday",
           "title": "Jensen Huang&#x2019;s Nvidia pay is now just $1 &#x2014; while his fellow executives get big bonuses if they stay on",
           "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
@@ -4792,39 +4638,13 @@ window.NEWS_AUTO = {
           "auto": true
         },
         {
-          "time": "Thu 10 Dec, 06:38 MYT",
-          "publishedAt": "2026-12-09T22:38:00.000Z",
+          "time": "Thu 10 Dec, 21:46 MYT",
+          "publishedAt": "2026-12-10T13:46:00.000Z",
           "tf": "Intraday",
-          "title": "Microsoft&#x2019;s stock just had its worst day since June. Here&#x2019;s why.",
+          "title": "As Congress grills Nvidia&#x2019;s CEO, these lawmakers are estimated to be the biggest owners of the company&#x2019;s stock",
           "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
           "source": "MarketWatch - Top Stories",
-          "url": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.5,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 06:33 MYT",
-          "publishedAt": "2026-12-09T22:33:00.000Z",
-          "tf": "Intraday",
-          "title": "More dads are using paternity leave to save their families thousands of dollars &#x2014; but they still have to win the &#x2018;boss lottery&#x2019;",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "MarketWatch - Top Stories",
-          "url": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories",
           "impact": "neutral",
           "signal": "NEUTRAL",
           "decisionState": "NEUTRAL",
@@ -4844,16 +4664,42 @@ window.NEWS_AUTO = {
           "auto": true
         },
         {
-          "time": "Thu 10 Dec, 06:27 MYT",
-          "publishedAt": "2026-12-09T22:27:00.000Z",
+          "time": "Thu 10 Dec, 21:45 MYT",
+          "publishedAt": "2026-12-10T13:45:00.000Z",
           "tf": "Intraday",
-          "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+          "title": "Gold failed as a safe haven in 2026 &#x2014; Morgan Stanley still calls it the top commodity pick for 2027",
           "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
           "source": "MarketWatch - Top Stories",
-          "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
-          "impact": "bearish",
-          "signal": "SELL",
-          "decisionState": "DIRECTIONAL",
+          "url": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 1,
+          "currencies": [],
+          "drivers": {
+            "gold": true,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": true,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 21:30 MYT",
+          "publishedAt": "2026-12-10T13:30:00.000Z",
+          "tf": "Intraday",
+          "title": "My brother stole $550,000 from our dying mother in hospital &#x2014; right in front of me. Don&#x2019;t let this happen to you.",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "MarketWatch - Top Stories",
+          "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
           "relevance": 0.5,
           "currencies": [],
           "drivers": {
@@ -4864,9 +4710,243 @@ window.NEWS_AUTO = {
             "risk": false,
             "crypto": false
           },
-          "policySide": "hawkish",
-          "impactScore": -0.19,
-          "impactPct": -0.19,
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 21:15 MYT",
+          "publishedAt": "2026-12-10T13:15:00.000Z",
+          "tf": "Intraday",
+          "title": "&#x2018;I work full-time&#x2019;: I&#x2019;m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "MarketWatch - Top Stories",
+          "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 21:15 MYT",
+          "publishedAt": "2026-12-10T13:15:00.000Z",
+          "tf": "Intraday",
+          "title": "&#x2018;I&#x2019;m tired of being gouged&#x2019;: Buying an SUV could break my &#x2018;rate lock&#x2019; and double my $1,700 car insurance. What can I do?",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "MarketWatch - Top Stories",
+          "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 21:07 MYT",
+          "publishedAt": "2026-12-10T13:07:00.000Z",
+          "tf": "Intraday",
+          "title": "Broadcom&#x2019;s stock rises as the chip maker projects doubling of revenue and analysts weigh in on mystery client",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "MarketWatch - Top Stories",
+          "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 20:47 MYT",
+          "publishedAt": "2026-12-10T12:47:00.000Z",
+          "tf": "Intraday",
+          "title": "Is AI finally catching up to Photoshop? Adobe&#x2019;s weak 2027 revenue outlook sends the stock lower.",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "MarketWatch - Top Stories",
+          "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 20:30 MYT",
+          "publishedAt": "2026-12-10T12:30:00.000Z",
+          "tf": "Intraday",
+          "title": "I&#x2019;m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "MarketWatch - Top Stories",
+          "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 20:30 MYT",
+          "publishedAt": "2026-12-10T12:30:00.000Z",
+          "tf": "Intraday",
+          "title": "COVID cases are spiking as a new &#x2018;perijove&#x2019; variant looks &#x2018;primed to infect more people&#x2019;",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "MarketWatch - Top Stories",
+          "url": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 22:16 MYT",
+          "publishedAt": "2026-12-10T14:16:48.000Z",
+          "tf": "Intraday",
+          "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "CNBC - Markets",
+          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 20:52 MYT",
+          "publishedAt": "2026-12-10T12:52:50.000Z",
+          "tf": "Intraday",
+          "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "CNBC - Markets",
+          "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 20:00 MYT",
+          "publishedAt": "2026-12-10T12:00:01.000Z",
+          "tf": "Intraday",
+          "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "CNBC - Markets",
+          "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
           "auto": true
         },
         {
@@ -5083,13 +5163,39 @@ window.NEWS_AUTO = {
     "crypto": {
       "news": [
         {
-          "time": "Thu 10 Dec, 13:59 MYT",
-          "publishedAt": "2026-12-10T05:59:15.000Z",
+          "time": "Thu 10 Dec, 21:40 MYT",
+          "publishedAt": "2026-12-10T13:40:17.000Z",
           "tf": "Intraday",
-          "title": "Asia FX: Yen steadies near 161 as dollar firms after Fed hike",
+          "title": "U.S. two-year Treasury yields rise as core inflation heats up a day after Fed hike",
           "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
           "source": "Investing.com - Forex News",
-          "url": "https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107",
+          "url": "https://www.investing.com/news/forex-news/global-yields-cling-near-multimonth-lows-as-haven-flows-defy-fed-hike-5078455",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.7,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": true,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 20:12 MYT",
+          "publishedAt": "2026-12-10T12:12:19.000Z",
+          "tf": "Intraday",
+          "title": "Canadian dollar weakens as BoC signals pause",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "Investing.com - Forex News",
+          "url": "https://www.investing.com/news/forex-news/canadian-dollar-weakens-as-boc-signals-pause-5079062",
           "impact": "neutral",
           "signal": "NEUTRAL",
           "decisionState": "NEUTRAL",
@@ -5106,6 +5212,89 @@ window.NEWS_AUTO = {
           "policySide": null,
           "impactScore": 0,
           "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 18:49 MYT",
+          "publishedAt": "2026-12-10T10:49:00.000Z",
+          "tf": "Intraday",
+          "title": "RBNZ rate hike to 3% shifts NZD/AUD outlook, Citi says",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "Investing.com - Forex News",
+          "url": "https://www.investing.com/news/forex-news/rbnz-rate-hike-to-3-shifts-nzdaud-outlook-citi-says-93CH-5078735",
+          "impact": "bearish",
+          "signal": "SELL",
+          "decisionState": "DIRECTIONAL",
+          "relevance": 0.4,
+          "currencies": [
+            "AUD",
+            "NZD"
+          ],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": "hawkish",
+          "impactScore": -0.41,
+          "impactPct": -0.41,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 18:35 MYT",
+          "publishedAt": "2026-12-10T10:35:35.000Z",
+          "tf": "Intraday",
+          "title": "BofA warns ECB may tighten EUR liquidity with reserve requirement rise",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "Investing.com - Forex News",
+          "url": "https://www.investing.com/news/forex-news/bofa-warns-ecb-may-tighten-eur-liquidity-with-reserve-requirement-rise-93CH-5078713",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.4,
+          "currencies": [
+            "EUR"
+          ],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 18:24 MYT",
+          "publishedAt": "2026-12-10T10:24:15.000Z",
+          "tf": "Intraday",
+          "title": "Dollar reclaims footing near 21-month high after hawkish Fed hike",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "Investing.com - Forex News",
+          "url": "https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107",
+          "impact": "bearish",
+          "signal": "SELL",
+          "decisionState": "DIRECTIONAL",
+          "relevance": 0.7,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": true,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": "hawkish",
+          "impactScore": -0.14,
+          "impactPct": -0.14,
           "auto": true
         },
         {
@@ -5213,117 +5402,10 @@ window.NEWS_AUTO = {
           "auto": true
         },
         {
-          "time": "Tue 8 Dec, 22:04 MYT",
-          "publishedAt": "2026-12-08T14:04:08.000Z",
+          "time": "Thu 10 Dec, 22:13 MYT",
+          "publishedAt": "2026-12-10T14:13:06.000Z",
           "tf": "Intraday",
-          "title": "Canadian dollar steadies as oil weighs, traders await central bank rate decisions",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "Investing.com - Forex News",
-          "url": "https://www.investing.com/news/forex-news/canadian-dollar-steadies-as-oil-weighs-traders-await-central-bank-rate-decisions-5073860",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.7,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": true,
-            "oil": true,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Tue 8 Dec, 21:29 MYT",
-          "publishedAt": "2026-12-08T13:29:32.000Z",
-          "tf": "Intraday",
-          "title": "U.S. yields edge higher ahead of auction and Fed decision",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "Investing.com - Forex News",
-          "url": "https://www.investing.com/news/forex-news/global-bonds-rally-as-rba-pause-and-tech-jitters-fuel-bids-ahead-of-fed-5072724",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.7,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": true,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Tue 8 Dec, 19:20 MYT",
-          "publishedAt": "2026-12-08T11:20:10.000Z",
-          "tf": "Intraday",
-          "title": "Sterling today: Pound steady as dollar braces for Fed decision",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "Investing.com - Forex News",
-          "url": "https://www.investing.com/news/forex-news/sterling-today-pound-steady-as-dollar-braces-for-fed-decision-5073145",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.7,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": true,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Tue 8 Dec, 18:39 MYT",
-          "publishedAt": "2026-12-08T10:39:03.000Z",
-          "tf": "Intraday",
-          "title": "Citi sees USD/JPY intervention likely below 164 level",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "Investing.com - Forex News",
-          "url": "https://www.investing.com/news/forex-news/citi-sees-usdjpy-intervention-likely-below-164-level-93CH-5072995",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.7,
-          "currencies": [
-            "USD",
-            "JPY"
-          ],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": true,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 15:36 MYT",
-          "publishedAt": "2026-12-10T07:36:32.000Z",
-          "tf": "Intraday",
-          "title": "Oil little changed as growth in supply caps prices",
+          "title": "Oil rises as tanker attack worries offset supply pressure",
           "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
           "source": "Investing.com - Commodities & Futures",
           "url": "https://www.investing.com/news/commodities-news/oil-drifts-down-on-supply-outlook-stronger-dollar-5078025",
@@ -5346,13 +5428,13 @@ window.NEWS_AUTO = {
           "auto": true
         },
         {
-          "time": "Thu 10 Dec, 15:07 MYT",
-          "publishedAt": "2026-12-10T07:07:30.000Z",
+          "time": "Thu 10 Dec, 21:36 MYT",
+          "publishedAt": "2026-12-10T13:36:26.000Z",
           "tf": "Intraday",
-          "title": "Oil prices steady as supply outlook, U.S. inventory build weigh",
+          "title": "Papuan students stage protests in multiple Indonesian cities, calling for referendum",
           "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
           "source": "Investing.com - Commodities & Futures",
-          "url": "https://www.investing.com/news/commodities-news/oil-prices-steady-as-supply-outlook-us-inventory-build-weigh-5077925",
+          "url": "https://www.investing.com/news/commodities-news/papuan-students-stage-protests-in-multiple-indonesian-cities-calling-for-referendum-5078515",
           "impact": "neutral",
           "signal": "NEUTRAL",
           "decisionState": "NEUTRAL",
@@ -5362,7 +5444,7 @@ window.NEWS_AUTO = {
             "gold": false,
             "yields": false,
             "usd": false,
-            "oil": true,
+            "oil": false,
             "risk": false,
             "crypto": false
           },
@@ -5372,13 +5454,143 @@ window.NEWS_AUTO = {
           "auto": true
         },
         {
-          "time": "Thu 10 Dec, 09:18 MYT",
-          "publishedAt": "2026-12-10T01:18:55.000Z",
+          "time": "Thu 10 Dec, 21:18 MYT",
+          "publishedAt": "2026-12-10T13:18:56.000Z",
+          "tf": "Intraday",
+          "title": "Russian aluminium stays at 97% of LME stocks in November",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "Investing.com - Commodities & Futures",
+          "url": "https://www.investing.com/news/commodities-news/russian-aluminium-stays-at-97-of-lme-stocks-in-november-93CH-5079345",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.4,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 20:56 MYT",
+          "publishedAt": "2026-12-10T12:56:28.000Z",
+          "tf": "Intraday",
+          "title": "Oil hovers around $90 with supply outlook, geopolitical tensions in focus",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "Investing.com - Commodities & Futures",
+          "url": "https://www.investing.com/news/commodities-news/oil-prices-steady-as-supply-outlook-us-inventory-build-weigh-5077925",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.7,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": true,
+            "risk": true,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 19:49 MYT",
+          "publishedAt": "2026-12-10T11:49:18.000Z",
+          "tf": "Intraday",
+          "title": "Morning Bid: Fed delivers lump of coal",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "Investing.com - Commodities & Futures",
+          "url": "https://www.investing.com/news/commodities-news/morning-bid-fed-delivers-lump-of-coal-5078948",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.4,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 18:43 MYT",
+          "publishedAt": "2026-12-10T10:43:12.000Z",
           "tf": "Intraday",
           "title": "US House passes energy-permitting bill fixes, sending to Trump",
           "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
           "source": "Investing.com - Commodities & Futures",
           "url": "https://www.investing.com/news/commodities-news/us-house-passes-energypermitting-bill-fixes-sending-to-trump-5077952",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.4,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 17:57 MYT",
+          "publishedAt": "2026-12-10T09:57:18.000Z",
+          "tf": "Intraday",
+          "title": "Europe gas claws back from 2-month lows on sub-60% storage drain",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "Investing.com - Commodities & Futures",
+          "url": "https://www.investing.com/news/commodities-news/europe-gas-claws-back-from-2month-lows-on-sub60-storage-drain-5078582",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.4,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 16:24 MYT",
+          "publishedAt": "2026-12-10T08:24:24.000Z",
+          "tf": "Intraday",
+          "title": "’Loss of innocence’: Saudis adjust to life in the shadow of war",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "Investing.com - Commodities & Futures",
+          "url": "https://www.investing.com/news/commodities-news/loss-of-innocence-saudis-adjust-to-life-in-the-shadow-of-war-5077110",
           "impact": "neutral",
           "signal": "NEUTRAL",
           "decisionState": "NEUTRAL",
@@ -5450,294 +5662,8 @@ window.NEWS_AUTO = {
           "auto": true
         },
         {
-          "time": "Thu 10 Dec, 06:19 MYT",
-          "publishedAt": "2026-12-09T22:19:17.000Z",
-          "tf": "Intraday",
-          "title": "Brent settles lower as solid U.S. crude build offsets tanker attacks",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "Investing.com - Commodities & Futures",
-          "url": "https://www.investing.com/news/commodities-news/oil-steadies-as-traders-weigh-tanker-attacks-against-supply-glut-concerns-5075212",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.4,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": true,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 05:56 MYT",
-          "publishedAt": "2026-12-09T21:56:20.000Z",
-          "tf": "Intraday",
-          "title": "ICE canola futures edge up as weaker Canadian dollar lends support",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "Investing.com - Commodities & Futures",
-          "url": "https://www.investing.com/news/commodities-news/ice-canola-futures-edge-up-as-weaker-canadian-dollar-lends-support-93CH-5077605",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.7,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": true,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 05:23 MYT",
-          "publishedAt": "2026-12-09T21:23:57.000Z",
-          "tf": "Intraday",
-          "title": "US wheat futures hit contract lows as global supply weighs",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "Investing.com - Commodities & Futures",
-          "url": "https://www.investing.com/news/commodities-news/us-wheat-futures-hit-contract-lows-as-global-supply-weighs-93CH-5077475",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.4,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 04:30 MYT",
-          "publishedAt": "2026-12-09T20:30:35.000Z",
-          "tf": "Intraday",
-          "title": "Oil settles $1 lower on hefty US crude stock build",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "Investing.com - Commodities & Futures",
-          "url": "https://www.investing.com/news/commodities-news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise-5075188",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.4,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": true,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 03:21 MYT",
-          "publishedAt": "2026-12-09T19:21:33.000Z",
-          "tf": "Intraday",
-          "title": "Gold slides as Fed rate hike and outlook for further tightening hit bullion",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "Investing.com - Commodities & Futures",
-          "url": "https://www.investing.com/news/commodities-news/gold-prices-steady-as-traders-await-fed-decision-assess-2027-rate-outlook-5075189",
-          "impact": "bearish",
-          "signal": "SELL",
-          "decisionState": "DIRECTIONAL",
-          "relevance": 0.4,
-          "currencies": [],
-          "drivers": {
-            "gold": true,
-            "yields": false,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": "hawkish",
-          "impactScore": -0.14,
-          "impactPct": -0.14,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 10:00 MYT",
-          "publishedAt": "2026-12-10T02:00:00.000Z",
-          "tf": "Intraday",
-          "title": "I&#x2019;m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "MarketWatch - Top Stories",
-          "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.4,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 09:45 MYT",
-          "publishedAt": "2026-12-10T01:45:00.000Z",
-          "tf": "Intraday",
-          "title": "I&#x2019;m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "MarketWatch - Top Stories",
-          "url": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.4,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 09:05 MYT",
-          "publishedAt": "2026-12-10T01:05:00.000Z",
-          "tf": "Intraday",
-          "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "MarketWatch - Top Stories",
-          "url": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.4,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 09:04 MYT",
-          "publishedAt": "2026-12-10T01:04:00.000Z",
-          "tf": "Intraday",
-          "title": "Broadcom&#x2019;s stock rises as the chip maker expects revenue to double",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "MarketWatch - Top Stories",
-          "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.4,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 09:03 MYT",
-          "publishedAt": "2026-12-10T01:03:00.000Z",
-          "tf": "Intraday",
-          "title": "Adobe&#x2019;s stock falls as weak outlook adds to the software sector&#x2019;s gloom",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "MarketWatch - Top Stories",
-          "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.4,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 07:24 MYT",
-          "publishedAt": "2026-12-09T23:24:00.000Z",
-          "tf": "Intraday",
-          "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already &#x2018;postquantum resilient&#x2019;",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "MarketWatch - Top Stories",
-          "url": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 1,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": true
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 06:52 MYT",
-          "publishedAt": "2026-12-09T22:52:00.000Z",
+          "time": "Thu 10 Dec, 22:17 MYT",
+          "publishedAt": "2026-12-10T14:17:00.000Z",
           "tf": "Intraday",
           "title": "Jensen Huang&#x2019;s Nvidia pay is now just $1 &#x2014; while his fellow executives get big bonuses if they stay on",
           "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
@@ -5762,39 +5688,13 @@ window.NEWS_AUTO = {
           "auto": true
         },
         {
-          "time": "Thu 10 Dec, 06:38 MYT",
-          "publishedAt": "2026-12-09T22:38:00.000Z",
+          "time": "Thu 10 Dec, 21:46 MYT",
+          "publishedAt": "2026-12-10T13:46:00.000Z",
           "tf": "Intraday",
-          "title": "Microsoft&#x2019;s stock just had its worst day since June. Here&#x2019;s why.",
+          "title": "As Congress grills Nvidia&#x2019;s CEO, these lawmakers are estimated to be the biggest owners of the company&#x2019;s stock",
           "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
           "source": "MarketWatch - Top Stories",
-          "url": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.4,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 06:33 MYT",
-          "publishedAt": "2026-12-09T22:33:00.000Z",
-          "tf": "Intraday",
-          "title": "More dads are using paternity leave to save their families thousands of dollars &#x2014; but they still have to win the &#x2018;boss lottery&#x2019;",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "MarketWatch - Top Stories",
-          "url": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories",
           "impact": "neutral",
           "signal": "NEUTRAL",
           "decisionState": "NEUTRAL",
@@ -5814,16 +5714,42 @@ window.NEWS_AUTO = {
           "auto": true
         },
         {
-          "time": "Thu 10 Dec, 06:27 MYT",
-          "publishedAt": "2026-12-09T22:27:00.000Z",
+          "time": "Thu 10 Dec, 21:45 MYT",
+          "publishedAt": "2026-12-10T13:45:00.000Z",
           "tf": "Intraday",
-          "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+          "title": "Gold failed as a safe haven in 2026 &#x2014; Morgan Stanley still calls it the top commodity pick for 2027",
           "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
           "source": "MarketWatch - Top Stories",
-          "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
-          "impact": "bearish",
-          "signal": "SELL",
-          "decisionState": "DIRECTIONAL",
+          "url": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.7,
+          "currencies": [],
+          "drivers": {
+            "gold": true,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": true,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 21:30 MYT",
+          "publishedAt": "2026-12-10T13:30:00.000Z",
+          "tf": "Intraday",
+          "title": "My brother stole $550,000 from our dying mother in hospital &#x2014; right in front of me. Don&#x2019;t let this happen to you.",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "MarketWatch - Top Stories",
+          "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
           "relevance": 0.4,
           "currencies": [],
           "drivers": {
@@ -5834,9 +5760,243 @@ window.NEWS_AUTO = {
             "risk": false,
             "crypto": false
           },
-          "policySide": "hawkish",
-          "impactScore": -0.2,
-          "impactPct": -0.2,
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 21:15 MYT",
+          "publishedAt": "2026-12-10T13:15:00.000Z",
+          "tf": "Intraday",
+          "title": "&#x2018;I work full-time&#x2019;: I&#x2019;m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "MarketWatch - Top Stories",
+          "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.4,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 21:15 MYT",
+          "publishedAt": "2026-12-10T13:15:00.000Z",
+          "tf": "Intraday",
+          "title": "&#x2018;I&#x2019;m tired of being gouged&#x2019;: Buying an SUV could break my &#x2018;rate lock&#x2019; and double my $1,700 car insurance. What can I do?",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "MarketWatch - Top Stories",
+          "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.4,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 21:07 MYT",
+          "publishedAt": "2026-12-10T13:07:00.000Z",
+          "tf": "Intraday",
+          "title": "Broadcom&#x2019;s stock rises as the chip maker projects doubling of revenue and analysts weigh in on mystery client",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "MarketWatch - Top Stories",
+          "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.4,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 20:47 MYT",
+          "publishedAt": "2026-12-10T12:47:00.000Z",
+          "tf": "Intraday",
+          "title": "Is AI finally catching up to Photoshop? Adobe&#x2019;s weak 2027 revenue outlook sends the stock lower.",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "MarketWatch - Top Stories",
+          "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.4,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 20:30 MYT",
+          "publishedAt": "2026-12-10T12:30:00.000Z",
+          "tf": "Intraday",
+          "title": "I&#x2019;m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "MarketWatch - Top Stories",
+          "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.4,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 20:30 MYT",
+          "publishedAt": "2026-12-10T12:30:00.000Z",
+          "tf": "Intraday",
+          "title": "COVID cases are spiking as a new &#x2018;perijove&#x2019; variant looks &#x2018;primed to infect more people&#x2019;",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "MarketWatch - Top Stories",
+          "url": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.4,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 22:16 MYT",
+          "publishedAt": "2026-12-10T14:16:48.000Z",
+          "tf": "Intraday",
+          "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "CNBC - Markets",
+          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.4,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 20:52 MYT",
+          "publishedAt": "2026-12-10T12:52:50.000Z",
+          "tf": "Intraday",
+          "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "CNBC - Markets",
+          "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.4,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 20:00 MYT",
+          "publishedAt": "2026-12-10T12:00:01.000Z",
+          "tf": "Intraday",
+          "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "CNBC - Markets",
+          "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.4,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
           "auto": true
         },
         {
@@ -6053,13 +6213,39 @@ window.NEWS_AUTO = {
     "forex": {
       "news": [
         {
-          "time": "Thu 10 Dec, 13:59 MYT",
-          "publishedAt": "2026-12-10T05:59:15.000Z",
+          "time": "Thu 10 Dec, 21:40 MYT",
+          "publishedAt": "2026-12-10T13:40:17.000Z",
           "tf": "Intraday",
-          "title": "Asia FX: Yen steadies near 161 as dollar firms after Fed hike",
+          "title": "U.S. two-year Treasury yields rise as core inflation heats up a day after Fed hike",
           "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
           "source": "Investing.com - Forex News",
-          "url": "https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107",
+          "url": "https://www.investing.com/news/forex-news/global-yields-cling-near-multimonth-lows-as-haven-flows-defy-fed-hike-5078455",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": true,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 20:12 MYT",
+          "publishedAt": "2026-12-10T12:12:19.000Z",
+          "tf": "Intraday",
+          "title": "Canadian dollar weakens as BoC signals pause",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "Investing.com - Forex News",
+          "url": "https://www.investing.com/news/forex-news/canadian-dollar-weakens-as-boc-signals-pause-5079062",
           "impact": "neutral",
           "signal": "NEUTRAL",
           "decisionState": "NEUTRAL",
@@ -6076,6 +6262,89 @@ window.NEWS_AUTO = {
           "policySide": null,
           "impactScore": 0,
           "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 18:49 MYT",
+          "publishedAt": "2026-12-10T10:49:00.000Z",
+          "tf": "Intraday",
+          "title": "RBNZ rate hike to 3% shifts NZD/AUD outlook, Citi says",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "Investing.com - Forex News",
+          "url": "https://www.investing.com/news/forex-news/rbnz-rate-hike-to-3-shifts-nzdaud-outlook-citi-says-93CH-5078735",
+          "impact": "bearish",
+          "signal": "SELL",
+          "decisionState": "DIRECTIONAL",
+          "relevance": 1,
+          "currencies": [
+            "AUD",
+            "NZD"
+          ],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": "hawkish",
+          "impactScore": -0.79,
+          "impactPct": -0.79,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 18:35 MYT",
+          "publishedAt": "2026-12-10T10:35:35.000Z",
+          "tf": "Intraday",
+          "title": "BofA warns ECB may tighten EUR liquidity with reserve requirement rise",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "Investing.com - Forex News",
+          "url": "https://www.investing.com/news/forex-news/bofa-warns-ecb-may-tighten-eur-liquidity-with-reserve-requirement-rise-93CH-5078713",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 1,
+          "currencies": [
+            "EUR"
+          ],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 18:24 MYT",
+          "publishedAt": "2026-12-10T10:24:15.000Z",
+          "tf": "Intraday",
+          "title": "Dollar reclaims footing near 21-month high after hawkish Fed hike",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "Investing.com - Forex News",
+          "url": "https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107",
+          "impact": "bearish",
+          "signal": "SELL",
+          "decisionState": "DIRECTIONAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": true,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": "hawkish",
+          "impactScore": -0.08,
+          "impactPct": -0.08,
           "auto": true
         },
         {
@@ -6183,117 +6452,10 @@ window.NEWS_AUTO = {
           "auto": true
         },
         {
-          "time": "Tue 8 Dec, 22:04 MYT",
-          "publishedAt": "2026-12-08T14:04:08.000Z",
+          "time": "Thu 10 Dec, 22:13 MYT",
+          "publishedAt": "2026-12-10T14:13:06.000Z",
           "tf": "Intraday",
-          "title": "Canadian dollar steadies as oil weighs, traders await central bank rate decisions",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "Investing.com - Forex News",
-          "url": "https://www.investing.com/news/forex-news/canadian-dollar-steadies-as-oil-weighs-traders-await-central-bank-rate-decisions-5073860",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.5,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": true,
-            "oil": true,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Tue 8 Dec, 21:29 MYT",
-          "publishedAt": "2026-12-08T13:29:32.000Z",
-          "tf": "Intraday",
-          "title": "U.S. yields edge higher ahead of auction and Fed decision",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "Investing.com - Forex News",
-          "url": "https://www.investing.com/news/forex-news/global-bonds-rally-as-rba-pause-and-tech-jitters-fuel-bids-ahead-of-fed-5072724",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.5,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": true,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Tue 8 Dec, 19:20 MYT",
-          "publishedAt": "2026-12-08T11:20:10.000Z",
-          "tf": "Intraday",
-          "title": "Sterling today: Pound steady as dollar braces for Fed decision",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "Investing.com - Forex News",
-          "url": "https://www.investing.com/news/forex-news/sterling-today-pound-steady-as-dollar-braces-for-fed-decision-5073145",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.5,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": true,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Tue 8 Dec, 18:39 MYT",
-          "publishedAt": "2026-12-08T10:39:03.000Z",
-          "tf": "Intraday",
-          "title": "Citi sees USD/JPY intervention likely below 164 level",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "Investing.com - Forex News",
-          "url": "https://www.investing.com/news/forex-news/citi-sees-usdjpy-intervention-likely-below-164-level-93CH-5072995",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 1,
-          "currencies": [
-            "USD",
-            "JPY"
-          ],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": true,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 15:36 MYT",
-          "publishedAt": "2026-12-10T07:36:32.000Z",
-          "tf": "Intraday",
-          "title": "Oil little changed as growth in supply caps prices",
+          "title": "Oil rises as tanker attack worries offset supply pressure",
           "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
           "source": "Investing.com - Commodities & Futures",
           "url": "https://www.investing.com/news/commodities-news/oil-drifts-down-on-supply-outlook-stronger-dollar-5078025",
@@ -6316,10 +6478,62 @@ window.NEWS_AUTO = {
           "auto": true
         },
         {
-          "time": "Thu 10 Dec, 15:07 MYT",
-          "publishedAt": "2026-12-10T07:07:30.000Z",
+          "time": "Thu 10 Dec, 21:36 MYT",
+          "publishedAt": "2026-12-10T13:36:26.000Z",
           "tf": "Intraday",
-          "title": "Oil prices steady as supply outlook, U.S. inventory build weigh",
+          "title": "Papuan students stage protests in multiple Indonesian cities, calling for referendum",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "Investing.com - Commodities & Futures",
+          "url": "https://www.investing.com/news/commodities-news/papuan-students-stage-protests-in-multiple-indonesian-cities-calling-for-referendum-5078515",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 21:18 MYT",
+          "publishedAt": "2026-12-10T13:18:56.000Z",
+          "tf": "Intraday",
+          "title": "Russian aluminium stays at 97% of LME stocks in November",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "Investing.com - Commodities & Futures",
+          "url": "https://www.investing.com/news/commodities-news/russian-aluminium-stays-at-97-of-lme-stocks-in-november-93CH-5079345",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 20:56 MYT",
+          "publishedAt": "2026-12-10T12:56:28.000Z",
+          "tf": "Intraday",
+          "title": "Oil hovers around $90 with supply outlook, geopolitical tensions in focus",
           "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
           "source": "Investing.com - Commodities & Futures",
           "url": "https://www.investing.com/news/commodities-news/oil-prices-steady-as-supply-outlook-us-inventory-build-weigh-5077925",
@@ -6333,6 +6547,32 @@ window.NEWS_AUTO = {
             "yields": false,
             "usd": false,
             "oil": true,
+            "risk": true,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 19:49 MYT",
+          "publishedAt": "2026-12-10T11:49:18.000Z",
+          "tf": "Intraday",
+          "title": "Morning Bid: Fed delivers lump of coal",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "Investing.com - Commodities & Futures",
+          "url": "https://www.investing.com/news/commodities-news/morning-bid-fed-delivers-lump-of-coal-5078948",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
             "risk": false,
             "crypto": false
           },
@@ -6342,13 +6582,65 @@ window.NEWS_AUTO = {
           "auto": true
         },
         {
-          "time": "Thu 10 Dec, 09:18 MYT",
-          "publishedAt": "2026-12-10T01:18:55.000Z",
+          "time": "Thu 10 Dec, 18:43 MYT",
+          "publishedAt": "2026-12-10T10:43:12.000Z",
           "tf": "Intraday",
           "title": "US House passes energy-permitting bill fixes, sending to Trump",
           "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
           "source": "Investing.com - Commodities & Futures",
           "url": "https://www.investing.com/news/commodities-news/us-house-passes-energypermitting-bill-fixes-sending-to-trump-5077952",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 17:57 MYT",
+          "publishedAt": "2026-12-10T09:57:18.000Z",
+          "tf": "Intraday",
+          "title": "Europe gas claws back from 2-month lows on sub-60% storage drain",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "Investing.com - Commodities & Futures",
+          "url": "https://www.investing.com/news/commodities-news/europe-gas-claws-back-from-2month-lows-on-sub60-storage-drain-5078582",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 16:24 MYT",
+          "publishedAt": "2026-12-10T08:24:24.000Z",
+          "tf": "Intraday",
+          "title": "’Loss of innocence’: Saudis adjust to life in the shadow of war",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "Investing.com - Commodities & Futures",
+          "url": "https://www.investing.com/news/commodities-news/loss-of-innocence-saudis-adjust-to-life-in-the-shadow-of-war-5077110",
           "impact": "neutral",
           "signal": "NEUTRAL",
           "decisionState": "NEUTRAL",
@@ -6420,294 +6712,8 @@ window.NEWS_AUTO = {
           "auto": true
         },
         {
-          "time": "Thu 10 Dec, 06:19 MYT",
-          "publishedAt": "2026-12-09T22:19:17.000Z",
-          "tf": "Intraday",
-          "title": "Brent settles lower as solid U.S. crude build offsets tanker attacks",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "Investing.com - Commodities & Futures",
-          "url": "https://www.investing.com/news/commodities-news/oil-steadies-as-traders-weigh-tanker-attacks-against-supply-glut-concerns-5075212",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.5,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": true,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 05:56 MYT",
-          "publishedAt": "2026-12-09T21:56:20.000Z",
-          "tf": "Intraday",
-          "title": "ICE canola futures edge up as weaker Canadian dollar lends support",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "Investing.com - Commodities & Futures",
-          "url": "https://www.investing.com/news/commodities-news/ice-canola-futures-edge-up-as-weaker-canadian-dollar-lends-support-93CH-5077605",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.5,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": true,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 05:23 MYT",
-          "publishedAt": "2026-12-09T21:23:57.000Z",
-          "tf": "Intraday",
-          "title": "US wheat futures hit contract lows as global supply weighs",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "Investing.com - Commodities & Futures",
-          "url": "https://www.investing.com/news/commodities-news/us-wheat-futures-hit-contract-lows-as-global-supply-weighs-93CH-5077475",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.5,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 04:30 MYT",
-          "publishedAt": "2026-12-09T20:30:35.000Z",
-          "tf": "Intraday",
-          "title": "Oil settles $1 lower on hefty US crude stock build",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "Investing.com - Commodities & Futures",
-          "url": "https://www.investing.com/news/commodities-news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise-5075188",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.5,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": true,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 03:21 MYT",
-          "publishedAt": "2026-12-09T19:21:33.000Z",
-          "tf": "Intraday",
-          "title": "Gold slides as Fed rate hike and outlook for further tightening hit bullion",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "Investing.com - Commodities & Futures",
-          "url": "https://www.investing.com/news/commodities-news/gold-prices-steady-as-traders-await-fed-decision-assess-2027-rate-outlook-5075189",
-          "impact": "bearish",
-          "signal": "SELL",
-          "decisionState": "DIRECTIONAL",
-          "relevance": 0.5,
-          "currencies": [],
-          "drivers": {
-            "gold": true,
-            "yields": false,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": "hawkish",
-          "impactScore": -0.13,
-          "impactPct": -0.13,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 10:00 MYT",
-          "publishedAt": "2026-12-10T02:00:00.000Z",
-          "tf": "Intraday",
-          "title": "I&#x2019;m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "MarketWatch - Top Stories",
-          "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.5,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 09:45 MYT",
-          "publishedAt": "2026-12-10T01:45:00.000Z",
-          "tf": "Intraday",
-          "title": "I&#x2019;m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "MarketWatch - Top Stories",
-          "url": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.5,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 09:05 MYT",
-          "publishedAt": "2026-12-10T01:05:00.000Z",
-          "tf": "Intraday",
-          "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "MarketWatch - Top Stories",
-          "url": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.5,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 09:04 MYT",
-          "publishedAt": "2026-12-10T01:04:00.000Z",
-          "tf": "Intraday",
-          "title": "Broadcom&#x2019;s stock rises as the chip maker expects revenue to double",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "MarketWatch - Top Stories",
-          "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.5,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 09:03 MYT",
-          "publishedAt": "2026-12-10T01:03:00.000Z",
-          "tf": "Intraday",
-          "title": "Adobe&#x2019;s stock falls as weak outlook adds to the software sector&#x2019;s gloom",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "MarketWatch - Top Stories",
-          "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.5,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 07:24 MYT",
-          "publishedAt": "2026-12-09T23:24:00.000Z",
-          "tf": "Intraday",
-          "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already &#x2018;postquantum resilient&#x2019;",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "MarketWatch - Top Stories",
-          "url": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.5,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": true
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 06:52 MYT",
-          "publishedAt": "2026-12-09T22:52:00.000Z",
+          "time": "Thu 10 Dec, 22:17 MYT",
+          "publishedAt": "2026-12-10T14:17:00.000Z",
           "tf": "Intraday",
           "title": "Jensen Huang&#x2019;s Nvidia pay is now just $1 &#x2014; while his fellow executives get big bonuses if they stay on",
           "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
@@ -6732,39 +6738,13 @@ window.NEWS_AUTO = {
           "auto": true
         },
         {
-          "time": "Thu 10 Dec, 06:38 MYT",
-          "publishedAt": "2026-12-09T22:38:00.000Z",
+          "time": "Thu 10 Dec, 21:46 MYT",
+          "publishedAt": "2026-12-10T13:46:00.000Z",
           "tf": "Intraday",
-          "title": "Microsoft&#x2019;s stock just had its worst day since June. Here&#x2019;s why.",
+          "title": "As Congress grills Nvidia&#x2019;s CEO, these lawmakers are estimated to be the biggest owners of the company&#x2019;s stock",
           "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
           "source": "MarketWatch - Top Stories",
-          "url": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
-          "impact": "neutral",
-          "signal": "NEUTRAL",
-          "decisionState": "NEUTRAL",
-          "relevance": 0.5,
-          "currencies": [],
-          "drivers": {
-            "gold": false,
-            "yields": false,
-            "usd": false,
-            "oil": false,
-            "risk": false,
-            "crypto": false
-          },
-          "policySide": null,
-          "impactScore": 0,
-          "impactPct": 0,
-          "auto": true
-        },
-        {
-          "time": "Thu 10 Dec, 06:33 MYT",
-          "publishedAt": "2026-12-09T22:33:00.000Z",
-          "tf": "Intraday",
-          "title": "More dads are using paternity leave to save their families thousands of dollars &#x2014; but they still have to win the &#x2018;boss lottery&#x2019;",
-          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
-          "source": "MarketWatch - Top Stories",
-          "url": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
+          "url": "https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories",
           "impact": "neutral",
           "signal": "NEUTRAL",
           "decisionState": "NEUTRAL",
@@ -6784,16 +6764,42 @@ window.NEWS_AUTO = {
           "auto": true
         },
         {
-          "time": "Thu 10 Dec, 06:27 MYT",
-          "publishedAt": "2026-12-09T22:27:00.000Z",
+          "time": "Thu 10 Dec, 21:45 MYT",
+          "publishedAt": "2026-12-10T13:45:00.000Z",
           "tf": "Intraday",
-          "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+          "title": "Gold failed as a safe haven in 2026 &#x2014; Morgan Stanley still calls it the top commodity pick for 2027",
           "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
           "source": "MarketWatch - Top Stories",
-          "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
-          "impact": "bearish",
-          "signal": "SELL",
-          "decisionState": "DIRECTIONAL",
+          "url": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": true,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": true,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 21:30 MYT",
+          "publishedAt": "2026-12-10T13:30:00.000Z",
+          "tf": "Intraday",
+          "title": "My brother stole $550,000 from our dying mother in hospital &#x2014; right in front of me. Don&#x2019;t let this happen to you.",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "MarketWatch - Top Stories",
+          "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
           "relevance": 0.5,
           "currencies": [],
           "drivers": {
@@ -6804,9 +6810,243 @@ window.NEWS_AUTO = {
             "risk": false,
             "crypto": false
           },
-          "policySide": "hawkish",
-          "impactScore": -0.19,
-          "impactPct": -0.19,
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 21:15 MYT",
+          "publishedAt": "2026-12-10T13:15:00.000Z",
+          "tf": "Intraday",
+          "title": "&#x2018;I work full-time&#x2019;: I&#x2019;m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "MarketWatch - Top Stories",
+          "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 21:15 MYT",
+          "publishedAt": "2026-12-10T13:15:00.000Z",
+          "tf": "Intraday",
+          "title": "&#x2018;I&#x2019;m tired of being gouged&#x2019;: Buying an SUV could break my &#x2018;rate lock&#x2019; and double my $1,700 car insurance. What can I do?",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "MarketWatch - Top Stories",
+          "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 21:07 MYT",
+          "publishedAt": "2026-12-10T13:07:00.000Z",
+          "tf": "Intraday",
+          "title": "Broadcom&#x2019;s stock rises as the chip maker projects doubling of revenue and analysts weigh in on mystery client",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "MarketWatch - Top Stories",
+          "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 20:47 MYT",
+          "publishedAt": "2026-12-10T12:47:00.000Z",
+          "tf": "Intraday",
+          "title": "Is AI finally catching up to Photoshop? Adobe&#x2019;s weak 2027 revenue outlook sends the stock lower.",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "MarketWatch - Top Stories",
+          "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 20:30 MYT",
+          "publishedAt": "2026-12-10T12:30:00.000Z",
+          "tf": "Intraday",
+          "title": "I&#x2019;m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "MarketWatch - Top Stories",
+          "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 20:30 MYT",
+          "publishedAt": "2026-12-10T12:30:00.000Z",
+          "tf": "Intraday",
+          "title": "COVID cases are spiking as a new &#x2018;perijove&#x2019; variant looks &#x2018;primed to infect more people&#x2019;",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "MarketWatch - Top Stories",
+          "url": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 22:16 MYT",
+          "publishedAt": "2026-12-10T14:16:48.000Z",
+          "tf": "Intraday",
+          "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "CNBC - Markets",
+          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 20:52 MYT",
+          "publishedAt": "2026-12-10T12:52:50.000Z",
+          "tf": "Intraday",
+          "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "CNBC - Markets",
+          "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
+          "auto": true
+        },
+        {
+          "time": "Thu 10 Dec, 20:00 MYT",
+          "publishedAt": "2026-12-10T12:00:01.000Z",
+          "tf": "Intraday",
+          "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+          "summary": "Country/currency-aware classification. Direction requires instrument relevance and checks observed market reaction for conflicts.",
+          "source": "CNBC - Markets",
+          "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+          "impact": "neutral",
+          "signal": "NEUTRAL",
+          "decisionState": "NEUTRAL",
+          "relevance": 0.5,
+          "currencies": [],
+          "drivers": {
+            "gold": false,
+            "yields": false,
+            "usd": false,
+            "oil": false,
+            "risk": false,
+            "crypto": false
+          },
+          "policySide": null,
+          "impactScore": 0,
+          "impactPct": 0,
           "auto": true
         },
         {
@@ -7022,1867 +7262,1867 @@ window.NEWS_AUTO = {
     }
   },
   "priceTrack": {
-    "pending": 91,
+    "pending": 43,
     "resultsRecent": [
       {
-        "key": "news:forex:Japanese Yen edges lower as US CPI inflation data looms",
+        "key": "news:forex:Dollar steadies after losses as U.S. inflation data reinforces rate-hike bets",
         "tabId": "forex",
         "kind": "news",
-        "title": "Japanese Yen edges lower as US CPI inflation data looms",
-        "url": "https://www.fxstreet.com/news/japanese-yen-edges-lower-as-us-cpi-inflation-data-looms-202611100649",
-        "impactScore": -0.15,
+        "title": "Dollar steadies after losses as U.S. inflation data reinforces rate-hike bets",
+        "url": "https://www.investing.com/news/forex-news/asia-fx-subdued-dollar-holds-losses-ahead-of-us-inflation-data-5014050",
+        "impactScore": -0.08,
         "priceSource": "yahoo:EURUSD=X",
         "priceSymbol": "EURUSD=X",
-        "priceAtDetect": 1.1235,
-        "createdAt": "2026-11-10T07:16:47.655Z",
+        "priceAtDetect": 1.1192,
+        "createdAt": "2026-11-10T14:16:55.799Z",
         "checkpoints": [
           {
             "key": "M1",
             "minutes": 1,
-            "dueAt": "2026-11-10T07:17:47.655Z",
-            "capturedAt": "2026-11-10T07:46:47.660Z",
-            "price": 1.1242,
-            "realizedPct": 0.062
+            "dueAt": "2026-11-10T14:17:55.799Z",
+            "capturedAt": "2026-11-10T14:46:55.948Z",
+            "price": 1.1187,
+            "realizedPct": -0.045
           },
           {
             "key": "M5",
             "minutes": 5,
-            "dueAt": "2026-11-10T07:21:47.655Z",
-            "capturedAt": "2026-11-10T07:46:47.660Z",
-            "price": 1.1242,
-            "realizedPct": 0.062
+            "dueAt": "2026-11-10T14:21:55.799Z",
+            "capturedAt": "2026-11-10T14:46:55.948Z",
+            "price": 1.1187,
+            "realizedPct": -0.045
           },
           {
             "key": "M15",
             "minutes": 15,
-            "dueAt": "2026-11-10T07:31:47.655Z",
-            "capturedAt": "2026-11-10T07:46:47.660Z",
-            "price": 1.1242,
-            "realizedPct": 0.062
+            "dueAt": "2026-11-10T14:31:55.799Z",
+            "capturedAt": "2026-11-10T14:46:55.948Z",
+            "price": 1.1187,
+            "realizedPct": -0.045
           },
           {
             "key": "M30",
             "minutes": 30,
-            "dueAt": "2026-11-10T07:46:47.655Z",
-            "capturedAt": "2026-11-10T07:46:47.660Z",
-            "price": 1.1242,
-            "realizedPct": 0.062
+            "dueAt": "2026-11-10T14:46:55.799Z",
+            "capturedAt": "2026-11-10T14:46:55.948Z",
+            "price": 1.1187,
+            "realizedPct": -0.045
           },
           {
             "key": "H1",
             "minutes": 60,
-            "dueAt": "2026-11-10T08:16:47.655Z",
-            "capturedAt": "2026-11-10T08:16:48.964Z",
-            "price": 1.1244,
-            "realizedPct": 0.08
+            "dueAt": "2026-11-10T15:16:55.799Z",
+            "capturedAt": "2026-11-10T15:16:56.360Z",
+            "price": 1.1182,
+            "realizedPct": -0.089
           },
           {
             "key": "H4",
             "minutes": 240,
-            "dueAt": "2026-11-10T11:16:47.655Z",
-            "capturedAt": "2026-11-10T11:16:52.262Z",
-            "price": 1.1226,
-            "realizedPct": -0.08
+            "dueAt": "2026-11-10T18:16:55.799Z",
+            "capturedAt": "2026-11-10T18:46:56.714Z",
+            "price": 1.1166,
+            "realizedPct": -0.232
           },
           {
             "key": "D1",
             "minutes": 1440,
-            "dueAt": "2026-11-11T07:16:47.655Z",
-            "capturedAt": "2026-11-11T07:30:22.675Z",
-            "price": 1.1158,
-            "realizedPct": -0.685
+            "dueAt": "2026-11-11T14:16:55.799Z",
+            "capturedAt": "2026-11-12T03:33:53.818Z",
+            "price": 1.1078,
+            "realizedPct": -1.019
           },
           {
             "key": "W1",
             "minutes": 10080,
-            "dueAt": "2026-11-17T07:16:47.655Z",
-            "capturedAt": "2026-11-17T07:19:34.220Z",
-            "price": 1.1007,
-            "realizedPct": -2.029
+            "dueAt": "2026-11-17T14:16:55.799Z",
+            "capturedAt": "2026-11-17T14:19:49.300Z",
+            "price": 1.0991,
+            "realizedPct": -1.796
           },
           {
             "key": "MN1",
             "minutes": 43200,
-            "dueAt": "2026-12-10T07:16:47.655Z",
-            "capturedAt": "2026-12-10T08:00:27.391Z",
-            "price": 1.0868,
-            "realizedPct": -3.267
+            "dueAt": "2026-12-10T14:16:55.799Z",
+            "capturedAt": "2026-12-10T14:26:06.325Z",
+            "price": 1.0841,
+            "realizedPct": -3.136
           }
         ],
         "reaction": {
           "state": "COMPLETE",
-          "mfePct": 0.08,
-          "maePct": -3.267
+          "mfePct": -0.045,
+          "maePct": -3.136
         },
-        "completedAt": "2026-12-10T08:00:27.391Z"
+        "completedAt": "2026-12-10T14:26:06.325Z"
       },
       {
-        "key": "news:crypto:Japanese Yen edges lower as US CPI inflation data looms",
+        "key": "news:crypto:Dollar steadies after losses as U.S. inflation data reinforces rate-hike bets",
         "tabId": "crypto",
         "kind": "news",
-        "title": "Japanese Yen edges lower as US CPI inflation data looms",
-        "url": "https://www.fxstreet.com/news/japanese-yen-edges-lower-as-us-cpi-inflation-data-looms-202611100649",
+        "title": "Dollar steadies after losses as U.S. inflation data reinforces rate-hike bets",
+        "url": "https://www.investing.com/news/forex-news/asia-fx-subdued-dollar-holds-losses-ahead-of-us-inflation-data-5014050",
         "impactScore": -0.14,
         "priceSource": "coinbase:BTC-USD",
         "priceSymbol": "BTC-USD",
-        "priceAtDetect": 74626.89,
-        "createdAt": "2026-11-10T07:16:47.655Z",
+        "priceAtDetect": 73746,
+        "createdAt": "2026-11-10T14:16:55.799Z",
         "checkpoints": [
           {
             "key": "M1",
             "minutes": 1,
-            "dueAt": "2026-11-10T07:17:47.655Z",
-            "capturedAt": "2026-11-10T07:46:47.660Z",
-            "price": 74865.38,
-            "realizedPct": 0.32
+            "dueAt": "2026-11-10T14:17:55.799Z",
+            "capturedAt": "2026-11-10T14:46:55.948Z",
+            "price": 74087.33,
+            "realizedPct": 0.463
           },
           {
             "key": "M5",
             "minutes": 5,
-            "dueAt": "2026-11-10T07:21:47.655Z",
-            "capturedAt": "2026-11-10T07:46:47.660Z",
-            "price": 74865.38,
-            "realizedPct": 0.32
+            "dueAt": "2026-11-10T14:21:55.799Z",
+            "capturedAt": "2026-11-10T14:46:55.948Z",
+            "price": 74087.33,
+            "realizedPct": 0.463
           },
           {
             "key": "M15",
             "minutes": 15,
-            "dueAt": "2026-11-10T07:31:47.655Z",
-            "capturedAt": "2026-11-10T07:46:47.660Z",
-            "price": 74865.38,
-            "realizedPct": 0.32
+            "dueAt": "2026-11-10T14:31:55.799Z",
+            "capturedAt": "2026-11-10T14:46:55.948Z",
+            "price": 74087.33,
+            "realizedPct": 0.463
           },
           {
             "key": "M30",
             "minutes": 30,
-            "dueAt": "2026-11-10T07:46:47.655Z",
-            "capturedAt": "2026-11-10T07:46:47.660Z",
-            "price": 74865.38,
-            "realizedPct": 0.32
+            "dueAt": "2026-11-10T14:46:55.799Z",
+            "capturedAt": "2026-11-10T14:46:55.948Z",
+            "price": 74087.33,
+            "realizedPct": 0.463
           },
           {
             "key": "H1",
             "minutes": 60,
-            "dueAt": "2026-11-10T08:16:47.655Z",
-            "capturedAt": "2026-11-10T08:16:48.964Z",
-            "price": 74666.67,
-            "realizedPct": 0.053
+            "dueAt": "2026-11-10T15:16:55.799Z",
+            "capturedAt": "2026-11-10T15:16:56.360Z",
+            "price": 74248.36,
+            "realizedPct": 0.681
           },
           {
             "key": "H4",
             "minutes": 240,
-            "dueAt": "2026-11-10T11:16:47.655Z",
-            "capturedAt": "2026-11-10T11:16:52.262Z",
-            "price": 74297.85,
-            "realizedPct": -0.441
+            "dueAt": "2026-11-10T18:16:55.799Z",
+            "capturedAt": "2026-11-10T18:46:56.714Z",
+            "price": 73414.78,
+            "realizedPct": -0.449
           },
           {
             "key": "D1",
             "minutes": 1440,
-            "dueAt": "2026-11-11T07:16:47.655Z",
-            "capturedAt": "2026-11-11T07:30:22.675Z",
-            "price": 73807.58,
-            "realizedPct": -1.098
+            "dueAt": "2026-11-11T14:16:55.799Z",
+            "capturedAt": "2026-11-12T03:33:53.818Z",
+            "price": 73697.98,
+            "realizedPct": -0.065
           },
           {
             "key": "W1",
             "minutes": 10080,
-            "dueAt": "2026-11-17T07:16:47.655Z",
-            "capturedAt": "2026-11-17T07:19:34.220Z",
-            "price": 64555.11,
-            "realizedPct": -13.496
+            "dueAt": "2026-11-17T14:16:55.799Z",
+            "capturedAt": "2026-11-17T14:19:49.300Z",
+            "price": 64945.27,
+            "realizedPct": -11.934
           },
           {
             "key": "MN1",
             "minutes": 43200,
-            "dueAt": "2026-12-10T07:16:47.655Z",
-            "capturedAt": "2026-12-10T08:00:27.391Z",
-            "price": 48406.65,
-            "realizedPct": -35.135
+            "dueAt": "2026-12-10T14:16:55.799Z",
+            "capturedAt": "2026-12-10T14:26:06.325Z",
+            "price": 48342.05,
+            "realizedPct": -34.448
           }
         ],
         "reaction": {
           "state": "COMPLETE",
-          "mfePct": 0.32,
-          "maePct": -35.135
+          "mfePct": 0.681,
+          "maePct": -34.448
         },
-        "completedAt": "2026-12-10T08:00:27.391Z"
+        "completedAt": "2026-12-10T14:26:06.325Z"
       },
       {
-        "key": "news:gold:Japanese Yen edges lower as US CPI inflation data looms",
+        "key": "news:gold:Dollar steadies after losses as U.S. inflation data reinforces rate-hike bets",
         "tabId": "gold",
         "kind": "news",
-        "title": "Japanese Yen edges lower as US CPI inflation data looms",
-        "url": "https://www.fxstreet.com/news/japanese-yen-edges-lower-as-us-cpi-inflation-data-looms-202611100649",
+        "title": "Dollar steadies after losses as U.S. inflation data reinforces rate-hike bets",
+        "url": "https://www.investing.com/news/forex-news/asia-fx-subdued-dollar-holds-losses-ahead-of-us-inflation-data-5014050",
         "impactScore": -0.12,
         "priceSource": "yahoo:GC=F",
         "priceSymbol": "GC=F",
-        "priceAtDetect": 4130.8,
-        "createdAt": "2026-11-10T07:16:47.655Z",
+        "priceAtDetect": 4063.3,
+        "createdAt": "2026-11-10T14:16:55.799Z",
         "checkpoints": [
           {
             "key": "M1",
             "minutes": 1,
-            "dueAt": "2026-11-10T07:17:47.655Z",
-            "capturedAt": "2026-11-10T07:46:47.660Z",
-            "price": 4125,
-            "realizedPct": -0.14
+            "dueAt": "2026-11-10T14:17:55.799Z",
+            "capturedAt": "2026-11-10T14:46:55.948Z",
+            "price": 4052.8,
+            "realizedPct": -0.258
           },
           {
             "key": "M5",
             "minutes": 5,
-            "dueAt": "2026-11-10T07:21:47.655Z",
-            "capturedAt": "2026-11-10T07:46:47.660Z",
-            "price": 4125,
-            "realizedPct": -0.14
+            "dueAt": "2026-11-10T14:21:55.799Z",
+            "capturedAt": "2026-11-10T14:46:55.948Z",
+            "price": 4052.8,
+            "realizedPct": -0.258
           },
           {
             "key": "M15",
             "minutes": 15,
-            "dueAt": "2026-11-10T07:31:47.655Z",
-            "capturedAt": "2026-11-10T07:46:47.660Z",
-            "price": 4125,
-            "realizedPct": -0.14
+            "dueAt": "2026-11-10T14:31:55.799Z",
+            "capturedAt": "2026-11-10T14:46:55.948Z",
+            "price": 4052.8,
+            "realizedPct": -0.258
           },
           {
             "key": "M30",
             "minutes": 30,
-            "dueAt": "2026-11-10T07:46:47.655Z",
-            "capturedAt": "2026-11-10T07:46:47.660Z",
-            "price": 4125,
-            "realizedPct": -0.14
+            "dueAt": "2026-11-10T14:46:55.799Z",
+            "capturedAt": "2026-11-10T14:46:55.948Z",
+            "price": 4052.8,
+            "realizedPct": -0.258
           },
           {
             "key": "H1",
             "minutes": 60,
-            "dueAt": "2026-11-10T08:16:47.655Z",
-            "capturedAt": "2026-11-10T08:16:48.964Z",
-            "price": 4124.5,
-            "realizedPct": -0.153
+            "dueAt": "2026-11-10T15:16:55.799Z",
+            "capturedAt": "2026-11-10T15:16:56.360Z",
+            "price": 4054.8,
+            "realizedPct": -0.209
           },
           {
             "key": "H4",
             "minutes": 240,
-            "dueAt": "2026-11-10T11:16:47.655Z",
-            "capturedAt": "2026-11-10T11:16:52.262Z",
-            "price": 4077.1,
-            "realizedPct": -1.3
+            "dueAt": "2026-11-10T18:16:55.799Z",
+            "capturedAt": "2026-11-10T18:46:56.714Z",
+            "price": 4036.7,
+            "realizedPct": -0.655
           },
           {
             "key": "D1",
             "minutes": 1440,
-            "dueAt": "2026-11-11T07:16:47.655Z",
-            "capturedAt": "2026-11-11T07:30:22.675Z",
-            "price": 4072.4,
-            "realizedPct": -1.414
+            "dueAt": "2026-11-11T14:16:55.799Z",
+            "capturedAt": "2026-11-12T03:33:53.818Z",
+            "price": 3983.4,
+            "realizedPct": -1.966
           },
           {
             "key": "W1",
             "minutes": 10080,
-            "dueAt": "2026-11-17T07:16:47.655Z",
-            "capturedAt": "2026-11-17T07:19:34.220Z",
-            "price": 3879.4,
-            "realizedPct": -6.086
+            "dueAt": "2026-11-17T14:16:55.799Z",
+            "capturedAt": "2026-11-17T14:19:49.300Z",
+            "price": 3859.3,
+            "realizedPct": -5.021
           },
           {
             "key": "MN1",
             "minutes": 43200,
-            "dueAt": "2026-12-10T07:16:47.655Z",
-            "capturedAt": "2026-12-10T08:00:27.391Z",
-            "price": 3794.4,
-            "realizedPct": -8.144
+            "dueAt": "2026-12-10T14:16:55.799Z",
+            "capturedAt": "2026-12-10T14:26:06.325Z",
+            "price": 3795.4,
+            "realizedPct": -6.593
           }
         ],
         "reaction": {
           "state": "COMPLETE",
-          "mfePct": -0.14,
-          "maePct": -8.144
+          "mfePct": -0.209,
+          "maePct": -6.593
         },
-        "completedAt": "2026-12-10T08:00:27.391Z"
+        "completedAt": "2026-12-10T14:26:06.325Z"
       },
       {
-        "key": "news:forex:Japanese Yen weakens after dismal Household Spending data; hawkish BoJ limits losses",
+        "key": "news:forex:Australian Dollar slips toward 0.6900 as Fed rate hike expectations rise",
         "tabId": "forex",
         "kind": "news",
-        "title": "Japanese Yen weakens after dismal Household Spending data; hawkish BoJ limits losses",
-        "url": "https://www.fxstreet.com/news/japanese-yen-weakens-after-dismal-household-spending-data-hawkish-boj-limits-losses-202611100122",
-        "impactScore": -0.45,
-        "priceSource": "yahoo:EURUSD=X",
-        "priceSymbol": "EURUSD=X",
-        "priceAtDetect": 1.1223,
-        "createdAt": "2026-11-10T02:16:42.795Z",
-        "checkpoints": [
-          {
-            "key": "M1",
-            "minutes": 1,
-            "dueAt": "2026-11-10T02:17:42.795Z",
-            "capturedAt": "2026-11-10T02:46:42.956Z",
-            "price": 1.1222,
-            "realizedPct": -0.009
-          },
-          {
-            "key": "M5",
-            "minutes": 5,
-            "dueAt": "2026-11-10T02:21:42.795Z",
-            "capturedAt": "2026-11-10T02:46:42.956Z",
-            "price": 1.1222,
-            "realizedPct": -0.009
-          },
-          {
-            "key": "M15",
-            "minutes": 15,
-            "dueAt": "2026-11-10T02:31:42.795Z",
-            "capturedAt": "2026-11-10T02:46:42.956Z",
-            "price": 1.1222,
-            "realizedPct": -0.009
-          },
-          {
-            "key": "M30",
-            "minutes": 30,
-            "dueAt": "2026-11-10T02:46:42.795Z",
-            "capturedAt": "2026-11-10T02:46:42.956Z",
-            "price": 1.1222,
-            "realizedPct": -0.009
-          },
-          {
-            "key": "H1",
-            "minutes": 60,
-            "dueAt": "2026-11-10T03:16:42.795Z",
-            "capturedAt": "2026-11-10T03:16:43.679Z",
-            "price": 1.1223,
-            "realizedPct": 0
-          },
-          {
-            "key": "H4",
-            "minutes": 240,
-            "dueAt": "2026-11-10T06:16:42.795Z",
-            "capturedAt": "2026-11-10T06:16:46.267Z",
-            "price": 1.1232,
-            "realizedPct": 0.08
-          },
-          {
-            "key": "D1",
-            "minutes": 1440,
-            "dueAt": "2026-11-11T02:16:42.795Z",
-            "capturedAt": "2026-11-11T02:30:21.460Z",
-            "price": 1.1169,
-            "realizedPct": -0.481
-          },
-          {
-            "key": "W1",
-            "minutes": 10080,
-            "dueAt": "2026-11-17T02:16:42.795Z",
-            "capturedAt": "2026-11-17T02:19:29.148Z",
-            "price": 1.1001,
-            "realizedPct": -1.978
-          },
-          {
-            "key": "MN1",
-            "minutes": 43200,
-            "dueAt": "2026-12-10T02:16:42.795Z",
-            "capturedAt": "2026-12-10T08:00:27.391Z",
-            "price": 1.0868,
-            "realizedPct": -3.163
-          }
-        ],
-        "reaction": {
-          "state": "COMPLETE",
-          "mfePct": 0.08,
-          "maePct": -3.163
-        },
-        "completedAt": "2026-12-10T08:00:27.391Z"
-      },
-      {
-        "key": "news:crypto:Japanese Yen weakens after dismal Household Spending data; hawkish BoJ limits losses",
-        "tabId": "crypto",
-        "kind": "news",
-        "title": "Japanese Yen weakens after dismal Household Spending data; hawkish BoJ limits losses",
-        "url": "https://www.fxstreet.com/news/japanese-yen-weakens-after-dismal-household-spending-data-hawkish-boj-limits-losses-202611100122",
-        "impactScore": -0.41,
-        "priceSource": "coinbase:BTC-USD",
-        "priceSymbol": "BTC-USD",
-        "priceAtDetect": 74872.25,
-        "createdAt": "2026-11-10T02:16:42.795Z",
-        "checkpoints": [
-          {
-            "key": "M1",
-            "minutes": 1,
-            "dueAt": "2026-11-10T02:17:42.795Z",
-            "capturedAt": "2026-11-10T02:46:42.956Z",
-            "price": 74772.55,
-            "realizedPct": -0.133
-          },
-          {
-            "key": "M5",
-            "minutes": 5,
-            "dueAt": "2026-11-10T02:21:42.795Z",
-            "capturedAt": "2026-11-10T02:46:42.956Z",
-            "price": 74772.55,
-            "realizedPct": -0.133
-          },
-          {
-            "key": "M15",
-            "minutes": 15,
-            "dueAt": "2026-11-10T02:31:42.795Z",
-            "capturedAt": "2026-11-10T02:46:42.956Z",
-            "price": 74772.55,
-            "realizedPct": -0.133
-          },
-          {
-            "key": "M30",
-            "minutes": 30,
-            "dueAt": "2026-11-10T02:46:42.795Z",
-            "capturedAt": "2026-11-10T02:46:42.956Z",
-            "price": 74772.55,
-            "realizedPct": -0.133
-          },
-          {
-            "key": "H1",
-            "minutes": 60,
-            "dueAt": "2026-11-10T03:16:42.795Z",
-            "capturedAt": "2026-11-10T03:16:43.679Z",
-            "price": 74708.59,
-            "realizedPct": -0.219
-          },
-          {
-            "key": "H4",
-            "minutes": 240,
-            "dueAt": "2026-11-10T06:16:42.795Z",
-            "capturedAt": "2026-11-10T06:16:46.267Z",
-            "price": 74485.56,
-            "realizedPct": -0.516
-          },
-          {
-            "key": "D1",
-            "minutes": 1440,
-            "dueAt": "2026-11-11T02:16:42.795Z",
-            "capturedAt": "2026-11-11T02:30:21.460Z",
-            "price": 73176.97,
-            "realizedPct": -2.264
-          },
-          {
-            "key": "W1",
-            "minutes": 10080,
-            "dueAt": "2026-11-17T02:16:42.795Z",
-            "capturedAt": "2026-11-17T02:19:29.148Z",
-            "price": 64658.71,
-            "realizedPct": -13.641
-          },
-          {
-            "key": "MN1",
-            "minutes": 43200,
-            "dueAt": "2026-12-10T02:16:42.795Z",
-            "capturedAt": "2026-12-10T08:00:27.391Z",
-            "price": 48406.65,
-            "realizedPct": -35.348
-          }
-        ],
-        "reaction": {
-          "state": "COMPLETE",
-          "mfePct": -0.133,
-          "maePct": -35.348
-        },
-        "completedAt": "2026-12-10T08:00:27.391Z"
-      },
-      {
-        "key": "news:gold:Japanese Yen weakens after dismal Household Spending data; hawkish BoJ limits losses",
-        "tabId": "gold",
-        "kind": "news",
-        "title": "Japanese Yen weakens after dismal Household Spending data; hawkish BoJ limits losses",
-        "url": "https://www.fxstreet.com/news/japanese-yen-weakens-after-dismal-household-spending-data-hawkish-boj-limits-losses-202611100122",
-        "impactScore": -0.36,
-        "priceSource": "yahoo:GC=F",
-        "priceSymbol": "GC=F",
-        "priceAtDetect": 4130.1,
-        "createdAt": "2026-11-10T02:16:42.795Z",
-        "checkpoints": [
-          {
-            "key": "M1",
-            "minutes": 1,
-            "dueAt": "2026-11-10T02:17:42.795Z",
-            "capturedAt": "2026-11-10T02:46:42.955Z",
-            "price": 4124.4,
-            "realizedPct": -0.138
-          },
-          {
-            "key": "M5",
-            "minutes": 5,
-            "dueAt": "2026-11-10T02:21:42.795Z",
-            "capturedAt": "2026-11-10T02:46:42.955Z",
-            "price": 4124.4,
-            "realizedPct": -0.138
-          },
-          {
-            "key": "M15",
-            "minutes": 15,
-            "dueAt": "2026-11-10T02:31:42.795Z",
-            "capturedAt": "2026-11-10T02:46:42.955Z",
-            "price": 4124.4,
-            "realizedPct": -0.138
-          },
-          {
-            "key": "M30",
-            "minutes": 30,
-            "dueAt": "2026-11-10T02:46:42.795Z",
-            "capturedAt": "2026-11-10T02:46:42.956Z",
-            "price": 4124.4,
-            "realizedPct": -0.138
-          },
-          {
-            "key": "H1",
-            "minutes": 60,
-            "dueAt": "2026-11-10T03:16:42.795Z",
-            "capturedAt": "2026-11-10T03:16:43.679Z",
-            "price": 4121.5,
-            "realizedPct": -0.208
-          },
-          {
-            "key": "H4",
-            "minutes": 240,
-            "dueAt": "2026-11-10T06:16:42.795Z",
-            "capturedAt": "2026-11-10T06:16:46.267Z",
-            "price": 4130.5,
-            "realizedPct": 0.01
-          },
-          {
-            "key": "D1",
-            "minutes": 1440,
-            "dueAt": "2026-11-11T02:16:42.795Z",
-            "capturedAt": "2026-11-11T02:30:21.460Z",
-            "price": 4049.4,
-            "realizedPct": -1.954
-          },
-          {
-            "key": "W1",
-            "minutes": 10080,
-            "dueAt": "2026-11-17T02:16:42.795Z",
-            "capturedAt": "2026-11-17T02:19:29.148Z",
-            "price": 3869.1,
-            "realizedPct": -6.319
-          },
-          {
-            "key": "MN1",
-            "minutes": 43200,
-            "dueAt": "2026-12-10T02:16:42.795Z",
-            "capturedAt": "2026-12-10T08:00:27.391Z",
-            "price": 3794.4,
-            "realizedPct": -8.128
-          }
-        ],
-        "reaction": {
-          "state": "COMPLETE",
-          "mfePct": 0.01,
-          "maePct": -8.128
-        },
-        "completedAt": "2026-12-10T08:00:27.391Z"
-      },
-      {
-        "key": "news:forex:Gold declines below $4,150 as rising Fed hike expectations outweigh US-Iran deal hopes",
-        "tabId": "forex",
-        "kind": "news",
-        "title": "Gold declines below $4,150 as rising Fed hike expectations outweigh US-Iran deal hopes",
-        "url": "https://www.fxstreet.com/news/gold-declines-below-4-150-as-rising-fed-hike-expectations-outweigh-us-iran-deal-hopes-202611100100",
+        "title": "Australian Dollar slips toward 0.6900 as Fed rate hike expectations rise",
+        "url": "https://www.fxstreet.com/news/australian-dollar-slips-toward-06900-as-fed-rate-hike-expectations-rise-202611101255",
         "impactScore": -0.15,
         "priceSource": "yahoo:EURUSD=X",
         "priceSymbol": "EURUSD=X",
-        "priceAtDetect": 1.1227,
-        "createdAt": "2026-11-10T01:16:40.988Z",
+        "priceAtDetect": 1.1192,
+        "createdAt": "2026-11-10T13:46:54.916Z",
         "checkpoints": [
           {
             "key": "M1",
             "minutes": 1,
-            "dueAt": "2026-11-10T01:17:40.988Z",
-            "capturedAt": "2026-11-10T01:46:41.224Z",
-            "price": 1.1225,
-            "realizedPct": -0.018
+            "dueAt": "2026-11-10T13:47:54.916Z",
+            "capturedAt": "2026-11-10T14:16:55.799Z",
+            "price": 1.1192,
+            "realizedPct": 0
           },
           {
             "key": "M5",
             "minutes": 5,
-            "dueAt": "2026-11-10T01:21:40.988Z",
-            "capturedAt": "2026-11-10T01:46:41.224Z",
-            "price": 1.1225,
-            "realizedPct": -0.018
+            "dueAt": "2026-11-10T13:51:54.916Z",
+            "capturedAt": "2026-11-10T14:16:55.799Z",
+            "price": 1.1192,
+            "realizedPct": 0
           },
           {
             "key": "M15",
             "minutes": 15,
-            "dueAt": "2026-11-10T01:31:40.988Z",
-            "capturedAt": "2026-11-10T01:46:41.224Z",
-            "price": 1.1225,
-            "realizedPct": -0.018
+            "dueAt": "2026-11-10T14:01:54.916Z",
+            "capturedAt": "2026-11-10T14:16:55.799Z",
+            "price": 1.1192,
+            "realizedPct": 0
           },
           {
             "key": "M30",
             "minutes": 30,
-            "dueAt": "2026-11-10T01:46:40.988Z",
-            "capturedAt": "2026-11-10T01:46:41.224Z",
-            "price": 1.1225,
-            "realizedPct": -0.018
+            "dueAt": "2026-11-10T14:16:54.916Z",
+            "capturedAt": "2026-11-10T14:16:55.799Z",
+            "price": 1.1192,
+            "realizedPct": 0
           },
           {
             "key": "H1",
             "minutes": 60,
-            "dueAt": "2026-11-10T02:16:40.988Z",
-            "capturedAt": "2026-11-10T02:16:42.794Z",
-            "price": 1.1223,
-            "realizedPct": -0.036
+            "dueAt": "2026-11-10T14:46:54.916Z",
+            "capturedAt": "2026-11-10T14:46:55.948Z",
+            "price": 1.1187,
+            "realizedPct": -0.045
           },
           {
             "key": "H4",
             "minutes": 240,
-            "dueAt": "2026-11-10T05:16:40.988Z",
-            "capturedAt": "2026-11-10T05:16:46.483Z",
-            "price": 1.123,
-            "realizedPct": 0.027
+            "dueAt": "2026-11-10T17:46:54.916Z",
+            "capturedAt": "2026-11-10T17:47:02.346Z",
+            "price": 1.1156,
+            "realizedPct": -0.322
           },
           {
             "key": "D1",
             "minutes": 1440,
-            "dueAt": "2026-11-11T01:16:40.988Z",
-            "capturedAt": "2026-11-11T01:30:20.344Z",
-            "price": 1.1167,
-            "realizedPct": -0.534
+            "dueAt": "2026-11-11T13:46:54.916Z",
+            "capturedAt": "2026-11-12T03:33:53.818Z",
+            "price": 1.1078,
+            "realizedPct": -1.019
           },
           {
             "key": "W1",
             "minutes": 10080,
-            "dueAt": "2026-11-17T01:16:40.988Z",
-            "capturedAt": "2026-11-17T01:19:28.555Z",
-            "price": 1.099,
-            "realizedPct": -2.111
+            "dueAt": "2026-11-17T13:46:54.916Z",
+            "capturedAt": "2026-11-17T13:49:47.530Z",
+            "price": 1.0983,
+            "realizedPct": -1.867
           },
           {
             "key": "MN1",
             "minutes": 43200,
-            "dueAt": "2026-12-10T01:16:40.988Z",
-            "capturedAt": "2026-12-10T08:00:27.391Z",
-            "price": 1.0868,
-            "realizedPct": -3.198
+            "dueAt": "2026-12-10T13:46:54.916Z",
+            "capturedAt": "2026-12-10T14:26:06.325Z",
+            "price": 1.0841,
+            "realizedPct": -3.136
           }
         ],
         "reaction": {
           "state": "COMPLETE",
-          "mfePct": 0.027,
-          "maePct": -3.198
+          "mfePct": 0,
+          "maePct": -3.136
         },
-        "completedAt": "2026-12-10T08:00:27.391Z"
+        "completedAt": "2026-12-10T14:26:06.325Z"
       },
       {
-        "key": "news:crypto:Gold declines below $4,150 as rising Fed hike expectations outweigh US-Iran deal hopes",
+        "key": "news:forex:25 basis points is the unanimous call for December Fed hike – Reuters poll",
+        "tabId": "forex",
+        "kind": "news",
+        "title": "25 basis points is the unanimous call for December Fed hike – Reuters poll",
+        "url": "https://www.fxstreet.com/news/25-basis-points-is-the-unanimous-call-for-december-fed-hike-reuters-poll-202611101326",
+        "impactScore": -0.08,
+        "priceSource": "yahoo:EURUSD=X",
+        "priceSymbol": "EURUSD=X",
+        "priceAtDetect": 1.1192,
+        "createdAt": "2026-11-10T13:46:54.916Z",
+        "checkpoints": [
+          {
+            "key": "M1",
+            "minutes": 1,
+            "dueAt": "2026-11-10T13:47:54.916Z",
+            "capturedAt": "2026-11-10T14:16:55.799Z",
+            "price": 1.1192,
+            "realizedPct": 0
+          },
+          {
+            "key": "M5",
+            "minutes": 5,
+            "dueAt": "2026-11-10T13:51:54.916Z",
+            "capturedAt": "2026-11-10T14:16:55.799Z",
+            "price": 1.1192,
+            "realizedPct": 0
+          },
+          {
+            "key": "M15",
+            "minutes": 15,
+            "dueAt": "2026-11-10T14:01:54.916Z",
+            "capturedAt": "2026-11-10T14:16:55.799Z",
+            "price": 1.1192,
+            "realizedPct": 0
+          },
+          {
+            "key": "M30",
+            "minutes": 30,
+            "dueAt": "2026-11-10T14:16:54.916Z",
+            "capturedAt": "2026-11-10T14:16:55.799Z",
+            "price": 1.1192,
+            "realizedPct": 0
+          },
+          {
+            "key": "H1",
+            "minutes": 60,
+            "dueAt": "2026-11-10T14:46:54.916Z",
+            "capturedAt": "2026-11-10T14:46:55.948Z",
+            "price": 1.1187,
+            "realizedPct": -0.045
+          },
+          {
+            "key": "H4",
+            "minutes": 240,
+            "dueAt": "2026-11-10T17:46:54.916Z",
+            "capturedAt": "2026-11-10T17:47:02.346Z",
+            "price": 1.1156,
+            "realizedPct": -0.322
+          },
+          {
+            "key": "D1",
+            "minutes": 1440,
+            "dueAt": "2026-11-11T13:46:54.916Z",
+            "capturedAt": "2026-11-12T03:33:53.818Z",
+            "price": 1.1078,
+            "realizedPct": -1.019
+          },
+          {
+            "key": "W1",
+            "minutes": 10080,
+            "dueAt": "2026-11-17T13:46:54.916Z",
+            "capturedAt": "2026-11-17T13:49:47.530Z",
+            "price": 1.0983,
+            "realizedPct": -1.867
+          },
+          {
+            "key": "MN1",
+            "minutes": 43200,
+            "dueAt": "2026-12-10T13:46:54.916Z",
+            "capturedAt": "2026-12-10T14:26:06.325Z",
+            "price": 1.0841,
+            "realizedPct": -3.136
+          }
+        ],
+        "reaction": {
+          "state": "COMPLETE",
+          "mfePct": 0,
+          "maePct": -3.136
+        },
+        "completedAt": "2026-12-10T14:26:06.325Z"
+      },
+      {
+        "key": "news:crypto:Australian Dollar slips toward 0.6900 as Fed rate hike expectations rise",
         "tabId": "crypto",
         "kind": "news",
-        "title": "Gold declines below $4,150 as rising Fed hike expectations outweigh US-Iran deal hopes",
-        "url": "https://www.fxstreet.com/news/gold-declines-below-4-150-as-rising-fed-hike-expectations-outweigh-us-iran-deal-hopes-202611100100",
+        "title": "Australian Dollar slips toward 0.6900 as Fed rate hike expectations rise",
+        "url": "https://www.fxstreet.com/news/australian-dollar-slips-toward-06900-as-fed-rate-hike-expectations-rise-202611101255",
         "impactScore": -0.14,
         "priceSource": "coinbase:BTC-USD",
         "priceSymbol": "BTC-USD",
-        "priceAtDetect": 75020.02,
-        "createdAt": "2026-11-10T01:16:40.988Z",
+        "priceAtDetect": 73886.48,
+        "createdAt": "2026-11-10T13:46:54.916Z",
         "checkpoints": [
           {
             "key": "M1",
             "minutes": 1,
-            "dueAt": "2026-11-10T01:17:40.988Z",
-            "capturedAt": "2026-11-10T01:46:41.224Z",
-            "price": 74903.39,
-            "realizedPct": -0.155
+            "dueAt": "2026-11-10T13:47:54.916Z",
+            "capturedAt": "2026-11-10T14:16:55.799Z",
+            "price": 73746,
+            "realizedPct": -0.19
           },
           {
             "key": "M5",
             "minutes": 5,
-            "dueAt": "2026-11-10T01:21:40.988Z",
-            "capturedAt": "2026-11-10T01:46:41.224Z",
-            "price": 74903.39,
-            "realizedPct": -0.155
+            "dueAt": "2026-11-10T13:51:54.916Z",
+            "capturedAt": "2026-11-10T14:16:55.799Z",
+            "price": 73746,
+            "realizedPct": -0.19
           },
           {
             "key": "M15",
             "minutes": 15,
-            "dueAt": "2026-11-10T01:31:40.988Z",
-            "capturedAt": "2026-11-10T01:46:41.224Z",
-            "price": 74903.39,
-            "realizedPct": -0.155
+            "dueAt": "2026-11-10T14:01:54.916Z",
+            "capturedAt": "2026-11-10T14:16:55.799Z",
+            "price": 73746,
+            "realizedPct": -0.19
           },
           {
             "key": "M30",
             "minutes": 30,
-            "dueAt": "2026-11-10T01:46:40.988Z",
-            "capturedAt": "2026-11-10T01:46:41.224Z",
-            "price": 74903.39,
-            "realizedPct": -0.155
+            "dueAt": "2026-11-10T14:16:54.916Z",
+            "capturedAt": "2026-11-10T14:16:55.799Z",
+            "price": 73746,
+            "realizedPct": -0.19
           },
           {
             "key": "H1",
             "minutes": 60,
-            "dueAt": "2026-11-10T02:16:40.988Z",
-            "capturedAt": "2026-11-10T02:16:42.794Z",
-            "price": 74872.25,
-            "realizedPct": -0.197
+            "dueAt": "2026-11-10T14:46:54.916Z",
+            "capturedAt": "2026-11-10T14:46:55.948Z",
+            "price": 74087.33,
+            "realizedPct": 0.272
           },
           {
             "key": "H4",
             "minutes": 240,
-            "dueAt": "2026-11-10T05:16:40.988Z",
-            "capturedAt": "2026-11-10T05:16:46.483Z",
-            "price": 74775.54,
-            "realizedPct": -0.326
+            "dueAt": "2026-11-10T17:46:54.916Z",
+            "capturedAt": "2026-11-10T17:47:02.346Z",
+            "price": 72922.29,
+            "realizedPct": -1.305
           },
           {
             "key": "D1",
             "minutes": 1440,
-            "dueAt": "2026-11-11T01:16:40.988Z",
-            "capturedAt": "2026-11-11T01:30:20.344Z",
-            "price": 73680.94,
-            "realizedPct": -1.785
+            "dueAt": "2026-11-11T13:46:54.916Z",
+            "capturedAt": "2026-11-12T03:33:53.818Z",
+            "price": 73697.98,
+            "realizedPct": -0.255
           },
           {
             "key": "W1",
             "minutes": 10080,
-            "dueAt": "2026-11-17T01:16:40.988Z",
-            "capturedAt": "2026-11-17T01:19:28.555Z",
-            "price": 64585.61,
-            "realizedPct": -13.909
+            "dueAt": "2026-11-17T13:46:54.916Z",
+            "capturedAt": "2026-11-17T13:49:47.530Z",
+            "price": 64878.72,
+            "realizedPct": -12.191
           },
           {
             "key": "MN1",
             "minutes": 43200,
-            "dueAt": "2026-12-10T01:16:40.988Z",
-            "capturedAt": "2026-12-10T08:00:27.391Z",
-            "price": 48406.65,
-            "realizedPct": -35.475
+            "dueAt": "2026-12-10T13:46:54.916Z",
+            "capturedAt": "2026-12-10T14:26:06.325Z",
+            "price": 48342.05,
+            "realizedPct": -34.573
           }
         ],
         "reaction": {
           "state": "COMPLETE",
-          "mfePct": -0.155,
-          "maePct": -35.475
+          "mfePct": 0.272,
+          "maePct": -34.573
         },
-        "completedAt": "2026-12-10T08:00:27.391Z"
+        "completedAt": "2026-12-10T14:26:06.325Z"
       },
       {
-        "key": "news:gold:Gold declines below $4,150 as rising Fed hike expectations outweigh US-Iran deal hopes",
+        "key": "news:crypto:25 basis points is the unanimous call for December Fed hike – Reuters poll",
+        "tabId": "crypto",
+        "kind": "news",
+        "title": "25 basis points is the unanimous call for December Fed hike – Reuters poll",
+        "url": "https://www.fxstreet.com/news/25-basis-points-is-the-unanimous-call-for-december-fed-hike-reuters-poll-202611101326",
+        "impactScore": -0.08,
+        "priceSource": "coinbase:BTC-USD",
+        "priceSymbol": "BTC-USD",
+        "priceAtDetect": 73886.48,
+        "createdAt": "2026-11-10T13:46:54.916Z",
+        "checkpoints": [
+          {
+            "key": "M1",
+            "minutes": 1,
+            "dueAt": "2026-11-10T13:47:54.916Z",
+            "capturedAt": "2026-11-10T14:16:55.799Z",
+            "price": 73746,
+            "realizedPct": -0.19
+          },
+          {
+            "key": "M5",
+            "minutes": 5,
+            "dueAt": "2026-11-10T13:51:54.916Z",
+            "capturedAt": "2026-11-10T14:16:55.799Z",
+            "price": 73746,
+            "realizedPct": -0.19
+          },
+          {
+            "key": "M15",
+            "minutes": 15,
+            "dueAt": "2026-11-10T14:01:54.916Z",
+            "capturedAt": "2026-11-10T14:16:55.799Z",
+            "price": 73746,
+            "realizedPct": -0.19
+          },
+          {
+            "key": "M30",
+            "minutes": 30,
+            "dueAt": "2026-11-10T14:16:54.916Z",
+            "capturedAt": "2026-11-10T14:16:55.799Z",
+            "price": 73746,
+            "realizedPct": -0.19
+          },
+          {
+            "key": "H1",
+            "minutes": 60,
+            "dueAt": "2026-11-10T14:46:54.916Z",
+            "capturedAt": "2026-11-10T14:46:55.948Z",
+            "price": 74087.33,
+            "realizedPct": 0.272
+          },
+          {
+            "key": "H4",
+            "minutes": 240,
+            "dueAt": "2026-11-10T17:46:54.916Z",
+            "capturedAt": "2026-11-10T17:47:02.346Z",
+            "price": 72922.29,
+            "realizedPct": -1.305
+          },
+          {
+            "key": "D1",
+            "minutes": 1440,
+            "dueAt": "2026-11-11T13:46:54.916Z",
+            "capturedAt": "2026-11-12T03:33:53.818Z",
+            "price": 73697.98,
+            "realizedPct": -0.255
+          },
+          {
+            "key": "W1",
+            "minutes": 10080,
+            "dueAt": "2026-11-17T13:46:54.916Z",
+            "capturedAt": "2026-11-17T13:49:47.530Z",
+            "price": 64878.72,
+            "realizedPct": -12.191
+          },
+          {
+            "key": "MN1",
+            "minutes": 43200,
+            "dueAt": "2026-12-10T13:46:54.916Z",
+            "capturedAt": "2026-12-10T14:26:06.325Z",
+            "price": 48342.05,
+            "realizedPct": -34.573
+          }
+        ],
+        "reaction": {
+          "state": "COMPLETE",
+          "mfePct": 0.272,
+          "maePct": -34.573
+        },
+        "completedAt": "2026-12-10T14:26:06.325Z"
+      },
+      {
+        "key": "news:gold:Australian Dollar slips toward 0.6900 as Fed rate hike expectations rise",
         "tabId": "gold",
         "kind": "news",
-        "title": "Gold declines below $4,150 as rising Fed hike expectations outweigh US-Iran deal hopes",
-        "url": "https://www.fxstreet.com/news/gold-declines-below-4-150-as-rising-fed-hike-expectations-outweigh-us-iran-deal-hopes-202611100100",
-        "impactScore": -0.15,
+        "title": "Australian Dollar slips toward 0.6900 as Fed rate hike expectations rise",
+        "url": "https://www.fxstreet.com/news/australian-dollar-slips-toward-06900-as-fed-rate-hike-expectations-rise-202611101255",
+        "impactScore": -0.12,
         "priceSource": "yahoo:GC=F",
         "priceSymbol": "GC=F",
-        "priceAtDetect": 4141.6,
-        "createdAt": "2026-11-10T01:16:40.988Z",
+        "priceAtDetect": 4059.1,
+        "createdAt": "2026-11-10T13:46:54.916Z",
         "checkpoints": [
           {
             "key": "M1",
             "minutes": 1,
-            "dueAt": "2026-11-10T01:17:40.988Z",
-            "capturedAt": "2026-11-10T01:46:41.224Z",
-            "price": 4138.5,
-            "realizedPct": -0.075
+            "dueAt": "2026-11-10T13:47:54.916Z",
+            "capturedAt": "2026-11-10T14:16:55.799Z",
+            "price": 4063.3,
+            "realizedPct": 0.103
           },
           {
             "key": "M5",
             "minutes": 5,
-            "dueAt": "2026-11-10T01:21:40.988Z",
-            "capturedAt": "2026-11-10T01:46:41.224Z",
-            "price": 4138.5,
-            "realizedPct": -0.075
+            "dueAt": "2026-11-10T13:51:54.916Z",
+            "capturedAt": "2026-11-10T14:16:55.799Z",
+            "price": 4063.3,
+            "realizedPct": 0.103
           },
           {
             "key": "M15",
             "minutes": 15,
-            "dueAt": "2026-11-10T01:31:40.988Z",
-            "capturedAt": "2026-11-10T01:46:41.224Z",
-            "price": 4138.5,
-            "realizedPct": -0.075
+            "dueAt": "2026-11-10T14:01:54.916Z",
+            "capturedAt": "2026-11-10T14:16:55.799Z",
+            "price": 4063.3,
+            "realizedPct": 0.103
           },
           {
             "key": "M30",
             "minutes": 30,
-            "dueAt": "2026-11-10T01:46:40.988Z",
-            "capturedAt": "2026-11-10T01:46:41.224Z",
-            "price": 4138.5,
-            "realizedPct": -0.075
+            "dueAt": "2026-11-10T14:16:54.916Z",
+            "capturedAt": "2026-11-10T14:16:55.799Z",
+            "price": 4063.3,
+            "realizedPct": 0.103
           },
           {
             "key": "H1",
             "minutes": 60,
-            "dueAt": "2026-11-10T02:16:40.988Z",
-            "capturedAt": "2026-11-10T02:16:42.794Z",
-            "price": 4130.1,
-            "realizedPct": -0.278
+            "dueAt": "2026-11-10T14:46:54.916Z",
+            "capturedAt": "2026-11-10T14:46:55.948Z",
+            "price": 4052.8,
+            "realizedPct": -0.155
           },
           {
             "key": "H4",
             "minutes": 240,
-            "dueAt": "2026-11-10T05:16:40.988Z",
-            "capturedAt": "2026-11-10T05:16:46.483Z",
-            "price": 4122.4,
-            "realizedPct": -0.464
+            "dueAt": "2026-11-10T17:46:54.916Z",
+            "capturedAt": "2026-11-10T17:47:02.346Z",
+            "price": 4023.9,
+            "realizedPct": -0.867
           },
           {
             "key": "D1",
             "minutes": 1440,
-            "dueAt": "2026-11-11T01:16:40.988Z",
-            "capturedAt": "2026-11-11T01:30:20.344Z",
-            "price": 4039.7,
-            "realizedPct": -2.46
+            "dueAt": "2026-11-11T13:46:54.916Z",
+            "capturedAt": "2026-11-12T03:33:53.818Z",
+            "price": 3983.4,
+            "realizedPct": -1.865
           },
           {
             "key": "W1",
             "minutes": 10080,
-            "dueAt": "2026-11-17T01:16:40.988Z",
-            "capturedAt": "2026-11-17T01:19:28.555Z",
-            "price": 3856.6,
-            "realizedPct": -6.881
+            "dueAt": "2026-11-17T13:46:54.916Z",
+            "capturedAt": "2026-11-17T13:49:47.530Z",
+            "price": 3844.4,
+            "realizedPct": -5.289
           },
           {
             "key": "MN1",
             "minutes": 43200,
-            "dueAt": "2026-12-10T01:16:40.988Z",
-            "capturedAt": "2026-12-10T08:00:27.391Z",
-            "price": 3794.4,
-            "realizedPct": -8.383
+            "dueAt": "2026-12-10T13:46:54.916Z",
+            "capturedAt": "2026-12-10T14:26:06.325Z",
+            "price": 3795.4,
+            "realizedPct": -6.497
           }
         ],
         "reaction": {
           "state": "COMPLETE",
-          "mfePct": -0.075,
-          "maePct": -8.383
+          "mfePct": 0.103,
+          "maePct": -6.497
         },
-        "completedAt": "2026-12-10T08:00:27.391Z"
+        "completedAt": "2026-12-10T14:26:06.325Z"
       },
       {
-        "key": "news:gold:Banxico’s Governor Rodriguez: Considering rate cut since September – El Financiero",
+        "key": "news:gold:25 basis points is the unanimous call for December Fed hike – Reuters poll",
         "tabId": "gold",
         "kind": "news",
-        "title": "Banxico’s Governor Rodriguez: Considering rate cut since September – El Financiero",
-        "url": "https://www.fxstreet.com/news/banxicos-governor-rodriguez-considering-rate-cut-since-september-el-financiero-202611092119",
-        "impactScore": 0.08,
+        "title": "25 basis points is the unanimous call for December Fed hike – Reuters poll",
+        "url": "https://www.fxstreet.com/news/25-basis-points-is-the-unanimous-call-for-december-fed-hike-reuters-poll-202611101326",
+        "impactScore": -0.08,
         "priceSource": "yahoo:GC=F",
         "priceSymbol": "GC=F",
-        "priceAtDetect": 4144.7,
-        "createdAt": "2026-11-09T23:16:41.893Z",
+        "priceAtDetect": 4059.1,
+        "createdAt": "2026-11-10T13:46:54.916Z",
         "checkpoints": [
           {
             "key": "M1",
             "minutes": 1,
-            "dueAt": "2026-11-09T23:17:41.893Z",
-            "capturedAt": "2026-11-09T23:46:40.077Z",
-            "price": 4147.9,
-            "realizedPct": 0.077
+            "dueAt": "2026-11-10T13:47:54.916Z",
+            "capturedAt": "2026-11-10T14:16:55.799Z",
+            "price": 4063.3,
+            "realizedPct": 0.103
           },
           {
             "key": "M5",
             "minutes": 5,
-            "dueAt": "2026-11-09T23:21:41.893Z",
-            "capturedAt": "2026-11-09T23:46:40.077Z",
-            "price": 4147.9,
-            "realizedPct": 0.077
+            "dueAt": "2026-11-10T13:51:54.916Z",
+            "capturedAt": "2026-11-10T14:16:55.799Z",
+            "price": 4063.3,
+            "realizedPct": 0.103
           },
           {
             "key": "M15",
             "minutes": 15,
-            "dueAt": "2026-11-09T23:31:41.893Z",
-            "capturedAt": "2026-11-09T23:46:40.077Z",
-            "price": 4147.9,
-            "realizedPct": 0.077
+            "dueAt": "2026-11-10T14:01:54.916Z",
+            "capturedAt": "2026-11-10T14:16:55.799Z",
+            "price": 4063.3,
+            "realizedPct": 0.103
           },
           {
             "key": "M30",
             "minutes": 30,
-            "dueAt": "2026-11-09T23:46:41.893Z",
-            "capturedAt": "2026-11-10T00:16:40.470Z",
-            "price": 4145.9,
-            "realizedPct": 0.029
+            "dueAt": "2026-11-10T14:16:54.916Z",
+            "capturedAt": "2026-11-10T14:16:55.799Z",
+            "price": 4063.3,
+            "realizedPct": 0.103
           },
           {
             "key": "H1",
             "minutes": 60,
-            "dueAt": "2026-11-10T00:16:41.893Z",
-            "capturedAt": "2026-11-10T00:46:40.835Z",
-            "price": 4131.7,
-            "realizedPct": -0.314
+            "dueAt": "2026-11-10T14:46:54.916Z",
+            "capturedAt": "2026-11-10T14:46:55.948Z",
+            "price": 4052.8,
+            "realizedPct": -0.155
           },
           {
             "key": "H4",
             "minutes": 240,
-            "dueAt": "2026-11-10T03:16:41.893Z",
-            "capturedAt": "2026-11-10T03:16:43.679Z",
-            "price": 4121.5,
-            "realizedPct": -0.56
+            "dueAt": "2026-11-10T17:46:54.916Z",
+            "capturedAt": "2026-11-10T17:47:02.346Z",
+            "price": 4023.9,
+            "realizedPct": -0.867
           },
           {
             "key": "D1",
             "minutes": 1440,
-            "dueAt": "2026-11-10T23:16:41.893Z",
-            "capturedAt": "2026-11-10T23:17:00.149Z",
-            "price": 4042.7,
-            "realizedPct": -2.461
+            "dueAt": "2026-11-11T13:46:54.916Z",
+            "capturedAt": "2026-11-12T03:33:53.818Z",
+            "price": 3983.4,
+            "realizedPct": -1.865
           },
           {
             "key": "W1",
             "minutes": 10080,
-            "dueAt": "2026-11-16T23:16:41.893Z",
-            "capturedAt": "2026-11-16T23:19:24.985Z",
-            "price": 3859.1,
-            "realizedPct": -6.891
+            "dueAt": "2026-11-17T13:46:54.916Z",
+            "capturedAt": "2026-11-17T13:49:47.530Z",
+            "price": 3844.4,
+            "realizedPct": -5.289
           },
           {
             "key": "MN1",
             "minutes": 43200,
-            "dueAt": "2026-12-09T23:16:41.893Z",
-            "capturedAt": "2026-12-10T08:00:27.391Z",
-            "price": 3794.4,
-            "realizedPct": -8.452
+            "dueAt": "2026-12-10T13:46:54.916Z",
+            "capturedAt": "2026-12-10T14:26:06.325Z",
+            "price": 3795.4,
+            "realizedPct": -6.497
           }
         ],
         "reaction": {
           "state": "COMPLETE",
-          "mfePct": 0.077,
-          "maePct": -8.452
+          "mfePct": 0.103,
+          "maePct": -6.497
         },
-        "completedAt": "2026-12-10T08:00:27.391Z"
+        "completedAt": "2026-12-10T14:26:06.325Z"
       },
       {
-        "key": "news:forex:Banxico’s Governor Rodriguez: Considering rate cut since September – El Financiero",
+        "key": "news:forex:Nvidia couldn&#x2019;t derail the stock market&#x2019;s rally. Hot inflation might.",
         "tabId": "forex",
         "kind": "news",
-        "title": "Banxico’s Governor Rodriguez: Considering rate cut since September – El Financiero",
-        "url": "https://www.fxstreet.com/news/banxicos-governor-rodriguez-considering-rate-cut-since-september-el-financiero-202611092119",
-        "impactScore": 0.08,
+        "title": "Nvidia couldn&#x2019;t derail the stock market&#x2019;s rally. Hot inflation might.",
+        "url": "https://www.marketwatch.com/story/nvidia-couldnt-derail-the-stock-markets-rally-hot-inflation-might-8a572024?mod=mw_rss_topstories",
+        "impactScore": -0.08,
         "priceSource": "yahoo:EURUSD=X",
         "priceSymbol": "EURUSD=X",
-        "priceAtDetect": 1.1226,
-        "createdAt": "2026-11-09T22:16:37.229Z",
+        "priceAtDetect": 1.1217,
+        "createdAt": "2026-11-10T12:46:54.384Z",
         "checkpoints": [
           {
             "key": "M1",
             "minutes": 1,
-            "dueAt": "2026-11-09T22:17:37.229Z",
-            "capturedAt": "2026-11-09T22:46:50.111Z",
-            "price": 1.1222,
+            "dueAt": "2026-11-10T12:47:54.384Z",
+            "capturedAt": "2026-11-10T13:16:53.874Z",
+            "price": 1.1213,
             "realizedPct": -0.036
           },
           {
             "key": "M5",
             "minutes": 5,
-            "dueAt": "2026-11-09T22:21:37.229Z",
-            "capturedAt": "2026-11-09T22:46:50.111Z",
-            "price": 1.1222,
+            "dueAt": "2026-11-10T12:51:54.384Z",
+            "capturedAt": "2026-11-10T13:16:53.874Z",
+            "price": 1.1213,
             "realizedPct": -0.036
           },
           {
             "key": "M15",
             "minutes": 15,
-            "dueAt": "2026-11-09T22:31:37.229Z",
-            "capturedAt": "2026-11-09T22:46:50.111Z",
-            "price": 1.1222,
+            "dueAt": "2026-11-10T13:01:54.384Z",
+            "capturedAt": "2026-11-10T13:16:53.874Z",
+            "price": 1.1213,
             "realizedPct": -0.036
           },
           {
             "key": "M30",
             "minutes": 30,
-            "dueAt": "2026-11-09T22:46:37.229Z",
-            "capturedAt": "2026-11-09T22:46:50.111Z",
-            "price": 1.1222,
-            "realizedPct": -0.036
+            "dueAt": "2026-11-10T13:16:54.384Z",
+            "capturedAt": "2026-11-10T13:46:54.915Z",
+            "price": 1.1192,
+            "realizedPct": -0.223
           },
           {
             "key": "H1",
             "minutes": 60,
-            "dueAt": "2026-11-09T23:16:37.229Z",
-            "capturedAt": "2026-11-09T23:16:41.893Z",
-            "price": 1.1227,
-            "realizedPct": 0.009
+            "dueAt": "2026-11-10T13:46:54.384Z",
+            "capturedAt": "2026-11-10T13:46:54.915Z",
+            "price": 1.1192,
+            "realizedPct": -0.223
           },
           {
             "key": "H4",
             "minutes": 240,
-            "dueAt": "2026-11-10T02:16:37.229Z",
-            "capturedAt": "2026-11-10T02:16:42.794Z",
-            "price": 1.1223,
+            "dueAt": "2026-11-10T16:46:54.384Z",
+            "capturedAt": "2026-11-10T16:46:57.105Z",
+            "price": 1.1152,
+            "realizedPct": -0.579
+          },
+          {
+            "key": "D1",
+            "minutes": 1440,
+            "dueAt": "2026-11-11T12:46:54.384Z",
+            "capturedAt": "2026-11-11T12:58:40.232Z",
+            "price": 1.1135,
+            "realizedPct": -0.731
+          },
+          {
+            "key": "W1",
+            "minutes": 10080,
+            "dueAt": "2026-11-17T12:46:54.384Z",
+            "capturedAt": "2026-11-17T12:49:40.608Z",
+            "price": 1.0996,
+            "realizedPct": -1.97
+          },
+          {
+            "key": "MN1",
+            "minutes": 43200,
+            "dueAt": "2026-12-10T12:46:54.384Z",
+            "capturedAt": "2026-12-10T14:26:06.325Z",
+            "price": 1.0841,
+            "realizedPct": -3.352
+          }
+        ],
+        "reaction": {
+          "state": "COMPLETE",
+          "mfePct": -0.036,
+          "maePct": -3.352
+        },
+        "completedAt": "2026-12-10T14:26:06.325Z"
+      },
+      {
+        "key": "news:forex:US CPI data expected to show softer inflation as markets weigh December Fed hike",
+        "tabId": "forex",
+        "kind": "news",
+        "title": "US CPI data expected to show softer inflation as markets weigh December Fed hike",
+        "url": "https://www.fxstreet.com/news/us-cpi-data-set-to-ease-in-october-as-markets-reassess-fed-rate-hike-expectations-202611100930",
+        "impactScore": -0.15,
+        "priceSource": "yahoo:EURUSD=X",
+        "priceSymbol": "EURUSD=X",
+        "priceAtDetect": 1.1217,
+        "createdAt": "2026-11-10T12:46:54.384Z",
+        "checkpoints": [
+          {
+            "key": "M1",
+            "minutes": 1,
+            "dueAt": "2026-11-10T12:47:54.384Z",
+            "capturedAt": "2026-11-10T13:16:53.874Z",
+            "price": 1.1213,
+            "realizedPct": -0.036
+          },
+          {
+            "key": "M5",
+            "minutes": 5,
+            "dueAt": "2026-11-10T12:51:54.384Z",
+            "capturedAt": "2026-11-10T13:16:53.874Z",
+            "price": 1.1213,
+            "realizedPct": -0.036
+          },
+          {
+            "key": "M15",
+            "minutes": 15,
+            "dueAt": "2026-11-10T13:01:54.384Z",
+            "capturedAt": "2026-11-10T13:16:53.874Z",
+            "price": 1.1213,
+            "realizedPct": -0.036
+          },
+          {
+            "key": "M30",
+            "minutes": 30,
+            "dueAt": "2026-11-10T13:16:54.384Z",
+            "capturedAt": "2026-11-10T13:46:54.915Z",
+            "price": 1.1192,
+            "realizedPct": -0.223
+          },
+          {
+            "key": "H1",
+            "minutes": 60,
+            "dueAt": "2026-11-10T13:46:54.384Z",
+            "capturedAt": "2026-11-10T13:46:54.915Z",
+            "price": 1.1192,
+            "realizedPct": -0.223
+          },
+          {
+            "key": "H4",
+            "minutes": 240,
+            "dueAt": "2026-11-10T16:46:54.384Z",
+            "capturedAt": "2026-11-10T16:46:57.105Z",
+            "price": 1.1152,
+            "realizedPct": -0.579
+          },
+          {
+            "key": "D1",
+            "minutes": 1440,
+            "dueAt": "2026-11-11T12:46:54.384Z",
+            "capturedAt": "2026-11-11T12:58:40.232Z",
+            "price": 1.1135,
+            "realizedPct": -0.731
+          },
+          {
+            "key": "W1",
+            "minutes": 10080,
+            "dueAt": "2026-11-17T12:46:54.384Z",
+            "capturedAt": "2026-11-17T12:49:40.608Z",
+            "price": 1.0996,
+            "realizedPct": -1.97
+          },
+          {
+            "key": "MN1",
+            "minutes": 43200,
+            "dueAt": "2026-12-10T12:46:54.384Z",
+            "capturedAt": "2026-12-10T14:26:06.325Z",
+            "price": 1.0841,
+            "realizedPct": -3.352
+          }
+        ],
+        "reaction": {
+          "state": "COMPLETE",
+          "mfePct": -0.036,
+          "maePct": -3.352
+        },
+        "completedAt": "2026-12-10T14:26:06.325Z"
+      },
+      {
+        "key": "news:crypto:Nvidia couldn&#x2019;t derail the stock market&#x2019;s rally. Hot inflation might.",
+        "tabId": "crypto",
+        "kind": "news",
+        "title": "Nvidia couldn&#x2019;t derail the stock market&#x2019;s rally. Hot inflation might.",
+        "url": "https://www.marketwatch.com/story/nvidia-couldnt-derail-the-stock-markets-rally-hot-inflation-might-8a572024?mod=mw_rss_topstories",
+        "impactScore": -0.08,
+        "priceSource": "coinbase:BTC-USD",
+        "priceSymbol": "BTC-USD",
+        "priceAtDetect": 74143.84,
+        "createdAt": "2026-11-10T12:46:54.383Z",
+        "checkpoints": [
+          {
+            "key": "M1",
+            "minutes": 1,
+            "dueAt": "2026-11-10T12:47:54.383Z",
+            "capturedAt": "2026-11-10T13:16:53.874Z",
+            "price": 74145.63,
+            "realizedPct": 0.002
+          },
+          {
+            "key": "M5",
+            "minutes": 5,
+            "dueAt": "2026-11-10T12:51:54.383Z",
+            "capturedAt": "2026-11-10T13:16:53.874Z",
+            "price": 74145.63,
+            "realizedPct": 0.002
+          },
+          {
+            "key": "M15",
+            "minutes": 15,
+            "dueAt": "2026-11-10T13:01:54.383Z",
+            "capturedAt": "2026-11-10T13:16:53.874Z",
+            "price": 74145.63,
+            "realizedPct": 0.002
+          },
+          {
+            "key": "M30",
+            "minutes": 30,
+            "dueAt": "2026-11-10T13:16:54.383Z",
+            "capturedAt": "2026-11-10T13:46:54.915Z",
+            "price": 73886.48,
+            "realizedPct": -0.347
+          },
+          {
+            "key": "H1",
+            "minutes": 60,
+            "dueAt": "2026-11-10T13:46:54.383Z",
+            "capturedAt": "2026-11-10T13:46:54.915Z",
+            "price": 73886.48,
+            "realizedPct": -0.347
+          },
+          {
+            "key": "H4",
+            "minutes": 240,
+            "dueAt": "2026-11-10T16:46:54.383Z",
+            "capturedAt": "2026-11-10T16:46:57.105Z",
+            "price": 72916.72,
+            "realizedPct": -1.655
+          },
+          {
+            "key": "D1",
+            "minutes": 1440,
+            "dueAt": "2026-11-11T12:46:54.383Z",
+            "capturedAt": "2026-11-11T12:58:40.232Z",
+            "price": 73805.11,
+            "realizedPct": -0.457
+          },
+          {
+            "key": "W1",
+            "minutes": 10080,
+            "dueAt": "2026-11-17T12:46:54.383Z",
+            "capturedAt": "2026-11-17T12:49:40.608Z",
+            "price": 64885.13,
+            "realizedPct": -12.487
+          },
+          {
+            "key": "MN1",
+            "minutes": 43200,
+            "dueAt": "2026-12-10T12:46:54.383Z",
+            "capturedAt": "2026-12-10T14:26:06.325Z",
+            "price": 48342.05,
+            "realizedPct": -34.8
+          }
+        ],
+        "reaction": {
+          "state": "COMPLETE",
+          "mfePct": 0.002,
+          "maePct": -34.8
+        },
+        "completedAt": "2026-12-10T14:26:06.325Z"
+      },
+      {
+        "key": "news:crypto:US CPI data expected to show softer inflation as markets weigh December Fed hike",
+        "tabId": "crypto",
+        "kind": "news",
+        "title": "US CPI data expected to show softer inflation as markets weigh December Fed hike",
+        "url": "https://www.fxstreet.com/news/us-cpi-data-set-to-ease-in-october-as-markets-reassess-fed-rate-hike-expectations-202611100930",
+        "impactScore": -0.14,
+        "priceSource": "coinbase:BTC-USD",
+        "priceSymbol": "BTC-USD",
+        "priceAtDetect": 74143.84,
+        "createdAt": "2026-11-10T12:46:54.383Z",
+        "checkpoints": [
+          {
+            "key": "M1",
+            "minutes": 1,
+            "dueAt": "2026-11-10T12:47:54.383Z",
+            "capturedAt": "2026-11-10T13:16:53.874Z",
+            "price": 74145.63,
+            "realizedPct": 0.002
+          },
+          {
+            "key": "M5",
+            "minutes": 5,
+            "dueAt": "2026-11-10T12:51:54.383Z",
+            "capturedAt": "2026-11-10T13:16:53.874Z",
+            "price": 74145.63,
+            "realizedPct": 0.002
+          },
+          {
+            "key": "M15",
+            "minutes": 15,
+            "dueAt": "2026-11-10T13:01:54.383Z",
+            "capturedAt": "2026-11-10T13:16:53.874Z",
+            "price": 74145.63,
+            "realizedPct": 0.002
+          },
+          {
+            "key": "M30",
+            "minutes": 30,
+            "dueAt": "2026-11-10T13:16:54.383Z",
+            "capturedAt": "2026-11-10T13:46:54.915Z",
+            "price": 73886.48,
+            "realizedPct": -0.347
+          },
+          {
+            "key": "H1",
+            "minutes": 60,
+            "dueAt": "2026-11-10T13:46:54.383Z",
+            "capturedAt": "2026-11-10T13:46:54.915Z",
+            "price": 73886.48,
+            "realizedPct": -0.347
+          },
+          {
+            "key": "H4",
+            "minutes": 240,
+            "dueAt": "2026-11-10T16:46:54.383Z",
+            "capturedAt": "2026-11-10T16:46:57.105Z",
+            "price": 72916.72,
+            "realizedPct": -1.655
+          },
+          {
+            "key": "D1",
+            "minutes": 1440,
+            "dueAt": "2026-11-11T12:46:54.383Z",
+            "capturedAt": "2026-11-11T12:58:40.232Z",
+            "price": 73805.11,
+            "realizedPct": -0.457
+          },
+          {
+            "key": "W1",
+            "minutes": 10080,
+            "dueAt": "2026-11-17T12:46:54.383Z",
+            "capturedAt": "2026-11-17T12:49:40.608Z",
+            "price": 64885.13,
+            "realizedPct": -12.487
+          },
+          {
+            "key": "MN1",
+            "minutes": 43200,
+            "dueAt": "2026-12-10T12:46:54.383Z",
+            "capturedAt": "2026-12-10T14:26:06.325Z",
+            "price": 48342.05,
+            "realizedPct": -34.8
+          }
+        ],
+        "reaction": {
+          "state": "COMPLETE",
+          "mfePct": 0.002,
+          "maePct": -34.8
+        },
+        "completedAt": "2026-12-10T14:26:06.325Z"
+      },
+      {
+        "key": "news:gold:Nvidia couldn&#x2019;t derail the stock market&#x2019;s rally. Hot inflation might.",
+        "tabId": "gold",
+        "kind": "news",
+        "title": "Nvidia couldn&#x2019;t derail the stock market&#x2019;s rally. Hot inflation might.",
+        "url": "https://www.marketwatch.com/story/nvidia-couldnt-derail-the-stock-markets-rally-hot-inflation-might-8a572024?mod=mw_rss_topstories",
+        "impactScore": -0.08,
+        "priceSource": "yahoo:GC=F",
+        "priceSymbol": "GC=F",
+        "priceAtDetect": 4083.5,
+        "createdAt": "2026-11-10T12:46:54.383Z",
+        "checkpoints": [
+          {
+            "key": "M1",
+            "minutes": 1,
+            "dueAt": "2026-11-10T12:47:54.383Z",
+            "capturedAt": "2026-11-10T13:16:53.874Z",
+            "price": 4085.9,
+            "realizedPct": 0.059
+          },
+          {
+            "key": "M5",
+            "minutes": 5,
+            "dueAt": "2026-11-10T12:51:54.383Z",
+            "capturedAt": "2026-11-10T13:16:53.874Z",
+            "price": 4085.9,
+            "realizedPct": 0.059
+          },
+          {
+            "key": "M15",
+            "minutes": 15,
+            "dueAt": "2026-11-10T13:01:54.383Z",
+            "capturedAt": "2026-11-10T13:16:53.874Z",
+            "price": 4085.9,
+            "realizedPct": 0.059
+          },
+          {
+            "key": "M30",
+            "minutes": 30,
+            "dueAt": "2026-11-10T13:16:54.383Z",
+            "capturedAt": "2026-11-10T13:46:54.915Z",
+            "price": 4059.1,
+            "realizedPct": -0.598
+          },
+          {
+            "key": "H1",
+            "minutes": 60,
+            "dueAt": "2026-11-10T13:46:54.383Z",
+            "capturedAt": "2026-11-10T13:46:54.915Z",
+            "price": 4059.1,
+            "realizedPct": -0.598
+          },
+          {
+            "key": "H4",
+            "minutes": 240,
+            "dueAt": "2026-11-10T16:46:54.383Z",
+            "capturedAt": "2026-11-10T16:46:57.105Z",
+            "price": 4030.5,
+            "realizedPct": -1.298
+          },
+          {
+            "key": "D1",
+            "minutes": 1440,
+            "dueAt": "2026-11-11T12:46:54.383Z",
+            "capturedAt": "2026-11-11T12:58:40.232Z",
+            "price": 4051,
+            "realizedPct": -0.796
+          },
+          {
+            "key": "W1",
+            "minutes": 10080,
+            "dueAt": "2026-11-17T12:46:54.383Z",
+            "capturedAt": "2026-11-17T12:49:40.608Z",
+            "price": 3858,
+            "realizedPct": -5.522
+          },
+          {
+            "key": "MN1",
+            "minutes": 43200,
+            "dueAt": "2026-12-10T12:46:54.383Z",
+            "capturedAt": "2026-12-10T14:26:06.325Z",
+            "price": 3795.4,
+            "realizedPct": -7.055
+          }
+        ],
+        "reaction": {
+          "state": "COMPLETE",
+          "mfePct": 0.059,
+          "maePct": -7.055
+        },
+        "completedAt": "2026-12-10T14:26:06.325Z"
+      },
+      {
+        "key": "news:gold:US CPI data expected to show softer inflation as markets weigh December Fed hike",
+        "tabId": "gold",
+        "kind": "news",
+        "title": "US CPI data expected to show softer inflation as markets weigh December Fed hike",
+        "url": "https://www.fxstreet.com/news/us-cpi-data-set-to-ease-in-october-as-markets-reassess-fed-rate-hike-expectations-202611100930",
+        "impactScore": -0.12,
+        "priceSource": "yahoo:GC=F",
+        "priceSymbol": "GC=F",
+        "priceAtDetect": 4083.5,
+        "createdAt": "2026-11-10T12:46:54.382Z",
+        "checkpoints": [
+          {
+            "key": "M1",
+            "minutes": 1,
+            "dueAt": "2026-11-10T12:47:54.382Z",
+            "capturedAt": "2026-11-10T13:16:53.874Z",
+            "price": 4085.9,
+            "realizedPct": 0.059
+          },
+          {
+            "key": "M5",
+            "minutes": 5,
+            "dueAt": "2026-11-10T12:51:54.382Z",
+            "capturedAt": "2026-11-10T13:16:53.874Z",
+            "price": 4085.9,
+            "realizedPct": 0.059
+          },
+          {
+            "key": "M15",
+            "minutes": 15,
+            "dueAt": "2026-11-10T13:01:54.382Z",
+            "capturedAt": "2026-11-10T13:16:53.874Z",
+            "price": 4085.9,
+            "realizedPct": 0.059
+          },
+          {
+            "key": "M30",
+            "minutes": 30,
+            "dueAt": "2026-11-10T13:16:54.382Z",
+            "capturedAt": "2026-11-10T13:46:54.915Z",
+            "price": 4059.1,
+            "realizedPct": -0.598
+          },
+          {
+            "key": "H1",
+            "minutes": 60,
+            "dueAt": "2026-11-10T13:46:54.382Z",
+            "capturedAt": "2026-11-10T13:46:54.915Z",
+            "price": 4059.1,
+            "realizedPct": -0.598
+          },
+          {
+            "key": "H4",
+            "minutes": 240,
+            "dueAt": "2026-11-10T16:46:54.382Z",
+            "capturedAt": "2026-11-10T16:46:57.105Z",
+            "price": 4030.5,
+            "realizedPct": -1.298
+          },
+          {
+            "key": "D1",
+            "minutes": 1440,
+            "dueAt": "2026-11-11T12:46:54.382Z",
+            "capturedAt": "2026-11-11T12:58:40.231Z",
+            "price": 4051,
+            "realizedPct": -0.796
+          },
+          {
+            "key": "W1",
+            "minutes": 10080,
+            "dueAt": "2026-11-17T12:46:54.382Z",
+            "capturedAt": "2026-11-17T12:49:40.608Z",
+            "price": 3858,
+            "realizedPct": -5.522
+          },
+          {
+            "key": "MN1",
+            "minutes": 43200,
+            "dueAt": "2026-12-10T12:46:54.382Z",
+            "capturedAt": "2026-12-10T14:26:06.325Z",
+            "price": 3795.4,
+            "realizedPct": -7.055
+          }
+        ],
+        "reaction": {
+          "state": "COMPLETE",
+          "mfePct": 0.059,
+          "maePct": -7.055
+        },
+        "completedAt": "2026-12-10T14:26:06.325Z"
+      },
+      {
+        "key": "news:forex:Fed's Waller calls for higher interest rates to curb inflation",
+        "tabId": "forex",
+        "kind": "news",
+        "title": "Fed's Waller calls for higher interest rates to curb inflation",
+        "url": "https://www.fxstreet.com/news/feds-waller-calls-for-higher-interest-rates-to-curb-inflation-202611101043",
+        "impactScore": -0.08,
+        "priceSource": "yahoo:EURUSD=X",
+        "priceSymbol": "EURUSD=X",
+        "priceAtDetect": 1.122,
+        "createdAt": "2026-11-10T11:46:52.474Z",
+        "checkpoints": [
+          {
+            "key": "M1",
+            "minutes": 1,
+            "dueAt": "2026-11-10T11:47:52.474Z",
+            "capturedAt": "2026-11-10T12:16:53.251Z",
+            "price": 1.1222,
+            "realizedPct": 0.018
+          },
+          {
+            "key": "M5",
+            "minutes": 5,
+            "dueAt": "2026-11-10T11:51:52.474Z",
+            "capturedAt": "2026-11-10T12:16:53.251Z",
+            "price": 1.1222,
+            "realizedPct": 0.018
+          },
+          {
+            "key": "M15",
+            "minutes": 15,
+            "dueAt": "2026-11-10T12:01:52.474Z",
+            "capturedAt": "2026-11-10T12:16:53.251Z",
+            "price": 1.1222,
+            "realizedPct": 0.018
+          },
+          {
+            "key": "M30",
+            "minutes": 30,
+            "dueAt": "2026-11-10T12:16:52.474Z",
+            "capturedAt": "2026-11-10T12:16:53.251Z",
+            "price": 1.1222,
+            "realizedPct": 0.018
+          },
+          {
+            "key": "H1",
+            "minutes": 60,
+            "dueAt": "2026-11-10T12:46:52.474Z",
+            "capturedAt": "2026-11-10T12:46:54.381Z",
+            "price": 1.1217,
             "realizedPct": -0.027
           },
           {
-            "key": "D1",
-            "minutes": 1440,
-            "dueAt": "2026-11-10T22:16:37.229Z",
-            "capturedAt": "2026-11-10T22:16:59.580Z",
-            "price": 1.1167,
-            "realizedPct": -0.526
-          },
-          {
-            "key": "W1",
-            "minutes": 10080,
-            "dueAt": "2026-11-16T22:16:37.229Z",
-            "capturedAt": "2026-11-16T22:19:19.024Z",
-            "price": 1.0999,
-            "realizedPct": -2.022
-          },
-          {
-            "key": "MN1",
-            "minutes": 43200,
-            "dueAt": "2026-12-09T22:16:37.229Z",
-            "capturedAt": "2026-12-10T08:00:27.391Z",
-            "price": 1.0868,
-            "realizedPct": -3.189
-          }
-        ],
-        "reaction": {
-          "state": "COMPLETE",
-          "mfePct": 0.009,
-          "maePct": -3.189
-        },
-        "completedAt": "2026-12-10T08:00:27.391Z"
-      },
-      {
-        "key": "news:crypto:Banxico’s Governor Rodriguez: Considering rate cut since September – El Financiero",
-        "tabId": "crypto",
-        "kind": "news",
-        "title": "Banxico’s Governor Rodriguez: Considering rate cut since September – El Financiero",
-        "url": "https://www.fxstreet.com/news/banxicos-governor-rodriguez-considering-rate-cut-since-september-el-financiero-202611092119",
-        "impactScore": 0.08,
-        "priceSource": "coinbase:BTC-USD",
-        "priceSymbol": "BTC-USD",
-        "priceAtDetect": 74956.3,
-        "createdAt": "2026-11-09T22:16:37.229Z",
-        "checkpoints": [
-          {
-            "key": "M1",
-            "minutes": 1,
-            "dueAt": "2026-11-09T22:17:37.229Z",
-            "capturedAt": "2026-11-09T22:46:50.111Z",
-            "price": 75144.94,
-            "realizedPct": 0.252
-          },
-          {
-            "key": "M5",
-            "minutes": 5,
-            "dueAt": "2026-11-09T22:21:37.229Z",
-            "capturedAt": "2026-11-09T22:46:50.111Z",
-            "price": 75144.94,
-            "realizedPct": 0.252
-          },
-          {
-            "key": "M15",
-            "minutes": 15,
-            "dueAt": "2026-11-09T22:31:37.229Z",
-            "capturedAt": "2026-11-09T22:46:50.111Z",
-            "price": 75144.94,
-            "realizedPct": 0.252
-          },
-          {
-            "key": "M30",
-            "minutes": 30,
-            "dueAt": "2026-11-09T22:46:37.229Z",
-            "capturedAt": "2026-11-09T22:46:50.111Z",
-            "price": 75144.94,
-            "realizedPct": 0.252
-          },
-          {
-            "key": "H1",
-            "minutes": 60,
-            "dueAt": "2026-11-09T23:16:37.229Z",
-            "capturedAt": "2026-11-09T23:16:41.893Z",
-            "price": 75084.88,
-            "realizedPct": 0.172
-          },
-          {
             "key": "H4",
             "minutes": 240,
-            "dueAt": "2026-11-10T02:16:37.229Z",
-            "capturedAt": "2026-11-10T02:16:42.794Z",
-            "price": 74872.25,
-            "realizedPct": -0.112
+            "dueAt": "2026-11-10T15:46:52.474Z",
+            "capturedAt": "2026-11-10T15:46:58.145Z",
+            "price": 1.1172,
+            "realizedPct": -0.428
           },
           {
             "key": "D1",
             "minutes": 1440,
-            "dueAt": "2026-11-10T22:16:37.229Z",
-            "capturedAt": "2026-11-10T22:16:59.580Z",
-            "price": 73885.71,
-            "realizedPct": -1.428
+            "dueAt": "2026-11-11T11:46:52.474Z",
+            "capturedAt": "2026-11-11T11:58:38.788Z",
+            "price": 1.114,
+            "realizedPct": -0.713
           },
           {
             "key": "W1",
             "minutes": 10080,
-            "dueAt": "2026-11-16T22:16:37.229Z",
-            "capturedAt": "2026-11-16T22:19:19.024Z",
-            "price": 65329.48,
-            "realizedPct": -12.843
+            "dueAt": "2026-11-17T11:46:52.474Z",
+            "capturedAt": "2026-11-17T11:49:41.645Z",
+            "price": 1.0997,
+            "realizedPct": -1.988
           },
           {
             "key": "MN1",
             "minutes": 43200,
-            "dueAt": "2026-12-09T22:16:37.229Z",
-            "capturedAt": "2026-12-10T08:00:27.390Z",
-            "price": 48406.65,
-            "realizedPct": -35.42
+            "dueAt": "2026-12-10T11:46:52.474Z",
+            "capturedAt": "2026-12-10T14:26:06.325Z",
+            "price": 1.0841,
+            "realizedPct": -3.378
           }
         ],
         "reaction": {
           "state": "COMPLETE",
-          "mfePct": 0.252,
-          "maePct": -35.42
+          "mfePct": 0.018,
+          "maePct": -3.378
         },
-        "completedAt": "2026-12-10T08:00:27.391Z"
+        "completedAt": "2026-12-10T14:26:06.325Z"
       },
       {
-        "key": "news:forex:Hot U.S. inflation hasn&#x2019;t cooled off. Rising consumer prices to keep Fed rate hike on track.",
+        "key": "news:forex:Gold falls over 1% as hawkish Fed remarks weigh ahead of US CPI",
         "tabId": "forex",
         "kind": "news",
-        "title": "Hot U.S. inflation hasn&#x2019;t cooled off. Rising consumer prices to keep Fed rate hike on track.",
-        "url": "https://www.marketwatch.com/story/hot-u-s-inflation-hasnt-cooled-off-rising-consumer-prices-to-keep-fed-rate-hike-on-track-926c44b0?mod=mw_rss_topstories",
-        "impactScore": -0.08,
-        "priceSource": "yahoo:EURUSD=X",
-        "priceSymbol": "EURUSD=X",
-        "priceAtDetect": 1.121,
-        "createdAt": "2026-11-09T18:46:40.662Z",
-        "checkpoints": [
-          {
-            "key": "M1",
-            "minutes": 1,
-            "dueAt": "2026-11-09T18:47:40.662Z",
-            "capturedAt": "2026-11-09T19:16:36.495Z",
-            "price": 1.1208,
-            "realizedPct": -0.018
-          },
-          {
-            "key": "M5",
-            "minutes": 5,
-            "dueAt": "2026-11-09T18:51:40.662Z",
-            "capturedAt": "2026-11-09T19:16:36.495Z",
-            "price": 1.1208,
-            "realizedPct": -0.018
-          },
-          {
-            "key": "M15",
-            "minutes": 15,
-            "dueAt": "2026-11-09T19:01:40.662Z",
-            "capturedAt": "2026-11-09T19:16:36.495Z",
-            "price": 1.1208,
-            "realizedPct": -0.018
-          },
-          {
-            "key": "M30",
-            "minutes": 30,
-            "dueAt": "2026-11-09T19:16:40.662Z",
-            "capturedAt": "2026-11-09T19:46:38.677Z",
-            "price": 1.1222,
-            "realizedPct": 0.107
-          },
-          {
-            "key": "H1",
-            "minutes": 60,
-            "dueAt": "2026-11-09T19:46:40.662Z",
-            "capturedAt": "2026-11-09T20:16:39.773Z",
-            "price": 1.1227,
-            "realizedPct": 0.152
-          },
-          {
-            "key": "H4",
-            "minutes": 240,
-            "dueAt": "2026-11-09T22:46:40.662Z",
-            "capturedAt": "2026-11-09T22:46:50.111Z",
-            "price": 1.1222,
-            "realizedPct": 0.107
-          },
-          {
-            "key": "D1",
-            "minutes": 1440,
-            "dueAt": "2026-11-10T18:46:40.662Z",
-            "capturedAt": "2026-11-10T18:46:56.713Z",
-            "price": 1.1166,
-            "realizedPct": -0.393
-          },
-          {
-            "key": "W1",
-            "minutes": 10080,
-            "dueAt": "2026-11-16T18:46:40.662Z",
-            "capturedAt": "2026-11-16T18:49:14.473Z",
-            "price": 1.0996,
-            "realizedPct": -1.909
-          },
-          {
-            "key": "MN1",
-            "minutes": 43200,
-            "dueAt": "2026-12-09T18:46:40.662Z",
-            "capturedAt": "2026-12-09T18:51:48.964Z",
-            "price": 1.0871,
-            "realizedPct": -3.024
-          }
-        ],
-        "reaction": {
-          "state": "COMPLETE",
-          "mfePct": 0.152,
-          "maePct": -3.024
-        },
-        "completedAt": "2026-12-09T18:51:48.964Z"
-      },
-      {
-        "key": "news:crypto:Hot U.S. inflation hasn&#x2019;t cooled off. Rising consumer prices to keep Fed rate hike on track.",
-        "tabId": "crypto",
-        "kind": "news",
-        "title": "Hot U.S. inflation hasn&#x2019;t cooled off. Rising consumer prices to keep Fed rate hike on track.",
-        "url": "https://www.marketwatch.com/story/hot-u-s-inflation-hasnt-cooled-off-rising-consumer-prices-to-keep-fed-rate-hike-on-track-926c44b0?mod=mw_rss_topstories",
-        "impactScore": -0.08,
-        "priceSource": "coinbase:BTC-USD",
-        "priceSymbol": "BTC-USD",
-        "priceAtDetect": 74554.93,
-        "createdAt": "2026-11-09T18:46:40.662Z",
-        "checkpoints": [
-          {
-            "key": "M1",
-            "minutes": 1,
-            "dueAt": "2026-11-09T18:47:40.662Z",
-            "capturedAt": "2026-11-09T19:16:36.495Z",
-            "price": 74576.76,
-            "realizedPct": 0.029
-          },
-          {
-            "key": "M5",
-            "minutes": 5,
-            "dueAt": "2026-11-09T18:51:40.662Z",
-            "capturedAt": "2026-11-09T19:16:36.495Z",
-            "price": 74576.76,
-            "realizedPct": 0.029
-          },
-          {
-            "key": "M15",
-            "minutes": 15,
-            "dueAt": "2026-11-09T19:01:40.662Z",
-            "capturedAt": "2026-11-09T19:16:36.495Z",
-            "price": 74576.76,
-            "realizedPct": 0.029
-          },
-          {
-            "key": "M30",
-            "minutes": 30,
-            "dueAt": "2026-11-09T19:16:40.662Z",
-            "capturedAt": "2026-11-09T19:46:38.677Z",
-            "price": 74931.41,
-            "realizedPct": 0.505
-          },
-          {
-            "key": "H1",
-            "minutes": 60,
-            "dueAt": "2026-11-09T19:46:40.662Z",
-            "capturedAt": "2026-11-09T20:16:39.773Z",
-            "price": 74849.44,
-            "realizedPct": 0.395
-          },
-          {
-            "key": "H4",
-            "minutes": 240,
-            "dueAt": "2026-11-09T22:46:40.662Z",
-            "capturedAt": "2026-11-09T22:46:50.111Z",
-            "price": 75144.94,
-            "realizedPct": 0.791
-          },
-          {
-            "key": "D1",
-            "minutes": 1440,
-            "dueAt": "2026-11-10T18:46:40.662Z",
-            "capturedAt": "2026-11-10T18:46:56.713Z",
-            "price": 73414.78,
-            "realizedPct": -1.529
-          },
-          {
-            "key": "W1",
-            "minutes": 10080,
-            "dueAt": "2026-11-16T18:46:40.662Z",
-            "capturedAt": "2026-11-16T18:49:14.473Z",
-            "price": 64964.78,
-            "realizedPct": -12.863
-          },
-          {
-            "key": "MN1",
-            "minutes": 43200,
-            "dueAt": "2026-12-09T18:46:40.662Z",
-            "capturedAt": "2026-12-09T18:51:48.964Z",
-            "price": 50763.9,
-            "realizedPct": -31.911
-          }
-        ],
-        "reaction": {
-          "state": "COMPLETE",
-          "mfePct": 0.791,
-          "maePct": -31.911
-        },
-        "completedAt": "2026-12-09T18:51:48.964Z"
-      },
-      {
-        "key": "news:gold:Hot U.S. inflation hasn&#x2019;t cooled off. Rising consumer prices to keep Fed rate hike on track.",
-        "tabId": "gold",
-        "kind": "news",
-        "title": "Hot U.S. inflation hasn&#x2019;t cooled off. Rising consumer prices to keep Fed rate hike on track.",
-        "url": "https://www.marketwatch.com/story/hot-u-s-inflation-hasnt-cooled-off-rising-consumer-prices-to-keep-fed-rate-hike-on-track-926c44b0?mod=mw_rss_topstories",
-        "impactScore": -0.08,
-        "priceSource": "yahoo:GC=F",
-        "priceSymbol": "GC=F",
-        "priceAtDetect": 4115.3,
-        "createdAt": "2026-11-09T18:46:40.662Z",
-        "checkpoints": [
-          {
-            "key": "M1",
-            "minutes": 1,
-            "dueAt": "2026-11-09T18:47:40.662Z",
-            "capturedAt": "2026-11-09T19:16:36.495Z",
-            "price": 4112.6,
-            "realizedPct": -0.066
-          },
-          {
-            "key": "M5",
-            "minutes": 5,
-            "dueAt": "2026-11-09T18:51:40.662Z",
-            "capturedAt": "2026-11-09T19:16:36.495Z",
-            "price": 4112.6,
-            "realizedPct": -0.066
-          },
-          {
-            "key": "M15",
-            "minutes": 15,
-            "dueAt": "2026-11-09T19:01:40.662Z",
-            "capturedAt": "2026-11-09T19:16:36.495Z",
-            "price": 4112.6,
-            "realizedPct": -0.066
-          },
-          {
-            "key": "M30",
-            "minutes": 30,
-            "dueAt": "2026-11-09T19:16:40.662Z",
-            "capturedAt": "2026-11-09T19:46:38.677Z",
-            "price": 4124.9,
-            "realizedPct": 0.233
-          },
-          {
-            "key": "H1",
-            "minutes": 60,
-            "dueAt": "2026-11-09T19:46:40.662Z",
-            "capturedAt": "2026-11-09T20:16:39.773Z",
-            "price": 4146.5,
-            "realizedPct": 0.758
-          },
-          {
-            "key": "H4",
-            "minutes": 240,
-            "dueAt": "2026-11-09T22:46:40.662Z",
-            "capturedAt": "2026-11-09T23:16:41.893Z",
-            "price": 4144.7,
-            "realizedPct": 0.714
-          },
-          {
-            "key": "D1",
-            "minutes": 1440,
-            "dueAt": "2026-11-10T18:46:40.662Z",
-            "capturedAt": "2026-11-10T18:46:56.713Z",
-            "price": 4036.7,
-            "realizedPct": -1.91
-          },
-          {
-            "key": "W1",
-            "minutes": 10080,
-            "dueAt": "2026-11-16T18:46:40.662Z",
-            "capturedAt": "2026-11-16T18:49:14.473Z",
-            "price": 3852.2,
-            "realizedPct": -6.393
-          },
-          {
-            "key": "MN1",
-            "minutes": 43200,
-            "dueAt": "2026-12-09T18:46:40.662Z",
-            "capturedAt": "2026-12-09T18:51:48.964Z",
-            "price": 3800.9,
-            "realizedPct": -7.64
-          }
-        ],
-        "reaction": {
-          "state": "COMPLETE",
-          "mfePct": 0.758,
-          "maePct": -7.64
-        },
-        "completedAt": "2026-12-09T18:51:48.964Z"
-      },
-      {
-        "key": "news:forex:US Dollar: Correction risk as rates ease – ING",
-        "tabId": "forex",
-        "kind": "news",
-        "title": "US Dollar: Correction risk as rates ease – ING",
-        "url": "https://www.fxstreet.com/news/us-dollar-correction-risk-as-rates-ease-ing-202611091008",
-        "impactScore": 0.08,
-        "priceSource": "yahoo:EURUSD=X",
-        "priceSymbol": "EURUSD=X",
-        "priceAtDetect": 1.1197,
-        "createdAt": "2026-11-09T11:16:39.599Z",
-        "checkpoints": [
-          {
-            "key": "M1",
-            "minutes": 1,
-            "dueAt": "2026-11-09T11:17:39.599Z",
-            "capturedAt": "2026-11-09T11:46:38.647Z",
-            "price": 1.1197,
-            "realizedPct": 0
-          },
-          {
-            "key": "M5",
-            "minutes": 5,
-            "dueAt": "2026-11-09T11:21:39.599Z",
-            "capturedAt": "2026-11-09T11:46:38.647Z",
-            "price": 1.1197,
-            "realizedPct": 0
-          },
-          {
-            "key": "M15",
-            "minutes": 15,
-            "dueAt": "2026-11-09T11:31:39.599Z",
-            "capturedAt": "2026-11-09T11:46:38.647Z",
-            "price": 1.1197,
-            "realizedPct": 0
-          },
-          {
-            "key": "M30",
-            "minutes": 30,
-            "dueAt": "2026-11-09T11:46:39.599Z",
-            "capturedAt": "2026-11-09T12:16:37.833Z",
-            "price": 1.1191,
-            "realizedPct": -0.054
-          },
-          {
-            "key": "H1",
-            "minutes": 60,
-            "dueAt": "2026-11-09T12:16:39.599Z",
-            "capturedAt": "2026-11-09T12:46:36.540Z",
-            "price": 1.1191,
-            "realizedPct": -0.054
-          },
-          {
-            "key": "H4",
-            "minutes": 240,
-            "dueAt": "2026-11-09T15:16:39.599Z",
-            "capturedAt": "2026-11-09T15:46:39.239Z",
-            "price": 1.1196,
-            "realizedPct": -0.009
-          },
-          {
-            "key": "D1",
-            "minutes": 1440,
-            "dueAt": "2026-11-10T11:16:39.599Z",
-            "capturedAt": "2026-11-10T11:16:52.262Z",
-            "price": 1.1226,
-            "realizedPct": 0.259
-          },
-          {
-            "key": "W1",
-            "minutes": 10080,
-            "dueAt": "2026-11-16T11:16:39.599Z",
-            "capturedAt": "2026-11-16T11:19:10.982Z",
-            "price": 1.1007,
-            "realizedPct": -1.697
-          },
-          {
-            "key": "MN1",
-            "minutes": 43200,
-            "dueAt": "2026-12-09T11:16:39.599Z",
-            "capturedAt": "2026-12-09T18:51:48.964Z",
-            "price": 1.0871,
-            "realizedPct": -2.911
-          }
-        ],
-        "reaction": {
-          "state": "COMPLETE",
-          "mfePct": 0.259,
-          "maePct": -2.911
-        },
-        "completedAt": "2026-12-09T18:51:48.964Z"
-      },
-      {
-        "key": "news:forex:EUR/GBP: Sterling still too strong vs Euro – ING",
-        "tabId": "forex",
-        "kind": "news",
-        "title": "EUR/GBP: Sterling still too strong vs Euro – ING",
-        "url": "https://www.fxstreet.com/news/eur-gbp-sterling-still-too-strong-vs-euro-ing-202611091036",
+        "title": "Gold falls over 1% as hawkish Fed remarks weigh ahead of US CPI",
+        "url": "https://www.fxstreet.com/news/gold-falls-over-1-as-hawkish-fed-remarks-weigh-ahead-of-us-cpi-202611101046",
         "impactScore": -0.15,
         "priceSource": "yahoo:EURUSD=X",
         "priceSymbol": "EURUSD=X",
-        "priceAtDetect": 1.1197,
-        "createdAt": "2026-11-09T11:16:39.599Z",
+        "priceAtDetect": 1.122,
+        "createdAt": "2026-11-10T11:46:52.474Z",
         "checkpoints": [
           {
             "key": "M1",
             "minutes": 1,
-            "dueAt": "2026-11-09T11:17:39.599Z",
-            "capturedAt": "2026-11-09T11:46:38.647Z",
-            "price": 1.1197,
-            "realizedPct": 0
+            "dueAt": "2026-11-10T11:47:52.474Z",
+            "capturedAt": "2026-11-10T12:16:53.251Z",
+            "price": 1.1222,
+            "realizedPct": 0.018
           },
           {
             "key": "M5",
             "minutes": 5,
-            "dueAt": "2026-11-09T11:21:39.599Z",
-            "capturedAt": "2026-11-09T11:46:38.647Z",
-            "price": 1.1197,
-            "realizedPct": 0
+            "dueAt": "2026-11-10T11:51:52.474Z",
+            "capturedAt": "2026-11-10T12:16:53.251Z",
+            "price": 1.1222,
+            "realizedPct": 0.018
           },
           {
             "key": "M15",
             "minutes": 15,
-            "dueAt": "2026-11-09T11:31:39.599Z",
-            "capturedAt": "2026-11-09T11:46:38.647Z",
-            "price": 1.1197,
-            "realizedPct": 0
+            "dueAt": "2026-11-10T12:01:52.474Z",
+            "capturedAt": "2026-11-10T12:16:53.251Z",
+            "price": 1.1222,
+            "realizedPct": 0.018
           },
           {
             "key": "M30",
             "minutes": 30,
-            "dueAt": "2026-11-09T11:46:39.599Z",
-            "capturedAt": "2026-11-09T12:16:37.833Z",
-            "price": 1.1191,
-            "realizedPct": -0.054
+            "dueAt": "2026-11-10T12:16:52.474Z",
+            "capturedAt": "2026-11-10T12:16:53.251Z",
+            "price": 1.1222,
+            "realizedPct": 0.018
           },
           {
             "key": "H1",
             "minutes": 60,
-            "dueAt": "2026-11-09T12:16:39.599Z",
-            "capturedAt": "2026-11-09T12:46:36.540Z",
-            "price": 1.1191,
-            "realizedPct": -0.054
+            "dueAt": "2026-11-10T12:46:52.474Z",
+            "capturedAt": "2026-11-10T12:46:54.381Z",
+            "price": 1.1217,
+            "realizedPct": -0.027
           },
           {
             "key": "H4",
             "minutes": 240,
-            "dueAt": "2026-11-09T15:16:39.599Z",
-            "capturedAt": "2026-11-09T15:46:39.239Z",
-            "price": 1.1196,
-            "realizedPct": -0.009
+            "dueAt": "2026-11-10T15:46:52.474Z",
+            "capturedAt": "2026-11-10T15:46:58.145Z",
+            "price": 1.1172,
+            "realizedPct": -0.428
           },
           {
             "key": "D1",
             "minutes": 1440,
-            "dueAt": "2026-11-10T11:16:39.599Z",
-            "capturedAt": "2026-11-10T11:16:52.262Z",
-            "price": 1.1226,
-            "realizedPct": 0.259
+            "dueAt": "2026-11-11T11:46:52.474Z",
+            "capturedAt": "2026-11-11T11:58:38.788Z",
+            "price": 1.114,
+            "realizedPct": -0.713
           },
           {
             "key": "W1",
             "minutes": 10080,
-            "dueAt": "2026-11-16T11:16:39.599Z",
-            "capturedAt": "2026-11-16T11:19:10.982Z",
-            "price": 1.1007,
-            "realizedPct": -1.697
+            "dueAt": "2026-11-17T11:46:52.474Z",
+            "capturedAt": "2026-11-17T11:49:41.645Z",
+            "price": 1.0997,
+            "realizedPct": -1.988
           },
           {
             "key": "MN1",
             "minutes": 43200,
-            "dueAt": "2026-12-09T11:16:39.599Z",
-            "capturedAt": "2026-12-09T18:51:48.964Z",
-            "price": 1.0871,
-            "realizedPct": -2.911
+            "dueAt": "2026-12-10T11:46:52.474Z",
+            "capturedAt": "2026-12-10T14:26:06.325Z",
+            "price": 1.0841,
+            "realizedPct": -3.378
           }
         ],
         "reaction": {
           "state": "COMPLETE",
-          "mfePct": 0.259,
-          "maePct": -2.911
+          "mfePct": 0.018,
+          "maePct": -3.378
         },
-        "completedAt": "2026-12-09T18:51:48.964Z"
+        "completedAt": "2026-12-10T14:26:06.325Z"
       },
       {
-        "key": "news:crypto:US Dollar: Correction risk as rates ease – ING",
-        "tabId": "crypto",
+        "key": "news:forex:US Dollar: Supported near term, softer later – ING",
+        "tabId": "forex",
         "kind": "news",
-        "title": "US Dollar: Correction risk as rates ease – ING",
-        "url": "https://www.fxstreet.com/news/us-dollar-correction-risk-as-rates-ease-ing-202611091008",
-        "impactScore": 0.14,
-        "priceSource": "coinbase:BTC-USD",
-        "priceSymbol": "BTC-USD",
-        "priceAtDetect": 74036.24,
-        "createdAt": "2026-11-09T11:16:39.599Z",
+        "title": "US Dollar: Supported near term, softer later – ING",
+        "url": "https://www.fxstreet.com/news/us-dollar-supported-near-term-softer-later-ing-202611101056",
+        "impactScore": -0.15,
+        "priceSource": "yahoo:EURUSD=X",
+        "priceSymbol": "EURUSD=X",
+        "priceAtDetect": 1.122,
+        "createdAt": "2026-11-10T11:46:52.474Z",
         "checkpoints": [
           {
             "key": "M1",
             "minutes": 1,
-            "dueAt": "2026-11-09T11:17:39.599Z",
-            "capturedAt": "2026-11-09T11:46:38.647Z",
-            "price": 74415.92,
-            "realizedPct": 0.513
+            "dueAt": "2026-11-10T11:47:52.474Z",
+            "capturedAt": "2026-11-10T12:16:53.251Z",
+            "price": 1.1222,
+            "realizedPct": 0.018
           },
           {
             "key": "M5",
             "minutes": 5,
-            "dueAt": "2026-11-09T11:21:39.599Z",
-            "capturedAt": "2026-11-09T11:46:38.647Z",
-            "price": 74415.92,
-            "realizedPct": 0.513
+            "dueAt": "2026-11-10T11:51:52.474Z",
+            "capturedAt": "2026-11-10T12:16:53.251Z",
+            "price": 1.1222,
+            "realizedPct": 0.018
           },
           {
             "key": "M15",
             "minutes": 15,
-            "dueAt": "2026-11-09T11:31:39.599Z",
-            "capturedAt": "2026-11-09T11:46:38.647Z",
-            "price": 74415.92,
-            "realizedPct": 0.513
+            "dueAt": "2026-11-10T12:01:52.474Z",
+            "capturedAt": "2026-11-10T12:16:53.251Z",
+            "price": 1.1222,
+            "realizedPct": 0.018
           },
           {
             "key": "M30",
             "minutes": 30,
-            "dueAt": "2026-11-09T11:46:39.599Z",
-            "capturedAt": "2026-11-09T12:16:37.833Z",
-            "price": 74406.69,
-            "realizedPct": 0.5
+            "dueAt": "2026-11-10T12:16:52.474Z",
+            "capturedAt": "2026-11-10T12:16:53.251Z",
+            "price": 1.1222,
+            "realizedPct": 0.018
           },
           {
             "key": "H1",
             "minutes": 60,
-            "dueAt": "2026-11-09T12:16:39.599Z",
-            "capturedAt": "2026-11-09T12:46:36.540Z",
-            "price": 74710.19,
-            "realizedPct": 0.91
+            "dueAt": "2026-11-10T12:46:52.474Z",
+            "capturedAt": "2026-11-10T12:46:54.381Z",
+            "price": 1.1217,
+            "realizedPct": -0.027
           },
           {
             "key": "H4",
             "minutes": 240,
-            "dueAt": "2026-11-09T15:16:39.599Z",
-            "capturedAt": "2026-11-09T15:46:39.239Z",
-            "price": 75470.58,
-            "realizedPct": 1.937
+            "dueAt": "2026-11-10T15:46:52.474Z",
+            "capturedAt": "2026-11-10T15:46:58.145Z",
+            "price": 1.1172,
+            "realizedPct": -0.428
           },
           {
             "key": "D1",
             "minutes": 1440,
-            "dueAt": "2026-11-10T11:16:39.599Z",
-            "capturedAt": "2026-11-10T11:16:52.262Z",
-            "price": 74297.85,
-            "realizedPct": 0.353
+            "dueAt": "2026-11-11T11:46:52.474Z",
+            "capturedAt": "2026-11-11T11:58:38.788Z",
+            "price": 1.114,
+            "realizedPct": -0.713
           },
           {
             "key": "W1",
             "minutes": 10080,
-            "dueAt": "2026-11-16T11:16:39.599Z",
-            "capturedAt": "2026-11-16T11:19:10.982Z",
-            "price": 64693.64,
-            "realizedPct": -12.619
+            "dueAt": "2026-11-17T11:46:52.474Z",
+            "capturedAt": "2026-11-17T11:49:41.645Z",
+            "price": 1.0997,
+            "realizedPct": -1.988
           },
           {
             "key": "MN1",
             "minutes": 43200,
-            "dueAt": "2026-12-09T11:16:39.599Z",
-            "capturedAt": "2026-12-09T18:51:48.964Z",
-            "price": 50763.9,
-            "realizedPct": -31.434
+            "dueAt": "2026-12-10T11:46:52.474Z",
+            "capturedAt": "2026-12-10T14:26:06.325Z",
+            "price": 1.0841,
+            "realizedPct": -3.378
           }
         ],
         "reaction": {
           "state": "COMPLETE",
-          "mfePct": 1.937,
-          "maePct": -31.434
+          "mfePct": 0.018,
+          "maePct": -3.378
         },
-        "completedAt": "2026-12-09T18:51:48.964Z"
+        "completedAt": "2026-12-10T14:26:06.325Z"
       },
       {
-        "key": "news:crypto:EUR/GBP: Sterling still too strong vs Euro – ING",
+        "key": "news:forex:Silver Price Forecast: XAG/USD plummets to near $52 as Fed’s Waller cautions larger rate hike",
+        "tabId": "forex",
+        "kind": "news",
+        "title": "Silver Price Forecast: XAG/USD plummets to near $52 as Fed’s Waller cautions larger rate hike",
+        "url": "https://www.fxstreet.com/news/silver-price-forecast-xag-usd-plummets-to-near-52-as-feds-waller-cautions-larger-rate-hike-202611101115",
+        "impactScore": -0.15,
+        "priceSource": "yahoo:EURUSD=X",
+        "priceSymbol": "EURUSD=X",
+        "priceAtDetect": 1.122,
+        "createdAt": "2026-11-10T11:46:52.474Z",
+        "checkpoints": [
+          {
+            "key": "M1",
+            "minutes": 1,
+            "dueAt": "2026-11-10T11:47:52.474Z",
+            "capturedAt": "2026-11-10T12:16:53.251Z",
+            "price": 1.1222,
+            "realizedPct": 0.018
+          },
+          {
+            "key": "M5",
+            "minutes": 5,
+            "dueAt": "2026-11-10T11:51:52.474Z",
+            "capturedAt": "2026-11-10T12:16:53.251Z",
+            "price": 1.1222,
+            "realizedPct": 0.018
+          },
+          {
+            "key": "M15",
+            "minutes": 15,
+            "dueAt": "2026-11-10T12:01:52.474Z",
+            "capturedAt": "2026-11-10T12:16:53.251Z",
+            "price": 1.1222,
+            "realizedPct": 0.018
+          },
+          {
+            "key": "M30",
+            "minutes": 30,
+            "dueAt": "2026-11-10T12:16:52.474Z",
+            "capturedAt": "2026-11-10T12:16:53.251Z",
+            "price": 1.1222,
+            "realizedPct": 0.018
+          },
+          {
+            "key": "H1",
+            "minutes": 60,
+            "dueAt": "2026-11-10T12:46:52.474Z",
+            "capturedAt": "2026-11-10T12:46:54.381Z",
+            "price": 1.1217,
+            "realizedPct": -0.027
+          },
+          {
+            "key": "H4",
+            "minutes": 240,
+            "dueAt": "2026-11-10T15:46:52.474Z",
+            "capturedAt": "2026-11-10T15:46:58.145Z",
+            "price": 1.1172,
+            "realizedPct": -0.428
+          },
+          {
+            "key": "D1",
+            "minutes": 1440,
+            "dueAt": "2026-11-11T11:46:52.474Z",
+            "capturedAt": "2026-11-11T11:58:38.788Z",
+            "price": 1.114,
+            "realizedPct": -0.713
+          },
+          {
+            "key": "W1",
+            "minutes": 10080,
+            "dueAt": "2026-11-17T11:46:52.474Z",
+            "capturedAt": "2026-11-17T11:49:41.645Z",
+            "price": 1.0997,
+            "realizedPct": -1.988
+          },
+          {
+            "key": "MN1",
+            "minutes": 43200,
+            "dueAt": "2026-12-10T11:46:52.474Z",
+            "capturedAt": "2026-12-10T14:26:06.325Z",
+            "price": 1.0841,
+            "realizedPct": -3.378
+          }
+        ],
+        "reaction": {
+          "state": "COMPLETE",
+          "mfePct": 0.018,
+          "maePct": -3.378
+        },
+        "completedAt": "2026-12-10T14:26:06.325Z"
+      },
+      {
+        "key": "news:crypto:Fed's Waller calls for higher interest rates to curb inflation",
         "tabId": "crypto",
         "kind": "news",
-        "title": "EUR/GBP: Sterling still too strong vs Euro – ING",
-        "url": "https://www.fxstreet.com/news/eur-gbp-sterling-still-too-strong-vs-euro-ing-202611091036",
+        "title": "Fed's Waller calls for higher interest rates to curb inflation",
+        "url": "https://www.fxstreet.com/news/feds-waller-calls-for-higher-interest-rates-to-curb-inflation-202611101043",
         "impactScore": -0.08,
         "priceSource": "coinbase:BTC-USD",
         "priceSymbol": "BTC-USD",
-        "priceAtDetect": 74036.24,
-        "createdAt": "2026-11-09T11:16:39.599Z",
+        "priceAtDetect": 74308.21,
+        "createdAt": "2026-11-10T11:46:52.474Z",
         "checkpoints": [
           {
             "key": "M1",
             "minutes": 1,
-            "dueAt": "2026-11-09T11:17:39.599Z",
-            "capturedAt": "2026-11-09T11:46:38.647Z",
-            "price": 74415.92,
-            "realizedPct": 0.513
+            "dueAt": "2026-11-10T11:47:52.474Z",
+            "capturedAt": "2026-11-10T12:16:53.251Z",
+            "price": 74262.34,
+            "realizedPct": -0.062
           },
           {
             "key": "M5",
             "minutes": 5,
-            "dueAt": "2026-11-09T11:21:39.599Z",
-            "capturedAt": "2026-11-09T11:46:38.647Z",
-            "price": 74415.92,
-            "realizedPct": 0.513
+            "dueAt": "2026-11-10T11:51:52.474Z",
+            "capturedAt": "2026-11-10T12:16:53.251Z",
+            "price": 74262.34,
+            "realizedPct": -0.062
           },
           {
             "key": "M15",
             "minutes": 15,
-            "dueAt": "2026-11-09T11:31:39.599Z",
-            "capturedAt": "2026-11-09T11:46:38.647Z",
-            "price": 74415.92,
-            "realizedPct": 0.513
+            "dueAt": "2026-11-10T12:01:52.474Z",
+            "capturedAt": "2026-11-10T12:16:53.251Z",
+            "price": 74262.34,
+            "realizedPct": -0.062
           },
           {
             "key": "M30",
             "minutes": 30,
-            "dueAt": "2026-11-09T11:46:39.599Z",
-            "capturedAt": "2026-11-09T12:16:37.833Z",
-            "price": 74406.69,
-            "realizedPct": 0.5
+            "dueAt": "2026-11-10T12:16:52.474Z",
+            "capturedAt": "2026-11-10T12:16:53.251Z",
+            "price": 74262.34,
+            "realizedPct": -0.062
           },
           {
             "key": "H1",
             "minutes": 60,
-            "dueAt": "2026-11-09T12:16:39.599Z",
-            "capturedAt": "2026-11-09T12:46:36.540Z",
-            "price": 74710.19,
-            "realizedPct": 0.91
+            "dueAt": "2026-11-10T12:46:52.474Z",
+            "capturedAt": "2026-11-10T12:46:54.381Z",
+            "price": 74143.84,
+            "realizedPct": -0.221
           },
           {
             "key": "H4",
             "minutes": 240,
-            "dueAt": "2026-11-09T15:16:39.599Z",
-            "capturedAt": "2026-11-09T15:46:39.239Z",
-            "price": 75470.58,
-            "realizedPct": 1.937
+            "dueAt": "2026-11-10T15:46:52.474Z",
+            "capturedAt": "2026-11-10T15:46:58.145Z",
+            "price": 73118.21,
+            "realizedPct": -1.601
           },
           {
             "key": "D1",
             "minutes": 1440,
-            "dueAt": "2026-11-10T11:16:39.599Z",
-            "capturedAt": "2026-11-10T11:16:52.262Z",
-            "price": 74297.85,
-            "realizedPct": 0.353
+            "dueAt": "2026-11-11T11:46:52.474Z",
+            "capturedAt": "2026-11-11T11:58:38.788Z",
+            "price": 73908.65,
+            "realizedPct": -0.538
           },
           {
             "key": "W1",
             "minutes": 10080,
-            "dueAt": "2026-11-16T11:16:39.599Z",
-            "capturedAt": "2026-11-16T11:19:10.982Z",
-            "price": 64693.64,
-            "realizedPct": -12.619
+            "dueAt": "2026-11-17T11:46:52.474Z",
+            "capturedAt": "2026-11-17T11:49:41.645Z",
+            "price": 64793.1,
+            "realizedPct": -12.805
           },
           {
             "key": "MN1",
             "minutes": 43200,
-            "dueAt": "2026-12-09T11:16:39.599Z",
-            "capturedAt": "2026-12-09T18:51:48.964Z",
-            "price": 50763.9,
-            "realizedPct": -31.434
+            "dueAt": "2026-12-10T11:46:52.474Z",
+            "capturedAt": "2026-12-10T14:26:06.325Z",
+            "price": 48342.05,
+            "realizedPct": -34.944
           }
         ],
         "reaction": {
           "state": "COMPLETE",
-          "mfePct": 1.937,
-          "maePct": -31.434
+          "mfePct": -0.062,
+          "maePct": -34.944
         },
-        "completedAt": "2026-12-09T18:51:48.964Z"
-      },
-      {
-        "key": "news:gold:US Dollar: Correction risk as rates ease – ING",
-        "tabId": "gold",
-        "kind": "news",
-        "title": "US Dollar: Correction risk as rates ease – ING",
-        "url": "https://www.fxstreet.com/news/us-dollar-correction-risk-as-rates-ease-ing-202611091008",
-        "impactScore": 0.12,
-        "priceSource": "yahoo:GC=F",
-        "priceSymbol": "GC=F",
-        "priceAtDetect": 4108.4,
-        "createdAt": "2026-11-09T11:16:39.599Z",
-        "checkpoints": [
-          {
-            "key": "M1",
-            "minutes": 1,
-            "dueAt": "2026-11-09T11:17:39.599Z",
-            "capturedAt": "2026-11-09T11:46:38.647Z",
-            "price": 4118.6,
-            "realizedPct": 0.248
-          },
-          {
-            "key": "M5",
-            "minutes": 5,
-            "dueAt": "2026-11-09T11:21:39.599Z",
-            "capturedAt": "2026-11-09T11:46:38.647Z",
-            "price": 4118.6,
-            "realizedPct": 0.248
-          },
-          {
-            "key": "M15",
-            "minutes": 15,
-            "dueAt": "2026-11-09T11:31:39.599Z",
-            "capturedAt": "2026-11-09T11:46:38.647Z",
-            "price": 4118.6,
-            "realizedPct": 0.248
-          },
-          {
-            "key": "M30",
-            "minutes": 30,
-            "dueAt": "2026-11-09T11:46:39.599Z",
-            "capturedAt": "2026-11-09T12:16:37.833Z",
-            "price": 4117.1,
-            "realizedPct": 0.212
-          },
-          {
-            "key": "H1",
-            "minutes": 60,
-            "dueAt": "2026-11-09T12:16:39.599Z",
-            "capturedAt": "2026-11-09T12:46:36.540Z",
-            "price": 4124.7,
-            "realizedPct": 0.397
-          },
-          {
-            "key": "H4",
-            "minutes": 240,
-            "dueAt": "2026-11-09T15:16:39.599Z",
-            "capturedAt": "2026-11-09T15:46:39.238Z",
-            "price": 4128.1,
-            "realizedPct": 0.48
-          },
-          {
-            "key": "D1",
-            "minutes": 1440,
-            "dueAt": "2026-11-10T11:16:39.599Z",
-            "capturedAt": "2026-11-10T11:16:52.262Z",
-            "price": 4077.1,
-            "realizedPct": -0.762
-          },
-          {
-            "key": "W1",
-            "minutes": 10080,
-            "dueAt": "2026-11-16T11:16:39.599Z",
-            "capturedAt": "2026-11-16T11:19:10.981Z",
-            "price": 3875.1,
-            "realizedPct": -5.679
-          },
-          {
-            "key": "MN1",
-            "minutes": 43200,
-            "dueAt": "2026-12-09T11:16:39.599Z",
-            "capturedAt": "2026-12-09T18:51:48.964Z",
-            "price": 3800.9,
-            "realizedPct": -7.485
-          }
-        ],
-        "reaction": {
-          "state": "COMPLETE",
-          "mfePct": 0.48,
-          "maePct": -7.485
-        },
-        "completedAt": "2026-12-09T18:51:48.964Z"
+        "completedAt": "2026-12-10T14:26:06.325Z"
       }
     ],
     "quoteSnapshots": {
       "gold": {
-        "price": 3787.3,
-        "marketAt": "2026-12-10T08:04:21.000Z",
+        "price": 3795.4,
+        "marketAt": "2026-12-10T14:16:03.000Z",
         "source": "yahoo:GC=F",
         "symbol": "GC=F",
         "priceKind": "FUTURES"
       },
       "crypto": {
-        "price": 48146.8,
-        "marketAt": "2026-12-10T08:14:24.533Z",
+        "price": 48342.05,
+        "marketAt": "2026-12-10T14:26:04.490Z",
         "source": "coinbase:BTC-USD",
         "symbol": "BTC-USD",
         "priceKind": "CRYPTO"
       },
       "forex": {
-        "price": 1.0859,
-        "marketAt": "2026-12-10T08:14:09.000Z",
+        "price": 1.0841,
+        "marketAt": "2026-12-10T14:25:07.000Z",
         "source": "yahoo:EURUSD=X",
         "symbol": "EURUSD=X",
         "priceKind": "FOREX"
