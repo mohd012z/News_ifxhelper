@@ -1,0 +1,36 @@
+name: Staging spot candle sync
+on:
+  push:
+    branches: ["fix/gold-candle-sync-20261212"]
+    paths: [".github/workflows/staging-spot-candle-sync.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: staging-spot-candle-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/fix/gold-candle-sync-20261212'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --ignore-scripts
+      - run: node test/spot-candle-builder.test.js && node test/mark-engine.test.js && node test/mark-research.test.js && node test/candle-archive.test.js
+      - run: node build-candles.js
+      - name: Validate clean snapshot
+        run: |
+          node -e "const d=require('./candles-auto.json');if(d.schemaVersion!==2||d.source!=='DUKASCOPY_SPOT_BID'||d.instrument!=='xauusd'||Object.keys(d.bars).length!==21||Object.keys(d.frames).length!==21||Object.values(d.bars).some(a=>!Array.isArray(a)||a.length<60))throw Error('Incomplete spot snapshot');console.log('Validated spot snapshot; not live',d.generatedAt);"
+      - name: Commit snapshot to staging only
+        run: |
+          test "$(git branch --show-current)" = fix/gold-candle-sync-20261212
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add candles-auto.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "data(staging): validated spot-only candle snapshot [skip ci]"
+          git push origin HEAD:refs/heads/fix/gold-candle-sync-20261212
