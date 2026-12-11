@@ -39,7 +39,10 @@ export function acceptBatch(old,x,now){
     if(x.quote.tickTime===old.quote.tickTime)assert(x.quote.bid===old.quote.bid&&x.quote.ask===old.quote.ask,"same timestamp conflicting quote");
   }
   const observed=old&&x.quote.tickTime>old.quote.tickTime?now:old?.quoteObservedAt??null;
-  return {symbol:x.symbol,broker:x.broker,brokerSymbol:x.brokerSymbol,quote:x.quote,frames:x.frames,receivedAt:now,quoteObservedAt:observed};
+  // Keep recent tails of every TF across rotations; current frames remain exact latest batch.
+  const tailFrames={...(old?.tailFrames||old?.frames||{})};
+  for(const [tf,bars] of Object.entries(x.frames))tailFrames[tf]=mergeBars(tailFrames[tf],bars).slice(-12);
+  return {symbol:x.symbol,broker:x.broker,brokerSymbol:x.brokerSymbol,quote:x.quote,frames:x.frames,tailFrames,receivedAt:now,quoteObservedAt:observed};
 }
 export function quoteState(x,now){
   if(!x)return "NO_DATA";
@@ -94,7 +97,7 @@ export class Mt5Feed {
         const records=await this.state.storage.list({prefix:"h:"});
         for(const [key,bars] of records)frames[key.slice(2)]=bars;
       }
-      for(const [tf,bars] of Object.entries(old.frames))frames[tf]=mergeBars(frames[tf],bars);
+      for(const [tf,bars] of Object.entries(u.searchParams.get("history")==="1"?(old.tailFrames||old.frames):old.frames))frames[tf]=mergeBars(frames[tf],bars);
       return json({ok:true,symbol:old.symbol,broker:old.broker,brokerSymbol:old.brokerSymbol,quote:old.quote,receivedAt:old.receivedAt,quoteObservedAt:old.quoteObservedAt,state:quoteState(old,Date.now()),frames,liveTfs:Object.keys(old.frames),timeBasis:"broker_server_clock_not_utc"});
     }catch(e){return json({ok:false,error:"storage unavailable"},503);}
   }
