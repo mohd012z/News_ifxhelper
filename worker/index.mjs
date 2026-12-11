@@ -215,7 +215,7 @@ async function candlesRoute(url,assetRef="main"){
   const bars=[...new Map(rows.filter(validSpotBar).map(b=>[b.t,b])).values()].sort((a,b)=>a.t-b.t).slice(-TF_LIMIT[tf]);
   if(!bars.length)return reply({ok:false,state:"NO_DATA",tf},503);
   const age=Date.now()-Date.parse(meta.sourceAt),last=bars.at(-1);
-  const fresh=Number.isFinite(age)&&age>=0&&age<=3600000&&meta.state==="SNAPSHOT"&&bars.length>=50;
+  const m1=d.bars?.M1?.at(-1);const fresh=Number.isFinite(age)&&age>=0&&age<=3600000&&meta.state==="SNAPSHOT"&&bars.length>=50&&validSpotBar(m1)&&Date.now()-m1.t<=45*60000;
   return reply({ok:true,tf,symbol:"XAU/USD",canonicalSymbol:"XAUUSD",label:"Dukascopy spot (XAU/USD)",source:d.source,generatedAt:d.generatedAt,sourceAt:meta.sourceAt||null,lastBarTime:last.t,lastPrice:last.c,state:fresh?"SNAPSHOT":meta.state==="WARMING_UP"?"WARMING_UP":"STALE",fresh:false,timeBasis:"UTC",bars});
  }catch(e){return reply({ok:false,state:"UNAVAILABLE",error:"spot history unavailable"},503);}
 }
