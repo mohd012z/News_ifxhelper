@@ -1,0 +1,23 @@
+'use strict';
+const assert=require('node:assert/strict'),R=require('../lib/mark-research');
+const flat=Array.from({length:60},(_,i)=>({time:new Date(i*60000).toISOString(),open:100,high:100.3,low:99.7,close:100}));
+const bull=flat.concat([{open:100,high:102.2,low:99.9,close:102},{open:102,high:102.4,low:101.7,close:102.1},{open:101,high:101.2,low:100.35,close:101.05},{open:101.05,high:101.5,low:100.95,close:101.4}].map((b,i)=>({...b,time:new Date((60+i)*60000).toISOString()})));
+const next={time:new Date(64*60000).toISOString(),open:101.4,high:105,low:100,close:101.5};
+const all=bull.concat(next);
+assert.equal(R.models.length,10);
+for(let m=0;m<10;m++){assert.equal(R.plan(flat,m,60000).direction,0);assert.ok([0,1,-1].includes(R.plan(bull,m,60000).direction));}
+assert.equal(R.plan(bull,0,60000).direction,1);
+assert.equal(R.plan(bull,2,60000).direction,1);
+const a=R.replay(all,0,60000,0,63,65);
+assert.equal(a.closed,1);assert.equal(a.ambiguous,1);assert.ok(Math.abs(a.netR+1)<1e-9);
+const b=R.replay(all,0,60000,.1,63,65);assert.ok(b.netR<a.netR);
+assert.equal(R.replay(bull.concat({...next,time:new Date(66*60000).toISOString()}),0,60000,0,63,65).expired,1);
+assert.equal(R.replay(bull.concat({...next,high:101.6,low:101.2,close:101.5}),0,60000,0,63,65).fills,1);
+assert.equal(R.replay(bull.concat({...next,open:110,high:111,low:109,close:110}),0,60000,0,63,65).gapSkipped,1);
+assert.equal(R.replay(all,0,60000,0,64,65).closed,0);
+assert.deepEqual(R.replay(all.concat({...next,time:new Date(65*60000).toISOString()}),0,60000,0,63,65),a);
+assert.equal(R.higher(flat,60000).length,15);assert.equal(R.higher(flat.filter((_,i)=>i!==3),60000).length,14);assert.equal(R.higher(flat,86400000).length,0);
+const csv='time,open,high,low,close\n'+all.map(x=>[x.time,x.open,x.high,x.low,x.close].join(',')).join('\n');
+assert.deepEqual(R.parseCSV(csv).map(x=>[x.time,x.open,x.high,x.low,x.close]),all.map(x=>[x.time,x.open,x.high,x.low,x.close]));assert.throws(()=>R.parseCSV(csv.replace('1970-01-01T00:00:00.000Z','1970-01-01 00:00:00')));assert.throws(()=>R.parseCSV(csv+'\n'+csv.split('\n').pop()));
+assert.ok(R.replay(all,0,60000,-1).error);
+console.log('Mark V3: 39 assertions passed');
