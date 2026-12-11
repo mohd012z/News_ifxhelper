@@ -2,7 +2,7 @@ name: Staging V6 broker verification
 on:
   push:
     branches: ["fix/gold-candle-sync-20261212"]
-    paths: [".github/workflows/staging-v6-broker-verify.yml"]
+    paths: [".github/workflows/staging-v6-broker-verify.yml", "test/gold-candle-sync.test.mjs", "test/broker-platform-v6.test.mjs"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -35,4 +35,5 @@ jobs:
           npm run test:bbma-chart-ohlc
           npm run test:worker
       - name: Full repository tests
+        if: always() && !cancelled()
         run: npm test
