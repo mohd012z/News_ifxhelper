@@ -2928,33 +2928,33 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-11T01:27:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T01:58:02.151Z",
+          "price": 3681.6,
+          "realizedPct": -0.114
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-11T01:31:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T01:58:02.151Z",
+          "price": 3681.6,
+          "realizedPct": -0.114
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-11T01:41:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T01:58:02.151Z",
+          "price": 3681.6,
+          "realizedPct": -0.114
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-11T01:56:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T01:58:02.151Z",
+          "price": 3681.6,
+          "realizedPct": -0.114
         },
         {
           "key": "H1",
@@ -2996,7 +2996,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.114,
+        "maePct": -0.114
+      }
     },
     {
       "key": "news:gold:Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
@@ -3014,33 +3019,33 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-11T01:27:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T01:58:02.151Z",
+          "price": 3681.6,
+          "realizedPct": -0.114
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-11T01:31:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T01:58:02.151Z",
+          "price": 3681.6,
+          "realizedPct": -0.114
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-11T01:41:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T01:58:02.151Z",
+          "price": 3681.6,
+          "realizedPct": -0.114
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-11T01:56:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T01:58:02.151Z",
+          "price": 3681.6,
+          "realizedPct": -0.114
         },
         {
           "key": "H1",
@@ -3082,7 +3087,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.114,
+        "maePct": -0.114
+      }
     },
     {
       "key": "news:crypto:Short-dated Treasury yields rise as CPI powers January Fed rate hike bets",
@@ -3100,33 +3110,33 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-11T01:27:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T01:58:02.151Z",
+          "price": 47241.07,
+          "realizedPct": 0.18
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-11T01:31:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T01:58:02.151Z",
+          "price": 47241.07,
+          "realizedPct": 0.18
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-11T01:41:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T01:58:02.151Z",
+          "price": 47241.07,
+          "realizedPct": 0.18
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-11T01:56:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T01:58:02.151Z",
+          "price": 47241.07,
+          "realizedPct": 0.18
         },
         {
           "key": "H1",
@@ -3168,7 +3178,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": 0.18,
+        "maePct": 0.18
+      }
     },
     {
       "key": "news:crypto:Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
@@ -3186,33 +3201,33 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-11T01:27:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T01:58:02.151Z",
+          "price": 47241.07,
+          "realizedPct": 0.18
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-11T01:31:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T01:58:02.151Z",
+          "price": 47241.07,
+          "realizedPct": 0.18
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-11T01:41:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T01:58:02.151Z",
+          "price": 47241.07,
+          "realizedPct": 0.18
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-11T01:56:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T01:58:02.151Z",
+          "price": 47241.07,
+          "realizedPct": 0.18
         },
         {
           "key": "H1",
@@ -3254,7 +3269,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": 0.18,
+        "maePct": 0.18
+      }
     },
     {
       "key": "news:forex:Short-dated Treasury yields rise as CPI powers January Fed rate hike bets",
@@ -3272,33 +3292,33 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-11T01:27:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T01:58:02.151Z",
+          "price": 1.0783,
+          "realizedPct": 0.074
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-11T01:31:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T01:58:02.151Z",
+          "price": 1.0783,
+          "realizedPct": 0.074
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-11T01:41:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T01:58:02.151Z",
+          "price": 1.0783,
+          "realizedPct": 0.074
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-11T01:56:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T01:58:02.151Z",
+          "price": 1.0783,
+          "realizedPct": 0.074
         },
         {
           "key": "H1",
@@ -3340,7 +3360,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": 0.074,
+        "maePct": 0.074
+      }
     },
     {
       "key": "news:forex:Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
@@ -3358,33 +3383,33 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-11T01:27:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T01:58:02.151Z",
+          "price": 1.0783,
+          "realizedPct": 0.074
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-11T01:31:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T01:58:02.151Z",
+          "price": 1.0783,
+          "realizedPct": 0.074
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-11T01:41:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T01:58:02.151Z",
+          "price": 1.0783,
+          "realizedPct": 0.074
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-11T01:56:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T01:58:02.151Z",
+          "price": 1.0783,
+          "realizedPct": 0.074
         },
         {
           "key": "H1",
@@ -3426,7 +3451,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": 0.074,
+        "maePct": 0.074
+      }
     }
   ],
   "results": [
