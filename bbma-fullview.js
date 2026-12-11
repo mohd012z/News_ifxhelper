@@ -840,7 +840,12 @@
     var bars = barsFor(state.tf);
     if (!bars.length) {
       setMarkPlan(null,state.tf);
-      state.container.innerHTML = '<div class="bbx-empty" style="padding:18px">CHART_WAITING · ' + state.tf + ' history loading…</div>';
+      if(state.chart&&state.candles){
+        state.candles.setData([]);state._bars=[];state.lastKey='';state.lastFitKey='';
+        OVERLAY_KEYS.forEach(function(k){if(state.overlays[k])state.overlays[k].setData([]);});
+        [state.zoneSeries,state.smcSeries,state.ewSeries,state.rsiLine,state.macdHist,state.macdLine,state.macdSig].forEach(function(x){if(x)try{x.setData([]);}catch(e){}});
+        state._zones=[];zoneState.zones=[];smcState.data=null;ewState.data=null;updateZoneCount();
+      }else state.container.innerHTML = '<div class="bbx-empty" style="padding:18px">CHART_WAITING · ' + state.tf + ' history loading…</div>';
       return;
     }
     if (!ensureChart()) {
@@ -886,7 +891,7 @@
     // for that TF (higher TFs load up to 240 bars — showing all of them on a phone
     // makes W1/MN1 candles look dense/"obvious"); the ⤢ Fit view button still
     // reveals the full history.
-    var fitKey = state.tf + ':' + bars.length + ':' + bars[bars.length - 1].time;
+    var fitKey = state.tf;
     if (state.lastFitKey !== fitKey) {
       fitForTF(false);
       state.lastFitKey = fitKey;
@@ -966,24 +971,22 @@
 
   // ---- live updates -----------------------------------------------------------------
   function onRuntimeUpdated() {
-    if (!state.chart || !state.container || !state.container.isConnected) return;
-    var bars = barsFor(state.tf);
-    if (!bars.length) return;
-    var key = bars.length + ':' + bars[bars.length - 1].time + ':' + bars[bars.length - 1].close;
-    if (key === state.lastKey) return;
-    if (state._bars.length && bars[bars.length - 1].time === state._bars[state._bars.length - 1].time &&
-        bars.length === state._bars.length) {
-      computeOverlays(bars);
-      state._bars = bars;
-      var last = bars[bars.length - 1];
-      try {
+    var root=document.getElementById('fv-chart');
+    if(!root||!root.isConnected||!root.clientWidth)return;
+    if(!state.chart||state.container!==root){render();return;}
+    var bars=barsFor(state.tf),diff=window.BBMARuntime?.chartDelta(state._bars,bars)||'RESET';
+    if(!bars.length){feed();return;}
+    if(diff==='SAME')return;
+    if(diff==='LAST'){
+      computeOverlays(bars);state._bars=bars;
+      var last=bars.at(-1);
+      try{
         state.candles.update(last);
-        OVERLAY_KEYS.forEach(function (k) {
-          if (Number.isFinite(last[k])) { try { state.overlays[k].update({ time: last.time, value: last[k] }); } catch (e) { } }
-        });
-      } catch (e) { feed(); }
-      state.lastKey = key;
-      return;
+        OVERLAY_KEYS.forEach(function(k){if(state.overlays[k]&&Number.isFinite(last[k]))state.overlays[k].update({time:last.time,value:last[k]});});
+        setOscillators();
+        // Structural zones use a full refresh only on closed-history changes.
+        return;
+      }catch(e){}
     }
     feed();
   }
