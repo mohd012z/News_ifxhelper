@@ -38,7 +38,7 @@ async function build({fetchRates,now=Date.now(),previous={}}){
     const next=aggregate(rows,frame);
     const old=trusted(previous)&&Array.isArray(previous.bars?.[tf])?previous.bars[tf].filter(valid):[];
     if(old.length&&next.at(-1).t<old.at(-1).t)throw Error('source regressed');
-    bars[tf]=next;frames[tf]={state:next.length>=50?'SNAPSHOT':'WARMING_UP',sourceAt:generatedAt,lastBarTime:next.at(-1).t,count:next.length,source:SOURCE};
+    bars[tf]=next;frames[tf]={state:next.length<50?'WARMING_UP':now-next.at(-1).t>(typeof frame==='number'?frame*60000:frame==='week'?7*86400000:31*86400000)+45*60000?'STALE':'SNAPSHOT',sourceAt:generatedAt,lastBarTime:next.at(-1).t,count:next.length,source:SOURCE};
    }
   }catch(e){
    for(const tf of Object.keys(group.frames)){
