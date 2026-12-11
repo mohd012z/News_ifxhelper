@@ -69,10 +69,15 @@ void OnTick(){
  Print("Mark ",side," setup ",TimeToString(Time[1]));
  if(first||!IsTesting()||!EnableTesterOrders||Existing())return;
  RefreshRates();if(Ask-Bid>MaxSpreadATR*r.atr)return;
- double entry=NormalizeDouble(r.entry,Digits),sl=NormalizeDouble(r.sl,Digits),tp=NormalizeDouble(r.tp2,Digits);
+ double tickSize=SymbolInfoDouble(Symbol(),SYMBOL_TRADE_TICK_SIZE),tickValue=SymbolInfoDouble(Symbol(),SYMBOL_TRADE_TICK_VALUE);
+ if(tickSize<=0||tickValue<=0)return;
+ double entry=NormalizeDouble((r.direction>0?MathCeil(r.entry/tickSize):MathFloor(r.entry/tickSize))*tickSize,Digits);
+ double sl=NormalizeDouble((r.direction>0?MathFloor(r.sl/tickSize):MathCeil(r.sl/tickSize))*tickSize,Digits);
+ double risk=r.direction*(entry-sl);if(risk<=0||risk>3*r.atr)return;
+ double rawTp=entry+r.direction*2*risk;
+ double tp=NormalizeDouble((r.direction>0?MathCeil(rawTp/tickSize):MathFloor(rawTp/tickSize))*tickSize,Digits);
  double stop=MarketInfo(Symbol(),MODE_STOPLEVEL)*Point;
  if((r.direction>0?entry-Ask:Bid-entry)<=stop||MathAbs(entry-sl)<=stop||MathAbs(tp-entry)<=stop)return;
- double tickSize=MarketInfo(Symbol(),MODE_TICKSIZE),tickValue=MarketInfo(Symbol(),MODE_TICKVALUE);
  double step=MarketInfo(Symbol(),MODE_LOTSTEP),minLot=MarketInfo(Symbol(),MODE_MINLOT),maxLot=MarketInfo(Symbol(),MODE_MAXLOT);
  if(tickSize<=0||tickValue<=0||step<=0||minLot<=0||MathAbs(entry-sl)<=0)return;
  double lots=MathFloor(MathMin(maxLot,AccountEquity()*RiskPercent/100.0/(MathAbs(entry-sl)/tickSize*tickValue))/step)*step;
