@@ -225,7 +225,7 @@ export default {
   async fetch(request, env = {}) {
     const url = new URL(request.url);
     if (url.pathname.startsWith("/api/mt5/")) return brokerRoute(request, env);
-    const assetRef = env.MT5_STAGING_ASSETS === "1" ? "staging/mt5-broker-feed-dec09" : "main";
+    const assetRef = env.MT5_STAGING_ASSETS === "1" ? "fix/gold-candle-sync-20261212" : "main";
 
     if (request.method === "OPTIONS") {
       return new Response(null, {
