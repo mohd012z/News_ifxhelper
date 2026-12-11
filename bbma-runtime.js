@@ -70,6 +70,7 @@ function loadRealHistory(){
     if(d.schemaVersion!==2||d.source!=="DUKASCOPY_SPOT_BID"||d.instrument!=="xauusd")throw Error("unverified or mixed snapshot");
     Object.keys(TFS).forEach(function(tf){var meta=d.frames&&d.frames[tf];if(meta&&meta.source===d.source)seedFromReal(tf,d.bars&&d.bars[tf],meta);});
     var ready=Object.keys(TFS).every(function(tf){var m=publicMeta[tf],age=m?Date.now()-Date.parse(m.sourceAt):Infinity;return realTfs[tf]&&m.state==="SNAPSHOT"&&age>=0&&age<=3600000;});
+    var m1=frames.M1[frames.M1.length-1];ready=ready&&!!m1&&Date.now()-m1._b<=45*60000;
     var any=Object.keys(realTfs).some(function(tf){return frames[tf].length>0;});
     publicState=ready?"SNAPSHOT":any?"STALE_OR_PARTIAL":"NO_DATA";
     var latest=frames.M1[frames.M1.length-1]||frames.M5[frames.M5.length-1];
