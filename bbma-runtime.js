@@ -3,8 +3,8 @@
 var TFS={M1:60000,M2:120000,M3:180000,M4:240000,M5:300000,M6:360000,M10:600000,M12:720000,M15:900000,M20:1200000,M30:1800000,H1:3600000,H2:7200000,H3:10800000,H4:14400000,H6:21600000,H8:28800000,H12:43200000,D1:86400000,W1:604800000,MN1:2592000000};
 var frames={},lastPrice=null,lastAt=null,max=240,realTfs={};
 var brokerMode=false,brokerToken="",brokerState="NO_DATA",brokerIdentity="",brokerQuote=null,brokerLiveTfs=[],brokerPolls=0,brokerInflight=false;
-var brokerReceivedAt=null,brokerObservedAt=null,brokerTimer=null,publicTimer=null,brokerEpoch=0;
-try{brokerMode=new URLSearchParams(location.search).get("feed")==="mt5";}catch(e){}
+var brokerPlatform="MT5",brokerReceivedAt=null,brokerObservedAt=null,brokerTimer=null,publicTimer=null,brokerEpoch=0;
+try{var requested=new URLSearchParams(location.search).get("feed");brokerMode=["mt4","mt5"].includes(requested);if(requested==="mt4")brokerPlatform="MT4";}catch(e){}
 function validBar(b){return b&&Number.isSafeInteger(b.t)&&b.t>0&&[b.o,b.h,b.l,b.c].every(function(v){return Number.isFinite(v)&&v>0;})&&b.l<=Math.min(b.o,b.c)&&b.h>=Math.max(b.o,b.c);}
 function sameBar(a,b){return !!a&&!!b&&['time','open','high','low','close','volume'].every(function(k){return (a[k]??0)===(b[k]??0);});}
 // Compare all visible bars, not just the last close. Historical correction => full refresh.
@@ -17,9 +17,10 @@ function clearFeed(){
  Object.keys(TFS).forEach(function(tf){frames[tf]=[];realTfs[tf]=false;});
  lastPrice=null;lastAt=null;brokerIdentity='';brokerQuote=null;brokerLiveTfs=[];brokerPolls=0;brokerReceivedAt=null;brokerObservedAt=null;publicMeta={};publicState='NO_DATA';
 }
-function connectBroker(token){
+function connectBroker(token,platform=brokerPlatform){
+ if(!["MT4","MT5"].includes(platform))return false;
  if(typeof token!=='string'||token.trim().length<32)return false;
- brokerEpoch++;clearFeed();brokerToken=token.trim();brokerMode=true;brokerState='CONNECTING';publish();brokerBanner();
+ brokerEpoch++;clearFeed();brokerPlatform=platform;brokerToken=token.trim();brokerMode=true;brokerState='CONNECTING';publish();brokerBanner();
  if(!brokerTimer)brokerTimer=setInterval(pollBroker,10000);
  pollBroker();return true;
 }
@@ -33,21 +34,23 @@ function brokerBanner(){
   if(!el){el=document.createElement("div");el.id="mt5-feed-banner";el.setAttribute("role","status");el.style.cssText="padding:8px 12px;font:12px system-ui;background:#132b3b;color:#eaf7ff";document.body.prepend(el);}
   el.replaceChildren();
   var label=document.createElement("span");
-  label.textContent=brokerMode?"MT5 BROKER ONLY · "+brokerState+(brokerIdentity?" · "+brokerIdentity:"")+(brokerQuote?" · Bid "+brokerQuote.bid+" / Ask "+brokerQuote.ask:"")+" · Broker clock (not UTC/MYT) ":"PUBLIC SPOT SNAPSHOT · "+publicState+" ";
+  label.textContent=brokerMode?brokerPlatform+" BROKER ONLY · "+brokerState+(brokerIdentity?" · "+brokerIdentity:"")+(brokerQuote?" · Bid "+brokerQuote.bid+" / Ask "+brokerQuote.ask:"")+" · Broker clock (not UTC/MYT) ":"PUBLIC SPOT SNAPSHOT · "+publicState+" ";
   el.appendChild(label);
-  var button=document.createElement("button");button.type="button";button.textContent=brokerMode&&brokerToken?"Disconnect broker":"Connect MT5 feed";
-  button.onclick=function(){if(brokerMode&&brokerToken){disconnectBroker();return;}var t=window.prompt("Private read token only (not broker password)");if(t&&!connectBroker(t))window.alert("Read token must be at least 32 characters.");};el.appendChild(button);
+  var select=document.createElement("select");select.setAttribute("aria-label","Broker platform");
+  ["MT4","MT5"].forEach(function(p){var o=document.createElement("option");o.value=p;o.textContent=p;o.selected=p===brokerPlatform;select.appendChild(o);});select.disabled=!!brokerToken;el.appendChild(select);
+  var button=document.createElement("button");button.type="button";button.textContent=brokerMode&&brokerToken?"Disconnect broker":"Connect broker feed";
+  button.onclick=function(){if(brokerMode&&brokerToken){disconnectBroker();return;}var t=window.prompt("Private read token only (not broker password)");if(t&&!connectBroker(t,select.value))window.alert("Read token must be at least 32 characters.");};el.appendChild(button);
 }
 function pollBroker(){
   if(!brokerMode||brokerInflight||document.hidden)return;
-  if(!brokerToken){brokerState="AUTH_REQUIRED";publish();brokerBanner();return;}
+  if(!brokerToken){if(brokerState!=="AUTH_REQUIRED"){brokerState="AUTH_REQUIRED";publish();brokerBanner();}return;}
   brokerInflight=true;
   var epoch=brokerEpoch,full=(brokerPolls%3===0);
-  fetchWithTimeoutBroker(location.origin+"/api/mt5/snapshot?symbol=XAUUSD&history="+(full?"1":"0"))
+  fetchWithTimeoutBroker(location.origin+"/api/mt5/snapshot?symbol=XAUUSD&platform="+brokerPlatform+"&history="+(full?"1":"0"))
     .then(function(r){if(!r.ok){var e=Error("HTTP "+r.status);e.status=r.status;throw e;}return r.json();})
     .then(function(d){
       if(epoch!==brokerEpoch||!brokerMode)return;
-      if(!d.ok||d.symbol!=="XAUUSD"||!d.broker||!d.brokerSymbol||!d.quote||!d.frames||![d.quote.bid,d.quote.ask].every(function(v){return Number.isFinite(v)&&v>0;})||d.quote.ask<d.quote.bid||!Number.isSafeInteger(d.receivedAt))throw Error("Invalid broker snapshot");
+      if(!d.ok||(d.platform??"MT5")!==brokerPlatform||d.symbol!=="XAUUSD"||!d.broker||!d.brokerSymbol||!d.quote||!d.frames||![d.quote.bid,d.quote.ask].every(function(v){return Number.isFinite(v)&&v>0;})||d.quote.ask<d.quote.bid||!Number.isSafeInteger(d.receivedAt))throw Error("Invalid broker snapshot");
       var identity=d.broker+" / "+d.brokerSymbol;
       if(brokerIdentity&&brokerIdentity!==identity)throw Error("Feed identity changed");
       brokerIdentity=identity;brokerQuote=d.quote;brokerReceivedAt=d.receivedAt;brokerObservedAt=d.quoteObservedAt;brokerLiveTfs=Array.isArray(d.liveTfs)?d.liveTfs.filter(function(tf){return !!TFS[tf];}):[];
@@ -55,14 +58,14 @@ function pollBroker(){
         var a=d.frames[tf];if(!Array.isArray(a)||!a.length)return;
         var map=new Map((frames[tf]||[]).map(function(c){return [c._b,c];}));
         a.forEach(function(c){if(!validBar(c))return;
-          map.set(c.t,{_b:c.t,time:new Date(c.t).toISOString(),open:c.o,high:c.h,low:c.l,close:c.c,volume:c.v,source:"MT5_BROKER"});
+          map.set(c.t,{_b:c.t,time:new Date(c.t).toISOString(),open:c.o,high:c.h,low:c.l,close:c.c,volume:c.v,source:brokerPlatform+"_BROKER"});
         });
         frames[tf]=Array.from(map.values()).sort(function(a,b){return a._b-b._b;}).slice(-max);realTfs[tf]=frames[tf].length>=50;
       });
       lastPrice=d.quote.bid;lastAt=new Date(d.receivedAt).toISOString();
       brokerState=d.state==="LIVE"?(Object.keys(TFS).every(function(tf){return realTfs[tf]&&Array.isArray(d.liveTfs)&&d.liveTfs.indexOf(tf)>=0;})?"LIVE":"WARMING_UP"):d.state;
       brokerPolls++;
-    }).catch(function(e){if(epoch!==brokerEpoch)return;brokerState=e.status===401?"AUTH_REQUIRED":e.status===404?"NO_DATA":"STALE_OR_UNAVAILABLE";brokerLiveTfs=[];if(e.status===401)brokerToken="";}).finally(function(){brokerInflight=false;if(epoch===brokerEpoch){publish();brokerBanner();}else if(brokerMode)pollBroker();});
+    }).catch(function(e){if(epoch!==brokerEpoch)return;brokerState=e.status===401?"AUTH_REQUIRED":e.status===404?"NO_DATA":"STALE_OR_UNAVAILABLE";brokerLiveTfs=[];if(e.status===401){brokerToken="";clearFeed();if(brokerTimer){clearInterval(brokerTimer);brokerTimer=null;}}}).finally(function(){brokerInflight=false;if(epoch===brokerEpoch){publish();brokerBanner();}else if(brokerMode)pollBroker();});
 }
 function fetchWithTimeoutBroker(url){
   var ctl=new AbortController(),timeout=setTimeout(function(){ctl.abort();},8000);
@@ -116,7 +119,7 @@ function classify(a){
   var nCloses=Math.min(20,closes.length);
   var mid=sma(closes,nCloses)||closes[closes.length-1];
   var sq=closes.slice(-nCloses).reduce(function(s,x){return s+Math.pow(x-mid,2);},0)/nCloses;
-  var sd=Math.sqrt(sq)||1;
+  var sd=Math.sqrt(sq);
   var upper=mid+2*sd,lower=mid-2*sd;
   var nEma=Math.min(50,closes.length);
   var e50=ema(closes,nEma)||mid;
@@ -165,23 +168,24 @@ function classify(a){
 }
 
 function publish(){
-  var mytTime=(lastAt?new Date(lastAt):new Date()).toLocaleTimeString('en-GB',{timeZone:'Asia/Kuala_Lumpur',hour:'2-digit',minute:'2-digit'})+' MYT';
+  var mytTime=lastAt?new Date(lastAt).toLocaleTimeString('en-GB',{timeZone:'Asia/Kuala_Lumpur',hour:'2-digit',minute:'2-digit'})+' MYT':'—';
   var out={symbol:"XAU/USD",price:lastPrice==null?null:lastPrice.toFixed(2),last:lastPrice==null?null:lastPrice.toFixed(2),at:lastAt,updatedMYT:mytTime,alertState:"UNVERIFIED",fresh:false,freshness:publicState,source:"DUKASCOPY_SPOT_BID",timeBasis:"UTC",ohlc:frames,candles:frames,frames:{},frameHealth:{...publicMeta},alerts:[],alertHistory:[],event:null};
   if(brokerMode){
     out.fresh=brokerState==="LIVE";out.freshness=brokerState;out.alertState="UNVERIFIED";
-    out.source="MT5_BROKER_ONLY";out.price=out.last=lastPrice==null?null:lastPrice.toFixed(2);out.at=lastAt;out.liveTfs=brokerLiveTfs.slice();out.broker=brokerIdentity;out.quote=brokerQuote;out.timeBasis="broker_server_clock_not_utc";
+    out.source=brokerPlatform+"_BROKER_ONLY";out.platform=brokerPlatform;out.price=out.last=lastPrice==null?null:lastPrice.toFixed(2);out.at=lastAt;out.liveTfs=brokerLiveTfs.slice();out.broker=brokerIdentity;out.quote=brokerQuote;out.timeBasis="broker_server_clock_not_utc";
     out.alerts=[];out.alertHistory=[];out.event=null;
   }
   Object.keys(frames).forEach(function(tf){
     var a=frames[tf],m=publicMeta[tf],age=m?Date.now()-Date.parse(m.sourceAt):Infinity;
     var m1=frames.M1.at(-1),spotCurrent=!!m1&&Date.now()-m1._b>=0&&Date.now()-m1._b<=45*60000;
-    var live=brokerMode&&["LIVE","WARMING_UP"].includes(brokerState)&&brokerObservedAt!==null&&Date.now()-brokerObservedAt<=45000&&Date.now()-brokerReceivedAt<=45000&&brokerLiveTfs.includes(tf);
+    var live=brokerMode&&["LIVE","WARMING_UP"].includes(brokerState)&&Number.isFinite(brokerObservedAt)&&Date.now()-brokerObservedAt>=0&&Date.now()-brokerObservedAt<=45000&&Date.now()-brokerReceivedAt>=0&&Date.now()-brokerReceivedAt<=45000&&brokerLiveTfs.includes(tf);
     var ready=brokerMode?live:!['NO_DATA','STALE_OR_UNAVAILABLE'].includes(publicState)&&spotCurrent&&m&&m.state==="SNAPSHOT"&&age>=0&&age<=3600000;
     var state=!a.length?"NO_DATA":!ready?"STALE":a.length<51?"WARMING_UP":brokerMode?"LIVE":"SNAPSHOT";
     out.frameHealth[tf]={state:state,count:a.length,sourceAt:brokerMode?brokerReceivedAt:m?.sourceAt??null,lastBarTime:a.at(-1)?._b??null};
     // Forming candle never qualifies a confirmed pattern.
     out.frames[tf]=classify((state==="LIVE"||state==="SNAPSHOT")?a.slice(0,-1):[]);
   });
+  out.fresh=brokerMode&&Object.values(out.frameHealth).every(function(m){return m.state==="LIVE";});
   out.mtf=out.frames;
   out.timeframes=out.frames;
   window.BBMA_RUNTIME=out;
