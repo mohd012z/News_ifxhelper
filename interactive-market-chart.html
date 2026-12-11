@@ -15,11 +15,11 @@
   <div class="top">
     <div class="brand">MARKET 360</div>
     <select id="symbolSel" aria-label="Symbol">
-      <option value="XAUUSD">XAUUSD</option><option value="BTCUSDT">BTCUSDT</option><option value="ETHUSDT">ETHUSDT</option><option value="BMS.1155">BMS.1155</option><option value="AAPL">AAPL</option>
+      <option value="XAUUSD">GOLD / XAUUSD</option><option value="BTCUSDT">BTCUSDT</option><option value="ETHUSDT">ETHUSDT</option><option value="BMS.1155">BMS.1155</option><option value="AAPL">AAPL</option>
     </select>
     <div class="symbol" id="symbolText">XAUUSD</div>
     <div class="price" id="lastPrice">—</div>
-    <span class="badge" id="feedBadge">DEMO</span>
+    <span class="badge" id="feedBadge">NO_DATA</span>
     <span class="badge" id="sourceBadge">source —</span>
     <span class="badge" id="latencyBadge">latency —</span>
   </div>
@@ -65,9 +65,10 @@
 'use strict';
 const L = window.LightweightCharts;
 if (!L) { document.getElementById('status').textContent = 'Lightweight Charts failed to load'; return; }
-const TFS = {M1:60,M5:300,M15:900,M30:1800,H1:3600,H4:14400,D1:86400,W1:604800};
+const TFS = {M1:60,M2:120,M3:180,M4:240,M5:300,M6:360,M10:600,M12:720,M15:900,M20:1200,M30:1800,H1:3600,H2:7200,H3:10800,H4:14400,H6:21600,H8:28800,H12:43200,D1:86400,W1:604800,MN1:2592000};
+const canonicalSymbol=s=>{const x=String(s??"").trim().toUpperCase();return ["GOLD","XAU/USD","XAUUSD"].includes(x)?"XAUUSD":x;};
 const TF_ORDER = Object.keys(TFS);
-const state = {symbol:'XAUUSD',tf:'M15',candles:{},runtime:null,follow:true,showBB:true,showEMA:true,showVolume:true,showMarkers:true,showSessions:true,source:'DEMO',latency:null,depth:[]};
+const state = {symbol:'XAUUSD',tf:'M15',candles:{},runtime:null,follow:true,showBB:true,showEMA:true,showVolume:true,showMarkers:true,showSessions:true,source:'NO_DATA',latency:null,depth:[]};
 const $ = s => document.querySelector(s);
 const tfGroup=$('#tfGroup');
 TF_ORDER.forEach(tf=>{const b=document.createElement('button');b.textContent=tf;b.dataset.tf=tf;b.className=tf===state.tf?'on':'';b.onclick=()=>switchTf(tf);tfGroup.appendChild(b);});
@@ -94,9 +95,9 @@ function normalizeCandle(c){
  const raw=c.time??c.timestamp??c.t??c._b; let t;
  if(typeof raw==='number') t=raw>1e12?Math.floor(raw/1000):Math.floor(raw);
  else t=Math.floor(new Date(raw).getTime()/1000);
- return {time:t,open:+c.open,high:+c.high,low:+c.low,close:+c.close,volume:+(c.volume??c.tick_volume??0),source:c.source||state.source};
+ return {time:t,open:+(c.open??c.o),high:+(c.high??c.h),low:+(c.low??c.l),close:+(c.close??c.c),volume:+(c.volume??c.tick_volume??c.v??0),source:c.source||state.source};
 }
-function clean(list){return (list||[]).map(normalizeCandle).filter(c=>Number.isFinite(c.time)&&[c.open,c.high,c.low,c.close].every(Number.isFinite)).sort((a,b)=>a.time-b.time).filter((c,i,a)=>!i||c.time!==a[i-1].time);}
+function clean(list){return (list||[]).map(normalizeCandle).filter(c=>Number.isFinite(c.time)&&[c.open,c.high,c.low,c.close].every(v=>Number.isFinite(v)&&v>0)&&c.low<=Math.min(c.open,c.close)&&c.high>=Math.max(c.open,c.close)).sort((a,b)=>a.time-b.time).filter((c,i,a)=>!i||c.time!==a[i-1].time);}
 function sma(a,n,i){if(i+1<n)return null;let s=0;for(let k=i-n+1;k<=i;k++)s+=a[k];return s/n;}
 function sd(a,n,i,m){if(i+1<n)return null;let s=0;for(let k=i-n+1;k<=i;k++)s+=(a[k]-m)*(a[k]-m);return Math.sqrt(s/n);}
 function indicators(a){
@@ -109,8 +110,8 @@ function indicators(a){
  return out;
 }
 function render(){
- const a=clean(state.candles[state.symbol]?.[state.tf]||[]); if(!a.length)return;
- candles.setData(a.map(({time,open,high,low,close})=>({time,open,high,low,close})));
+ const a=clean(state.candles[state.symbol]?.[state.tf]||[]); if(!a.length){[candles,bbU,bbM,bbL,ema,volume].forEach(s=>s.setData([]));if(markerApi)markerApi.setMarkers([]);$("#zones").innerHTML="";$("#lastPrice").textContent="—";$("#barStatus").textContent="No candles";$("#symbolText").textContent=state.symbol;$("#status").textContent="No verified candles for "+state.symbol+" "+state.tf;renderMtf();renderHealth();return;}
+ $("#status").textContent="";candles.setData(a.map(({time,open,high,low,close})=>({time,open,high,low,close})));
  const ind=indicators(a);bbU.setData(state.showBB?ind.u:[]);bbM.setData(state.showBB?ind.m:[]);bbL.setData(state.showBB?ind.l:[]);ema.setData(state.showEMA?ind.e:[]);
  volume.setData(state.showVolume?a.map(c=>({time:c.time,value:c.volume||0,color:c.close>=c.open?'rgba(40,214,138,.45)':'rgba(255,95,114,.45)'})):[]);
  const last=a[a.length-1];$('#lastPrice').textContent=fmt(last.close);$('#symbolText').textContent=state.symbol;
@@ -120,7 +121,7 @@ function render(){
  }
 function renderMarkers(a){
  if(!markerApi)return; if(!state.showMarkers){markerApi.setMarkers([]);return;}
- const r=state.runtime, x=r&&(r.mtf||r.frames||r.timeframes||{})[state.tf]; if(!x||!a.length){markerApi.setMarkers([]);return;}
+ const r=state.runtime&&canonicalSymbol(state.runtime.symbol)===state.symbol?state.runtime:null, x=r&&(r.mtf||r.frames||r.timeframes||{})[state.tf]; if(!x||!a.length){markerApi.setMarkers([]);return;}
  const last=a[a.length-1], ms=[];
  const add=(ok,text,pos,color,shape)=>{if(ok)ms.push({time:last.time,position:pos,color,shape,text});};
  add(x.momentum&&x.momentum!=='NONE','MOM','aboveBar','#ffc857','arrowDown');
@@ -137,28 +138,28 @@ function renderSessions(a){
  for(const [input,label,cls] of specs){const hm=$('#'+input).value.split(':').map(Number);const seen=new Set();for(const c of a){const p=mytParts(c.time), key=`${p.year}-${p.month}-${p.day}`;if(seen.has(key)||+p.hour!==hm[0]||+p.minute!==hm[1])continue;seen.add(key);const x1=chart.timeScale().timeToCoordinate(c.time),x2=chart.timeScale().timeToCoordinate(c.time+TFS[state.tf]);const y1=candles.priceToCoordinate(c.high),y2=candles.priceToCoordinate(c.low);if([x1,x2,y1,y2].some(v=>v==null))continue;const z=document.createElement('div');z.className='zone '+(cls==='us'?'us':'');z.style.left=Math.min(x1,x2)+'px';z.style.width=Math.max(3,Math.abs(x2-x1))+'px';z.style.top=Math.min(y1,y2)+'px';z.style.height=Math.max(3,Math.abs(y2-y1))+'px';z.innerHTML=`<span class="zone-label">${label}</span>`;root.appendChild(z);}}
 }
 function renderMtf(){
- const r=state.runtime, mtf=r&&(r.mtf||r.frames||r.timeframes)||{};let h='<div class="h">TF</div><div class="h">Trend</div><div class="h">Pattern</div><div class="h">Zone</div><div class="h">EMA</div>';
- ['MN1','W1','D1','H4','H1','M30','M15','M5','M1'].forEach(tf=>{const x=mtf[tf]||{};const trend=String(x.trend||'—'),cl=trend==='UP'?'state-up':trend==='DOWN'?'state-down':trend==='MIXED'?'state-mixed':'state-none';const pat=[x.momentum,x.extreme,x.mhv,x.csa||x.csak,x.reentry].find(v=>v&&v!=='NONE')||'—';h+=`<div class="h">${tf}</div><div class="${cl}">${trend}</div><div>${esc(pat)}</div><div>${esc(x.zone||x.location||'—')}</div><div>${esc(x.ema50Position||x.emaGap||'—')}</div>`;});$('#mtf').innerHTML=h;
+ const r=state.runtime&&canonicalSymbol(state.runtime.symbol)===state.symbol?state.runtime:null, mtf=r&&(r.mtf||r.frames||r.timeframes)||{};let h='<div class="h">TF</div><div class="h">Trend</div><div class="h">Pattern</div><div class="h">Zone</div><div class="h">EMA</div>';
+ TF_ORDER.slice().reverse().forEach(tf=>{const x=mtf[tf]||{};const trend=String(x.trend||'—'),cl=trend==='UP'?'state-up':trend==='DOWN'?'state-down':trend==='MIXED'?'state-mixed':'state-none';const pat=[x.momentum,x.extreme,x.mhv,x.csa||x.csak,x.reentry].find(v=>v&&v!=='NONE')||'—';h+=`<div class="h">${tf}</div><div class="${cl}">${trend}</div><div>${esc(pat)}</div><div>${esc(x.zone||x.location||'—')}</div><div>${esc(x.ema50Position||x.emaGap||'—')}</div>`;});$('#mtf').innerHTML=h;
  const ev=r&&(r.event||r.newsImpact);$('#news').innerHTML=ev?`<b>${esc(ev.name||ev.event||'EVENT')}</b><br>${esc(ev.mytDisplay||ev.timeMYT||ev.malaysiaTime||'')}<br>Prev ${esc(ev.previous||'—')} · Fcst ${esc(ev.forecast||'—')} · Actual ${esc(ev.actual||'—')}<br><br>${esc(ev.summary||r.newsSummary||'')}`:'No event context loaded.';
 }
 function renderHealth(){const raw=window.MARKET_PROVIDER_HEALTH||[];let rows=Array.isArray(raw)?raw:Object.entries(raw).map(([provider,v])=>({provider,...v}));if(!rows.length)rows=[{provider:state.source,state:state.source==='DEMO'?'DEMO':'LIVE',latencyMs:state.latency}];$('#health').innerHTML=rows.map(x=>`<div class="health-row"><b>${esc(x.provider||x.name||'source')}</b><span>${esc(x.state||x.status||'—')}</span><span>${x.latencyMs==null?'—':Math.round(x.latencyMs)+'ms'}</span></div>`).join('');}
 function fmt(n){if(!Number.isFinite(+n))return'—';const a=Math.abs(+n);return (+n).toLocaleString(undefined,{minimumFractionDigits:a<100?2:2,maximumFractionDigits:a<1?6:2});}
 function esc(v){return String(v??'—').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function switchTf(tf){state.tf=tf;tfGroup.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.tf===tf));render();}
-function bucket(ts,sec){return Math.floor(ts/sec)*sec;}
-function pushTick(symbol,price,at=Date.now(),vol=0){price=+price;if(!Number.isFinite(price)||price<=0)return;const ts=typeof at==='number'?(at>1e12?Math.floor(at/1000):Math.floor(at)):Math.floor(new Date(at).getTime()/1000);if(!state.candles[symbol])state.candles[symbol]={};for(const [tf,sec] of Object.entries(TFS)){const a=state.candles[symbol][tf]||(state.candles[symbol][tf]=[]),b=bucket(ts,sec),last=a[a.length-1];if(!last||last.time!==b)a.push({time:b,open:price,high:price,low:price,close:price,volume:vol,source:state.source});else{last.high=Math.max(last.high,price);last.low=Math.min(last.low,price);last.close=price;last.volume=(last.volume||0)+(+vol||0);}if(a.length>1500)a.shift();}
+function bucket(ts,sec){const d=new Date(ts*1000);if(sec===TFS.MN1)return Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),1)/1000;if(sec===TFS.W1){d.setUTCHours(0,0,0,0);d.setUTCDate(d.getUTCDate()-(d.getUTCDay()+6)%7);return d.getTime()/1000;}return Math.floor(ts/sec)*sec;}
+function pushTick(symbol,price,at=Date.now(),vol=0){symbol=canonicalSymbol(symbol);if(!symbol||state.runtime?.source==='MT5_BROKER_ONLY'&&canonicalSymbol(state.runtime.symbol)===symbol)return;price=+price;if(!Number.isFinite(price)||price<=0)return;const ts=typeof at==='number'?(at>1e12?Math.floor(at/1000):Math.floor(at)):Math.floor(new Date(at).getTime()/1000);if(!state.candles[symbol])state.candles[symbol]={};for(const [tf,sec] of Object.entries(TFS)){const a=state.candles[symbol][tf]||(state.candles[symbol][tf]=[]),b=bucket(ts,sec),last=a[a.length-1];if(last&&b<last.time)continue;if(!last||last.time!==b)a.push({time:b,open:price,high:price,low:price,close:price,volume:vol,source:state.source});else{last.high=Math.max(last.high,price);last.low=Math.min(last.low,price);last.close=price;last.volume=(last.volume||0)+(+vol||0);}if(a.length>1500)a.shift();}
  if(symbol===state.symbol){const c=state.candles[symbol][state.tf].at(-1);candles.update({time:c.time,open:c.open,high:c.high,low:c.low,close:c.close});$('#lastPrice').textContent=fmt(price);if(state.follow)chart.timeScale().scrollToRealTime();}
 }
-function setHistory(symbol,tf,list,source='IMPORT'){if(!state.candles[symbol])state.candles[symbol]={};state.candles[symbol][tf]=clean(list);state.source=source;setBadges();if(symbol===state.symbol&&tf===state.tf){render();chart.timeScale().fitContent();}}
-function applyRuntime(r){if(!r)return;state.runtime=r;state.source=r.source||state.source;const all=r.ohlc||r.candles||r.marketCandles||{};if(!state.candles[state.symbol])state.candles[state.symbol]={};Object.entries(all).forEach(([tf,a])=>{if(Array.isArray(a))state.candles[state.symbol][tf]=clean(a);});setBadges(r.fresh===false?'STALE':'LIVE');render();}
-function setBadges(mode){const f=$('#feedBadge');f.textContent=mode||state.source;f.className='badge '+((mode||'').match(/LIVE|FRESH/)||state.source!=='DEMO'?'live':'warn');$('#sourceBadge').textContent='source '+state.source;$('#latencyBadge').textContent='latency '+(state.latency==null?'—':Math.round(state.latency)+'ms');}
+function setHistory(symbol,tf,list,source='IMPORT'){symbol=canonicalSymbol(symbol);if(!symbol||!TFS[tf])return;if(!state.candles[symbol])state.candles[symbol]={};state.candles[symbol][tf]=clean(list);state.source=source;setBadges();if(symbol===state.symbol&&tf===state.tf){render();chart.timeScale().fitContent();}}
+function applyRuntime(r){const symbol=canonicalSymbol(r?.symbol);if(!symbol)return;state.runtime=r;const all=r.ohlc||r.candles||r.marketCandles||{};const next={};Object.entries(all).forEach(([tf,a])=>{if(TFS[tf]&&Array.isArray(a))next[tf]=clean(a.filter(c=>!['BASELINE_CACHE','DEMO','LIVE_TICK_DERIVED'].includes(c.source)));});state.candles[symbol]=next;if(symbol===state.symbol){state.source=r.source||'UNKNOWN';setBadges(r.fresh===true&&r.source==='MT5_BROKER_ONLY'?'LIVE':r.freshness==='WARMING_UP'?'WARMING_UP':'UNVERIFIED');render();}}
+function setBadges(mode){const f=$('#feedBadge');f.textContent=mode||state.source;f.className='badge '+(mode==='LIVE'?'live':'warn');$('#sourceBadge').textContent='source '+state.source;$('#latencyBadge').textContent='latency '+(state.latency==null?'—':Math.round(state.latency)+'ms');}
 function setDepth(levels){state.depth=levels||[];drawDepth();}
 function drawDepth(){const c=$('#depth'),dpr=devicePixelRatio||1,r=c.getBoundingClientRect();c.width=Math.max(1,Math.floor(r.width*dpr));c.height=Math.max(1,Math.floor(r.height*dpr));const g=c.getContext('2d');g.scale(dpr,dpr);g.clearRect(0,0,r.width,r.height);g.fillStyle='#07131d';g.fillRect(0,0,r.width,r.height);const a=state.depth;if(!a.length){g.fillStyle='#6f8da2';g.font='10px system-ui';g.fillText('No depth supplied',10,18);return;}const max=Math.max(...a.map(x=>Math.abs(+x.size||0)),1),row=r.height/Math.min(a.length,30);a.slice(0,30).forEach((x,i)=>{const w=(Math.abs(+x.size||0)/max)*(r.width*.9);g.fillStyle=(x.side==='ask'||x.side==='SELL')?'rgba(255,95,114,.45)':'rgba(40,214,138,.45)';g.fillRect(0,i*row,w,Math.max(1,row-1));g.fillStyle='#d8edf8';g.font='9px system-ui';g.fillText(`${fmt(+x.price)}  ${Math.round(+x.size||0)}`,4,i*row+Math.min(row-1,10));});}
 function seedDemo(){const now=Math.floor(Date.now()/1000),step=TFS.M1,a=[];let p=3820;for(let i=900;i>=0;i--){const t=bucket(now-i*step,step),o=p,c=o+(Math.sin(i*.31)+Math.cos(i*.17))*.45+(Math.random()-.5)*.8,h=Math.max(o,c)+Math.random()*1.1,l=Math.min(o,c)-Math.random()*1.1;p=c;a.push({time:t,open:o,high:h,low:l,close:c,volume:100+Math.random()*900,source:'DEMO'});}state.candles.XAUUSD={M1:a};resampleFromM1('XAUUSD');state.source='DEMO';setBadges('DEMO');render();chart.timeScale().fitContent();}
 function resampleFromM1(symbol){const base=state.candles[symbol]?.M1;if(!base)return;for(const [tf,sec] of Object.entries(TFS)){if(tf==='M1')continue;const out=[];for(const c of base){const b=bucket(c.time,sec),x=out[out.length-1];if(!x||x.time!==b)out.push({time:b,open:c.open,high:c.high,low:c.low,close:c.close,volume:c.volume||0,source:c.source});else{x.high=Math.max(x.high,c.high);x.low=Math.min(x.low,c.low);x.close=c.close;x.volume+=(c.volume||0);}}state.candles[symbol][tf]=out;}}
 function parseCsv(s){const rows=s.trim().split(/\r?\n/),head=rows.shift().split(',').map(x=>x.trim().toLowerCase());return rows.map(row=>{const v=row.split(',');const o={};head.forEach((h,i)=>o[h]=v[i]);return o;});}
 $('#fileInput').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const text=await f.text(),data=f.name.toLowerCase().endsWith('.csv')?parseCsv(text):JSON.parse(text);const list=Array.isArray(data)?data:(data.candles||data.data||[]);setHistory(state.symbol,state.tf,list,'LOCAL_FILE');$('#status').textContent=`Imported ${list.length} rows`; }catch(err){$('#status').textContent='Import failed: '+err.message;}};
-$('#symbolSel').onchange=e=>{state.symbol=e.target.value;$('#symbolText').textContent=state.symbol;if(!state.candles[state.symbol]?.[state.tf])$('#status').textContent='No candles loaded for '+state.symbol;render();};
+$('#symbolSel').onchange=e=>{state.symbol=canonicalSymbol(e.target.value);state.source='NO_DATA';setBadges('UNVERIFIED');$('#symbolText').textContent=state.symbol;if(!state.candles[state.symbol]?.[state.tf])$('#status').textContent='No candles loaded for '+state.symbol;render();};
 [['bbBtn','showBB'],['emaBtn','showEMA'],['volBtn','showVolume'],['markersBtn','showMarkers'],['sessionsBtn','showSessions'],['followBtn','follow']].forEach(([id,key])=>{$('#'+id).onclick=()=>{state[key]=!state[key];$('#'+id).classList.toggle('on',state[key]);render();};});
 $('#fitBtn').onclick=()=>chart.timeScale().fitContent();$('#fullBtn').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();$('#panelBtn').onclick=()=>$('#sidePanel').classList.toggle('closed');$('#tokyoTime').onchange=render;$('#usTime').onchange=render;
 chart.subscribeCrosshairMove(p=>{if(!p||!p.time)return;const d=p.seriesData.get(candles);if(!d)return;$('#legend').innerHTML=`<div class="ohlc">O ${fmt(d.open)} &nbsp; H ${fmt(d.high)} &nbsp; L ${fmt(d.low)} &nbsp; C ${fmt(d.close)}</div><div class="small">${new Date(Number(p.time)*1000).toISOString()} · ${state.tf}</div>`;});
@@ -169,7 +170,7 @@ window.addEventListener('xau-live-tick',e=>{const d=e.detail||{};if(d.price)push
 window.addEventListener('market-tick',e=>{const d=e.detail||{};if(d.price)pushTick(d.symbol||state.symbol,d.price,d.at||d.timestamp||Date.now(),d.volume||0);});
 window.InteractiveMarketChart={pushTick,setHistory,setDepth,applyRuntime,state,chart};
 setInterval(()=>{$('#clock').textContent=new Date().toLocaleString('en-GB',{timeZone:$('#tzSel').value==='MYT'?'Asia/Kuala_Lumpur':'UTC',hour12:false})+' '+$('#tzSel').value;},1000);
-seedDemo();if(window.BBMA_RUNTIME)applyRuntime(window.BBMA_RUNTIME);
+setBadges('NO_DATA');render();if(window.BBMA_RUNTIME)applyRuntime(window.BBMA_RUNTIME);
 })();
 </script>
 </body>
