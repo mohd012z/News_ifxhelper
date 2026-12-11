@@ -44,7 +44,8 @@ const trackingFetch = async (input) => {
     if (!globalThis.__candlesSnapshotMissing) {
       return new Response(JSON.stringify({
         generatedAt: "2026-11-08T06:00:00.000Z",
-        source: "dukascopy xauusd (bid, spot)",
+        schemaVersion:2, instrument:"xauusd", source: globalThis.__mixedCandles ? "dukascopy + GC=F" : "DUKASCOPY_SPOT_BID",
+        frames:{H4:{source:"DUKASCOPY_SPOT_BID",state:"WARMING_UP",sourceAt:"2026-11-08T06:00:00Z"},H1:{source:"DUKASCOPY_SPOT_BID",state:"WARMING_UP",sourceAt:"2026-11-08T06:00:00Z"}},
         bars: {
           H4: [
             { t: 1762502400000, o: 4000, h: 4010, l: 3995, c: 4005 },
@@ -174,10 +175,16 @@ try {
   globalThis.__candlesSnapshotMissing = true;
   r = await worker.fetch(new Request("https://gentle-violet-4a79.ifxhelper.workers.dev/api/candles?tf=H1"));
   const cd1 = await r.json();
-  assert.equal(cd1.ok, true, "yahoo fallback must rescue a missing snapshot");
-  assert.match(cd1.source, /yahoo/i);
-  assert.equal(cd1.bars.length, 5);
+  assert.equal(r.status,503);
+  assert.equal(cd1.ok,false,"missing spot snapshot must not be rescued by futures");
+  assert(!calls.some(u=>u.includes("chart/GC=F")),"futures must not enter spot route");
   globalThis.__candlesSnapshotMissing = false;
+  globalThis.__mixedCandles=true;
+  r=await worker.fetch(new Request("https://gentle-violet-4a79.ifxhelper.workers.dev/api/candles?tf=H4&symbol=GOLD"));
+  assert.equal(r.status,503);assert.equal((await r.json()).state,"QUARANTINED");
+  globalThis.__mixedCandles=false;
+  r=await worker.fetch(new Request("https://gentle-violet-4a79.ifxhelper.workers.dev/api/candles?tf=H4&symbol=GOLD"));
+  assert.equal(r.status,200);assert.equal((await r.json()).canonicalSymbol,"XAUUSD");
 
   // unknown tf -> 400
   r = await worker.fetch(new Request("https://gentle-violet-4a79.ifxhelper.workers.dev/api/candles?tf=XX"));
