@@ -19,7 +19,7 @@ function historical(){
 function render(){try{
  mode.disabled=model.value!=='v2';strict.disabled=model.value!=='v2';
  if(!window.MarkScan||!window.MarkResearch)return wait('WAIT — Mark engine unavailable');
- const closed=historical();if(closed.length<60)return wait('WAIT — insufficient provider history');
+ const closed=historical();if(closed.length<60)return wait('WAIT — stale, unverified or fewer than 60 closed provider candles');
  const next=window.BBMARuntime.snapshot().source+'|'+(window.BBMARuntime.snapshot().broker||'')+'|'+tf.value+'|'+mode.value+'|'+model.value+'|'+strict.checked+'|'+JSON.stringify(closed);
  if(next!==key){cached=model.value==='v2'?window.MarkScan(closed,Number(mode.value),strict.checked):window.MarkResearch.plan(closed,Number(model.value),tfMs[tf.value]);key=next;}
  const r=cached;overlay(r);
@@ -35,7 +35,7 @@ function render(){try{
   const f=file.files[0];if(!f)throw Error('Import broker OHLC CSV first (no mixed chart feed backtest).');
   if(f.size>2000000)throw Error('CSV maximum 2 MB');
   const bars=window.MarkResearch.parseCSV(await f.text()).slice(0,-1);if(id!==runId)return;
-  const ms=tfMs[csvTf.value],c=Number(cost.value);if(!ms||!cost.value.trim()||!Number.isFinite(c)||c<0)throw Error('Choose timeframe and nonnegative round-trip price cost');
+  const ms=tfMs[csvTf.value],c=Number(cost.value);if(!ms||['W1','MN1'].includes(csvTf.value)||!cost.value.trim()||!Number.isFinite(c)||c<0)throw Error('Choose timeframe and nonnegative round-trip price cost');
   if(bars.length<150)throw Error('Need at least 150 closed rows after last row removal');
   if(bars.some((b,i)=>i&&(Date.parse(b.time)-Date.parse(bars[i-1].time))%ms!==0))throw Error('CSV timestamps inconsistent with selected timeframe');
   worker=new Worker('./mark-research-worker.js');
