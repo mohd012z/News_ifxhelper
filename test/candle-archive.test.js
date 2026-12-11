@@ -1,0 +1,12 @@
+'use strict';
+const assert=require('node:assert/strict'),A=require('../lib/candle-archive');
+const t=Date.UTC(2026,11,11,12),b={t,o:4000,h:4002,l:3999,c:4001,closed:true};
+const id={symbol:'GOLD',provider:'BROKER_A',brokerSymbol:'GOLD',timeBasis:'BROKER_SERVER',tf:'M1'};
+const a=A.merge(null,{...id,bars:[b]});assert.equal(a.symbol,'XAUUSD');
+const c=A.merge(a,{...id,symbol:'XAUUSD',bars:[b,{...b,t:t+120000}]});
+assert.equal(c.report.inserted,1);assert.equal(c.report.duplicates,1);assert.equal(c.report.count,2);assert.equal(c.report.gaps.length,1);
+assert.throws(()=>A.merge(c,{...id,provider:'GC=F',bars:[b]}));
+assert.throws(()=>A.merge(c,{...id,bars:[{...b,c:4002}]}));
+assert.throws(()=>A.merge(c,{...id,bars:[{...b,t:t+180000,closed:false}]}));
+const m=A.merge(null,{...id,tf:'MN1',timeBasis:'UTC',bars:[{...b,t:Date.UTC(2026,0,1)},{...b,t:Date.UTC(2026,1,1)}]});assert.equal(m.report.gaps.length,0);
+console.log('Candle archive: 9 assertions passed');
