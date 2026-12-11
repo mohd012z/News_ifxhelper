@@ -11,6 +11,10 @@ const workflowFiles=fs.readdirSync(wfDir).filter(x=>/\.ya?ml$/i.test(x));
 for(const name of workflowFiles){
   const text=fs.readFileSync(path.join(wfDir,name),'utf8');
   if(!/\bgit push\b/.test(text)) continue;
+  if(name==='staging-spot-candle-sync.yml'){
+    assert(text.includes('group: staging-spot-candle-sync')&&text.includes("github.ref == 'refs/heads/fix/gold-candle-sync-20261212'")&&text.includes('git push origin HEAD:refs/heads/fix/gold-candle-sync-20261212')&&!/git push[^\n]*\bmain\b/.test(text),'staging writer must remain isolated');
+    continue;
+  }
   assert(text.includes('group: market-data-writer'), name+' writes main but is not in shared market-data-writer concurrency group');
   assert(!/^\s*queue:/m.test(text), name+' contains unsupported concurrency queue key');
   assert(text.includes('git pull --rebase origin main'), name+' pushes main without rebasing first');
