@@ -9,7 +9,7 @@ function wait(msg){key='';cached=null;overlay(null);out.textContent=msg;}
 function historical(){
  const rt=window.BBMARuntime,s=rt?.snapshot(),rows=rt?.frames[tf.value];
  if(!s||!rt.realTfs[tf.value]||!Array.isArray(rows))return [];
- const broker=['MT4_BROKER_ONLY','MT5_BROKER_ONLY'].includes(s.source);
+ const broker=['MT4_BROKER_ONLY','MT5_BROKER_ONLY','CTRADER_BROKER_ONLY'].includes(s.source);
  if(broker?s.frameHealth?.[tf.value]?.state!=='LIVE':s.source!=='DUKASCOPY_SPOT_BID'||s.frameHealth?.[tf.value]?.state!=='SNAPSHOT')return [];
  const expected=broker?(s.platform||'MT5')+'_BROKER':'REAL_DUKASCOPY';
  if(rows.some(b=>b.source!==expected))return [];
