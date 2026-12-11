@@ -1279,7 +1279,7 @@
     try {
       if (!state.chart || !state._bars.length) return;
       var bars = state._bars;
-      var fitKey = state.tf + ':' + bars.length + ':' + bars[bars.length - 1].time;
+      var fitKey = state.tf;
       if (state.lastFitKey === fitKey && !full) return;
       var ts = state.chart.timeScale();
       // Recent-view default per TF. Long TFs load 140-240 bars spanning the entire
