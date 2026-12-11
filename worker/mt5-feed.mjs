@@ -18,7 +18,7 @@ function cleanBars(a,max){
 }
 export function validateBatch(x){
   assert(plain(x)&&x.version===1&&SYMBOLS.has(canonicalSymbol(x.symbol))&&id(x.brokerSymbol)&&id(x.broker),"invalid feed identity");
-  const platform=x.platform??"MT5";assert(platform==="MT4"||platform==="MT5","invalid platform");
+  const platform=x.platform??"MT5";assert(["MT4","MT5","CTRADER"].includes(platform),"invalid platform");
   const q=x.quote;
   assert(plain(q)&&positive(q.bid)&&positive(q.ask)&&q.ask>=q.bid&&time(q.tickTime),"invalid quote");
   assert(plain(x.frames)&&Object.keys(x.frames).length>=1&&Object.keys(x.frames).length<=TFS.length,"invalid frames");
@@ -100,7 +100,7 @@ export class Mt5Feed {
         for(const [key,bars] of records)frames[key.slice(2)]=bars;
       }
       for(const [tf,bars] of Object.entries(u.searchParams.get("history")==="1"?(old.tailFrames||old.frames):old.frames))frames[tf]=mergeBars(frames[tf],bars);
-      return json({ok:true,symbol:old.symbol,broker:old.broker,brokerSymbol:old.brokerSymbol,quote:old.quote,receivedAt:old.receivedAt,quoteObservedAt:old.quoteObservedAt,state:quoteState(old,Date.now()),platform:old.platform??"MT5",frames,liveTfs:Object.keys(old.frames),timeBasis:"broker_server_clock_not_utc"});
+      return json({ok:true,symbol:old.symbol,broker:old.broker,brokerSymbol:old.brokerSymbol,quote:old.quote,receivedAt:old.receivedAt,quoteObservedAt:old.quoteObservedAt,state:quoteState(old,Date.now()),platform:old.platform??"MT5",frames,liveTfs:Object.keys(old.frames),timeBasis:old.platform==="CTRADER"?"UTC":"broker_server_clock_not_utc"});
     }catch(e){return json({ok:false,error:"storage unavailable"},503);}
   }
 }
@@ -113,13 +113,13 @@ export async function brokerRoute(req,env){
   try{
     if(ingest){
       const x=validateBatch(await boundedJson(req));
-      const obj=env.MT5_FEED.get(env.MT5_FEED.idFromName(x.platform==="MT4"?"MT4:"+x.symbol:x.symbol));
+      const obj=env.MT5_FEED.get(env.MT5_FEED.idFromName(x.platform==="MT5"?x.symbol:x.platform+":"+x.symbol));
       return obj.fetch(new Request("https://mt5.internal/ingest",{method:"POST",body:JSON.stringify(x),headers:{"Content-Type":"application/json"}}));
     }
     const symbol=canonicalSymbol(u.searchParams.get("symbol")||"XAUUSD");
     const platform=(u.searchParams.get("platform")||"MT5").toUpperCase();
-    if(platform!=="MT4"&&platform!=="MT5")return json({ok:false,error:"unknown platform"},400);
+    if(!["MT4","MT5","CTRADER"].includes(platform))return json({ok:false,error:"unknown platform"},400);
     if(!SYMBOLS.has(symbol))return json({ok:false,error:"unknown symbol"},400);
-    return env.MT5_FEED.get(env.MT5_FEED.idFromName(platform==="MT4"?"MT4:"+symbol:symbol)).fetch(new Request("https://mt5.internal/snapshot?history="+(u.searchParams.get("history")==="1"?"1":"0")));
+    return env.MT5_FEED.get(env.MT5_FEED.idFromName(platform==="MT5"?symbol:platform+":"+symbol)).fetch(new Request("https://mt5.internal/snapshot?history="+(u.searchParams.get("history")==="1"?"1":"0")));
   }catch(e){return json({ok:false,error:e instanceof RangeError?"body too large":e instanceof TypeError||e instanceof SyntaxError?"invalid batch":"feed unavailable"},e instanceof RangeError?413:e instanceof TypeError||e instanceof SyntaxError?400:503);}
 }
