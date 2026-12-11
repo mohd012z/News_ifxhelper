@@ -10,7 +10,7 @@ function historical(){
  const rt=window.BBMARuntime,s=rt?.snapshot(),rows=rt?.frames[tf.value];
  if(!s||!rt.realTfs[tf.value]||!Array.isArray(rows))return [];
  const broker=s.source==='MT5_BROKER_ONLY';
- if(broker?(!['LIVE','WARMING_UP'].includes(s.freshness)||!s.liveTfs?.includes(tf.value)):s.source!=='DUKASCOPY_SPOT_BID'||s.freshness!=='SNAPSHOT')return [];
+ if(broker?s.frameHealth?.[tf.value]?.state!=='LIVE':s.source!=='DUKASCOPY_SPOT_BID'||s.frameHealth?.[tf.value]?.state!=='SNAPSHOT')return [];
  const expected=broker?'MT5_BROKER':'REAL_DUKASCOPY';
  if(rows.some(b=>b.source!==expected))return [];
  // Always exclude the most recent potentially forming candle.
