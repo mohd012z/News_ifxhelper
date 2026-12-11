@@ -26,7 +26,7 @@
 (function () {
   'use strict';
 
-  var TF_LIST = ['M5', 'M15', 'M30', 'H1', 'H4', 'D1', 'W1', 'MN1'];
+  var TF_LIST = ["M1","M2","M3","M4","M5","M6","M10","M12","M15","M20","M30","H1","H2","H3","H4","H6","H8","H12","D1","W1","MN1"];
   var COLORS = {
     bg: '#0b1220', text: '#d7e2f4', grid: '#18233a',
     up: '#31df8b', down: '#ff596d',
