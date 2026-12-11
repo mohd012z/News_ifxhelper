@@ -3474,41 +3474,41 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-11T15:00:48.691Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T17:04:37.379Z",
+          "price": 3733.1,
+          "realizedPct": 0.11
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-11T15:04:48.691Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T17:04:37.379Z",
+          "price": 3733.1,
+          "realizedPct": 0.11
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-11T15:14:48.691Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T17:04:37.379Z",
+          "price": 3733.1,
+          "realizedPct": 0.11
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-11T15:29:48.691Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T17:04:37.379Z",
+          "price": 3733.1,
+          "realizedPct": 0.11
         },
         {
           "key": "H1",
           "minutes": 60,
           "dueAt": "2026-12-11T15:59:48.691Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T17:04:37.379Z",
+          "price": 3733.1,
+          "realizedPct": 0.11
         },
         {
           "key": "H4",
@@ -3542,7 +3542,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": 0.11,
+        "maePct": 0.11
+      }
     },
     {
       "key": "news:crypto:Citi advocates buying USD/CAD after dovish BoC, elevated U.S. CPI",
@@ -3560,41 +3565,41 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-11T15:00:48.691Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T17:04:37.379Z",
+          "price": 46765.29,
+          "realizedPct": 2.383
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-11T15:04:48.691Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T17:04:37.379Z",
+          "price": 46765.29,
+          "realizedPct": 2.383
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-11T15:14:48.691Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T17:04:37.379Z",
+          "price": 46765.29,
+          "realizedPct": 2.383
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-11T15:29:48.691Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T17:04:37.379Z",
+          "price": 46765.29,
+          "realizedPct": 2.383
         },
         {
           "key": "H1",
           "minutes": 60,
           "dueAt": "2026-12-11T15:59:48.691Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T17:04:37.379Z",
+          "price": 46765.29,
+          "realizedPct": 2.383
         },
         {
           "key": "H4",
@@ -3628,7 +3633,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": 2.383,
+        "maePct": 2.383
+      }
     },
     {
       "key": "news:forex:Citi advocates buying USD/CAD after dovish BoC, elevated U.S. CPI",
@@ -3646,41 +3656,41 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-11T15:00:48.691Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T17:04:37.379Z",
+          "price": 1.0791,
+          "realizedPct": 0.009
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-11T15:04:48.691Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T17:04:37.379Z",
+          "price": 1.0791,
+          "realizedPct": 0.009
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-11T15:14:48.691Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T17:04:37.379Z",
+          "price": 1.0791,
+          "realizedPct": 0.009
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-11T15:29:48.691Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T17:04:37.379Z",
+          "price": 1.0791,
+          "realizedPct": 0.009
         },
         {
           "key": "H1",
           "minutes": 60,
           "dueAt": "2026-12-11T15:59:48.691Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-11T17:04:37.379Z",
+          "price": 1.0791,
+          "realizedPct": 0.009
         },
         {
           "key": "H4",
@@ -3714,7 +3724,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": 0.009,
+        "maePct": 0.009
+      }
     }
   ],
   "results": [
