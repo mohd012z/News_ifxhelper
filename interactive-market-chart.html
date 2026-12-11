@@ -121,7 +121,7 @@ function render(){
  }
 function renderMarkers(a){
  if(!markerApi)return; if(!state.showMarkers){markerApi.setMarkers([]);return;}
- const r=state.runtime&&canonicalSymbol(state.runtime.symbol)===state.symbol?state.runtime:null, x=r&&(r.mtf||r.frames||r.timeframes||{})[state.tf]; if(!x||!a.length){markerApi.setMarkers([]);return;}
+ const r=state.runtime&&canonicalSymbol(state.runtime.symbol)===state.symbol?state.runtime:null, x=r&&(r.mtf||r.frames||r.timeframes||{})[state.tf]; if(!x||x.state!=='READY'||!a.length){markerApi.setMarkers([]);return;}
  const last=a[a.length-1], ms=[];
  const add=(ok,text,pos,color,shape)=>{if(ok)ms.push({time:last.time,position:pos,color,shape,text});};
  add(x.momentum&&x.momentum!=='NONE','MOM','aboveBar','#ffc857','arrowDown');
@@ -142,7 +142,7 @@ function renderMtf(){
  TF_ORDER.slice().reverse().forEach(tf=>{const x=mtf[tf]||{};const trend=String(x.trend||'—'),cl=trend==='UP'?'state-up':trend==='DOWN'?'state-down':trend==='MIXED'?'state-mixed':'state-none';const pat=[x.momentum,x.extreme,x.mhv,x.csa||x.csak,x.reentry].find(v=>v&&v!=='NONE')||'—';h+=`<div class="h">${tf}</div><div class="${cl}">${trend}</div><div>${esc(pat)}</div><div>${esc(x.zone||x.location||'—')}</div><div>${esc(x.ema50Position||x.emaGap||'—')}</div>`;});$('#mtf').innerHTML=h;
  const ev=r&&(r.event||r.newsImpact);$('#news').innerHTML=ev?`<b>${esc(ev.name||ev.event||'EVENT')}</b><br>${esc(ev.mytDisplay||ev.timeMYT||ev.malaysiaTime||'')}<br>Prev ${esc(ev.previous||'—')} · Fcst ${esc(ev.forecast||'—')} · Actual ${esc(ev.actual||'—')}<br><br>${esc(ev.summary||r.newsSummary||'')}`:'No event context loaded.';
 }
-function renderHealth(){const raw=window.MARKET_PROVIDER_HEALTH||[];let rows=Array.isArray(raw)?raw:Object.entries(raw).map(([provider,v])=>({provider,...v}));if(!rows.length)rows=[{provider:state.source,state:state.source==='DEMO'?'DEMO':'LIVE',latencyMs:state.latency}];$('#health').innerHTML=rows.map(x=>`<div class="health-row"><b>${esc(x.provider||x.name||'source')}</b><span>${esc(x.state||x.status||'—')}</span><span>${x.latencyMs==null?'—':Math.round(x.latencyMs)+'ms'}</span></div>`).join('');}
+function renderHealth(){const raw=window.MARKET_PROVIDER_HEALTH||[];let rows=Array.isArray(raw)?raw:Object.entries(raw).map(([provider,v])=>({provider,...v}));if(!rows.length)rows=[{provider:state.source,state:$('#feedBadge').textContent||'NO_DATA',latencyMs:state.latency}];$('#health').innerHTML=rows.map(x=>`<div class="health-row"><b>${esc(x.provider||x.name||'source')}</b><span>${esc(x.state||x.status||'—')}</span><span>${x.latencyMs==null?'—':Math.round(x.latencyMs)+'ms'}</span></div>`).join('');}
 function fmt(n){if(!Number.isFinite(+n))return'—';const a=Math.abs(+n);return (+n).toLocaleString(undefined,{minimumFractionDigits:a<100?2:2,maximumFractionDigits:a<1?6:2});}
 function esc(v){return String(v??'—').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function switchTf(tf){state.tf=tf;tfGroup.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.tf===tf));render();}
@@ -167,7 +167,7 @@ chart.timeScale().subscribeVisibleLogicalRangeChange(()=>renderSessions(clean(st
 window.addEventListener('resize',()=>{renderSessions(clean(state.candles[state.symbol]?.[state.tf]||[]));drawDepth();});
 window.addEventListener('bbma-runtime-updated',e=>applyRuntime(e.detail));
 window.addEventListener('xau-live-tick',e=>{const d=e.detail||{};if(d.price)pushTick('XAUUSD',d.price,d.at||Date.now(),d.volume||0);});
-window.addEventListener('market-tick',e=>{const d=e.detail||{};if(d.price)pushTick(d.symbol||state.symbol,d.price,d.at||d.timestamp||Date.now(),d.volume||0);});
+window.addEventListener('market-tick',e=>{const d=e.detail||{};if(d.price&&d.symbol)pushTick(d.symbol,d.price,d.at||d.timestamp||Date.now(),d.volume||0);});
 window.InteractiveMarketChart={pushTick,setHistory,setDepth,applyRuntime,state,chart};
 setInterval(()=>{$('#clock').textContent=new Date().toLocaleString('en-GB',{timeZone:$('#tzSel').value==='MYT'?'Asia/Kuala_Lumpur':'UTC',hour12:false})+' '+$('#tzSel').value;},1000);
 setBadges('NO_DATA');render();if(window.BBMA_RUNTIME)applyRuntime(window.BBMA_RUNTIME);
