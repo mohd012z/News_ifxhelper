@@ -20,11 +20,14 @@ function render(){try{
  mode.disabled=model.value!=='v2';strict.disabled=model.value!=='v2';
  if(!window.MarkScan||!window.MarkResearch)return wait('WAIT — Mark engine unavailable');
  const closed=historical();if(closed.length<60)return wait('WAIT — stale, unverified or fewer than 60 closed provider candles');
+ const snapshot=window.BBMARuntime.snapshot();
+ if((model.value==='8'||model.value==='9')&&snapshot.timeBasis!=='UTC')return wait('WAIT — MTF models require verified UTC candle alignment');
+ if(model.value==='8'&& ![60000,300000,900000,1800000,3600000,14400000].includes(tfMs[tf.value]))return wait('WAIT — E9 4x grouping unsupported on selected timeframe');
  const next=window.BBMARuntime.snapshot().source+'|'+(window.BBMARuntime.snapshot().broker||'')+'|'+tf.value+'|'+mode.value+'|'+model.value+'|'+strict.checked+'|'+JSON.stringify(closed);
  if(next!==key){cached=model.value==='v2'?window.MarkScan(closed,Number(mode.value),strict.checked):window.MarkResearch.plan(closed,Number(model.value),tfMs[tf.value]);key=next;}
  const r=cached;overlay(r);
  const fmt=x=>Number.isFinite(x)?x.toFixed(3):'—';const chart=window.BBMAFullView;
- out.textContent='HISTORICAL / source-isolated · '+tf.value+' · '+closed[closed.length-1].time+'\n'+(r.direction?r.orderType:'WAIT')+' — '+r.reason+'\nRetest zone '+fmt(r.zoneLow)+' – '+fmt(r.zoneHigh)+' | '+(r.confluence?'S/R overlap':'No verified overlap')+'\nEntry '+fmt(r.entry)+' | SL '+fmt(r.sl)+'\nTP1 '+fmt(r.tp1)+' | TP2 '+fmt(r.tp2)+'\n'+(chart&&chart.tf!==tf.value?'Select matching chart TF to show overlay.\n':'')+'Historical research only; no verified execution, spread or news clearance.';
+ out.textContent='HISTORICAL / '+snapshot.source+' / '+snapshot.timeBasis+' · '+tf.value+' · '+closed[closed.length-1].time+'\n'+(r.direction?r.orderType:'WAIT')+' — '+r.reason+'\nRetest zone '+fmt(r.zoneLow)+' – '+fmt(r.zoneHigh)+' | '+(r.confluence?'S/R overlap':'No verified overlap')+'\nEntry '+fmt(r.entry)+' | SL '+fmt(r.sl)+'\nTP1 '+fmt(r.tp1)+' | TP2 '+fmt(r.tp2)+'\n'+(chart&&chart.tf!==tf.value?'Select matching chart TF to show overlay.\n':'')+'Historical research only; no verified execution, spread or news clearance.';
  }catch(e){wait('WAIT — Mark data error');}}
  [tf,mode,strict,show,model].forEach(x=>x.addEventListener('change',render));window.addEventListener('bbma-runtime-updated',render);window.addEventListener('mark-chart-ready',render);
  function cancel(message){runId++;if(worker)worker.terminate();worker=null;go.disabled=false;stop.disabled=true;status.textContent=message;}
