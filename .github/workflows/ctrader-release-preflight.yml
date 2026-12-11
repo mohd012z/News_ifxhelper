@@ -1,0 +1,22 @@
+name: cTrader release metadata preflight
+on:
+  push:
+    branches:
+      - staging/ctrader-release-governance
+    paths:
+      - 'tools/ctrader-release-gate.mjs'
+      - '.github/workflows/ctrader-release-preflight.yml'
+  pull_request:
+    paths:
+      - 'tools/ctrader-release-gate.mjs'
+      - '.github/workflows/ctrader-release-preflight.yml'
+permissions:
+  contents: read
+jobs:
+  synthetic-preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run synthetic metadata checks
+        run: node tools/ctrader-release-gate.mjs --self-test
