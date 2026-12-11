@@ -1,5 +1,6 @@
 // Read-only broker data ingestion. Private feed, no mixed sources or fake candles.
 export const TFS=["M1","M2","M3","M4","M5","M6","M10","M12","M15","M20","M30","H1","H2","H3","H4","H6","H8","H12","D1","W1","MN1"];
+export function canonicalSymbol(s){const x=String(s??"").trim().toUpperCase();return ["GOLD","XAU/USD","XAUUSD"].includes(x)?"XAUUSD":x;}
 const SYMBOLS=new Set(["XAUUSD","BTCUSD","EURUSD","GBPUSD","USDJPY","XAGUSD","US30","NAS100","USOIL"]);
 const MAX_BODY=100000,MAX_BARS=240,STALE_MS=45000;
 function plain(x){return x!==null && typeof x==="object"&&!Array.isArray(x)}
@@ -16,7 +17,7 @@ function cleanBars(a,max){
   });
 }
 export function validateBatch(x){
-  assert(plain(x)&&x.version===1&&SYMBOLS.has(x.symbol)&&id(x.brokerSymbol)&&id(x.broker),"invalid feed identity");
+  assert(plain(x)&&x.version===1&&SYMBOLS.has(canonicalSymbol(x.symbol))&&id(x.brokerSymbol)&&id(x.broker),"invalid feed identity");
   const q=x.quote;
   assert(plain(q)&&positive(q.bid)&&positive(q.ask)&&q.ask>=q.bid&&time(q.tickTime),"invalid quote");
   assert(plain(x.frames)&&Object.keys(x.frames).length>=1&&Object.keys(x.frames).length<=TFS.length,"invalid frames");
@@ -24,7 +25,7 @@ export function validateBatch(x){
   for(const [tf,b] of Object.entries(x.frames)){assert(TFS.includes(tf),"invalid timeframe");frames[tf]=cleanBars(b,2);}
   let history=null;
   if(x.history!=null){assert(plain(x.history)&&TFS.includes(x.history.tf),"invalid history timeframe");history={tf:x.history.tf,bars:cleanBars(x.history.bars,MAX_BARS)};}
-  return {version:1,symbol:x.symbol,brokerSymbol:x.brokerSymbol,broker:x.broker,quote:{bid:q.bid,ask:q.ask,tickTime:q.tickTime},frames,history};
+  return {version:1,symbol:canonicalSymbol(x.symbol),brokerSymbol:x.brokerSymbol,broker:x.broker,quote:{bid:q.bid,ask:q.ask,tickTime:q.tickTime},frames,history};
 }
 export function mergeBars(old=[],next=[]){
   const m=new Map(old.map(b=>[b.t,b]));
@@ -110,7 +111,7 @@ export async function brokerRoute(req,env){
       const obj=env.MT5_FEED.get(env.MT5_FEED.idFromName(x.symbol));
       return obj.fetch(new Request("https://mt5.internal/ingest",{method:"POST",body:JSON.stringify(x),headers:{"Content-Type":"application/json"}}));
     }
-    const symbol=u.searchParams.get("symbol")||"XAUUSD";
+    const symbol=canonicalSymbol(u.searchParams.get("symbol")||"XAUUSD");
     if(!SYMBOLS.has(symbol))return json({ok:false,error:"unknown symbol"},400);
     return env.MT5_FEED.get(env.MT5_FEED.idFromName(symbol)).fetch(new Request("https://mt5.internal/snapshot?history="+(u.searchParams.get("history")==="1"?"1":"0")));
   }catch(e){return json({ok:false,error:e instanceof RangeError?"body too large":e instanceof TypeError||e instanceof SyntaxError?"invalid batch":"feed unavailable"},e instanceof RangeError?413:e instanceof TypeError||e instanceof SyntaxError?400:503);}
