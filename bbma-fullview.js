@@ -839,6 +839,7 @@
   function feed() {
     var bars = barsFor(state.tf);
     if (!bars.length) {
+      setMarkPlan(null,state.tf);
       state.container.innerHTML = '<div class="bbx-empty" style="padding:18px">CHART_WAITING · ' + state.tf + ' history loading…</div>';
       return;
     }
@@ -849,6 +850,7 @@
     computeOverlays(bars);
     state._bars = bars;
     state.candles.setData(bars);
+    window.dispatchEvent(new CustomEvent('mark-chart-ready'));
     applyOverlays();
     state._zones = state.ind.sd ? sdZones(bars) : [];
     zoneState.zones = state._zones;
@@ -1526,7 +1528,41 @@
     feed();
   }
 
-  window.BBMAFullView = { render: render, get tf() { return state.tf; } };
+  // Mark owns only its own chart objects. A plan never persists across TF changes.
+  var markLines=[],markSeries=null,markPrimitive=null,markKey='';
+  function setMarkPlan(plan,tf){
+    if(!state.candles)return;
+    var valid=plan&&plan.direction&&tf===state.tf&&[plan.zoneLow,plan.zoneHigh,plan.entry,plan.sl,plan.tp1,plan.tp2].every(Number.isFinite);
+    var key=valid?tf+'|'+JSON.stringify(plan):'none';
+    if(markSeries===state.candles&&key===markKey)return;
+    if(markSeries){
+      markLines.forEach(function(line){try{markSeries.removePriceLine(line);}catch(e){}});
+      if(markPrimitive)try{markSeries.detachPrimitive(markPrimitive);}catch(e){}
+    }
+    markLines=[];markPrimitive=null;markSeries=state.candles;markKey=key;
+    if(!valid)return;
+    var col=plan.direction>0?'#23c997':'#ef6464';
+    [[plan.zoneLow,'MARK zone low',col],[plan.zoneHigh,'MARK zone high',col],[plan.entry,plan.orderType,'#e8c36a'],[plan.sl,'MARK SL','#ef6464'],[plan.tp1,'MARK TP1','#23c997'],[plan.tp2,'MARK TP2','#23c997']].forEach(function(p){
+      markLines.push(markSeries.createPriceLine({price:p[0],title:p[1],color:p[2],lineWidth:1,lineStyle:2,axisLabelVisible:true}));
+    });
+    // Native series primitive follows pan/zoom and the chart's price scale.
+    if(typeof markSeries.attachPrimitive==='function'){
+      var series=markSeries;
+      var view={zOrder:function(){return 'bottom';},renderer:function(){return {draw:function(target){
+        target.useMediaCoordinateSpace(function(scope){
+          var y1=series.priceToCoordinate(plan.zoneHigh),y2=series.priceToCoordinate(plan.zoneLow);
+          var x=state.chart.timeScale().timeToCoordinate(Math.floor(Date.parse(plan.zoneTime)/1000));
+          if(x==null||y1==null||y2==null)return;
+          var ctx=scope.context,w=scope.mediaSize.width,left=Math.max(0,x);
+          if(left>=w)return;ctx.save();ctx.globalAlpha=.16;ctx.fillStyle=col;
+          ctx.fillRect(left,Math.min(y1,y2),w-left,Math.max(1,Math.abs(y2-y1)));ctx.restore();
+        });
+      }};}};
+      markPrimitive={paneViews:function(){return [view];}};
+      try{series.attachPrimitive(markPrimitive);}catch(e){markPrimitive=null;}
+    }
+  }
+  window.BBMAFullView = { render: render, get tf() { return state.tf; }, setMarkPlan:setMarkPlan };
 
   function boot() {
     loadDrawings();
