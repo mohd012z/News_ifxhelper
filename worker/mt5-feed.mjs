@@ -18,6 +18,7 @@ function cleanBars(a,max){
 }
 export function validateBatch(x){
   assert(plain(x)&&x.version===1&&SYMBOLS.has(canonicalSymbol(x.symbol))&&id(x.brokerSymbol)&&id(x.broker),"invalid feed identity");
+  const platform=x.platform??"MT5";assert(platform==="MT4"||platform==="MT5","invalid platform");
   const q=x.quote;
   assert(plain(q)&&positive(q.bid)&&positive(q.ask)&&q.ask>=q.bid&&time(q.tickTime),"invalid quote");
   assert(plain(x.frames)&&Object.keys(x.frames).length>=1&&Object.keys(x.frames).length<=TFS.length,"invalid frames");
@@ -25,7 +26,7 @@ export function validateBatch(x){
   for(const [tf,b] of Object.entries(x.frames)){assert(TFS.includes(tf),"invalid timeframe");frames[tf]=cleanBars(b,2);}
   let history=null;
   if(x.history!=null){assert(plain(x.history)&&TFS.includes(x.history.tf),"invalid history timeframe");history={tf:x.history.tf,bars:cleanBars(x.history.bars,MAX_BARS)};}
-  return {version:1,symbol:canonicalSymbol(x.symbol),brokerSymbol:x.brokerSymbol,broker:x.broker,quote:{bid:q.bid,ask:q.ask,tickTime:q.tickTime},frames,history};
+  return {version:1,platform,symbol:canonicalSymbol(x.symbol),brokerSymbol:x.brokerSymbol,broker:x.broker,quote:{bid:q.bid,ask:q.ask,tickTime:q.tickTime},frames,history};
 }
 export function mergeBars(old=[],next=[]){
   const m=new Map(old.map(b=>[b.t,b]));
@@ -34,7 +35,7 @@ export function mergeBars(old=[],next=[]){
 }
 export function acceptBatch(old,x,now){
   if(old){
-    assert(old.broker===x.broker&&old.brokerSymbol===x.brokerSymbol&&old.symbol===x.symbol,"source changed; separate feed required");
+    assert((old.platform??"MT5")===(x.platform??"MT5")&&old.broker===x.broker&&old.brokerSymbol===x.brokerSymbol&&old.symbol===x.symbol,"source changed; separate feed required");
     assert(x.quote.tickTime>=old.quote.tickTime,"out of order quote");
     if(x.quote.tickTime===old.quote.tickTime)assert(x.quote.bid===old.quote.bid&&x.quote.ask===old.quote.ask,"same timestamp conflicting quote");
   }
@@ -42,12 +43,13 @@ export function acceptBatch(old,x,now){
   // Keep recent tails of every TF across rotations; current frames remain exact latest batch.
   const tailFrames={...(old?.tailFrames||old?.frames||{})};
   for(const [tf,bars] of Object.entries(x.frames))tailFrames[tf]=mergeBars(tailFrames[tf],bars).slice(-12);
-  return {symbol:x.symbol,broker:x.broker,brokerSymbol:x.brokerSymbol,quote:x.quote,frames:x.frames,tailFrames,receivedAt:now,quoteObservedAt:observed};
+  return {platform:x.platform??"MT5",symbol:x.symbol,broker:x.broker,brokerSymbol:x.brokerSymbol,quote:x.quote,frames:x.frames,tailFrames,receivedAt:now,quoteObservedAt:observed};
 }
 export function quoteState(x,now){
   if(!x)return "NO_DATA";
-  if(now-x.receivedAt>STALE_MS)return "STALE";
-  if(x.quoteObservedAt===null)return "WAITING_NEW_TICK";
+  if(!Number.isFinite(x.receivedAt)||now<x.receivedAt||now-x.receivedAt>STALE_MS)return "STALE";
+  if(x.quoteObservedAt==null)return "WAITING_NEW_TICK";
+  if(!Number.isFinite(x.quoteObservedAt)||now<x.quoteObservedAt)return "STALE";
   return now-x.quoteObservedAt>STALE_MS?"STALE":"LIVE";
 }
 function json(data,status=200){return new Response(JSON.stringify(data),{status,headers:{"Content-Type":"application/json; charset=utf-8","Cache-Control":"no-store","X-Content-Type-Options":"nosniff"}});}
@@ -98,7 +100,7 @@ export class Mt5Feed {
         for(const [key,bars] of records)frames[key.slice(2)]=bars;
       }
       for(const [tf,bars] of Object.entries(u.searchParams.get("history")==="1"?(old.tailFrames||old.frames):old.frames))frames[tf]=mergeBars(frames[tf],bars);
-      return json({ok:true,symbol:old.symbol,broker:old.broker,brokerSymbol:old.brokerSymbol,quote:old.quote,receivedAt:old.receivedAt,quoteObservedAt:old.quoteObservedAt,state:quoteState(old,Date.now()),frames,liveTfs:Object.keys(old.frames),timeBasis:"broker_server_clock_not_utc"});
+      return json({ok:true,symbol:old.symbol,broker:old.broker,brokerSymbol:old.brokerSymbol,quote:old.quote,receivedAt:old.receivedAt,quoteObservedAt:old.quoteObservedAt,state:quoteState(old,Date.now()),platform:old.platform??"MT5",frames,liveTfs:Object.keys(old.frames),timeBasis:"broker_server_clock_not_utc"});
     }catch(e){return json({ok:false,error:"storage unavailable"},503);}
   }
 }
@@ -111,11 +113,13 @@ export async function brokerRoute(req,env){
   try{
     if(ingest){
       const x=validateBatch(await boundedJson(req));
-      const obj=env.MT5_FEED.get(env.MT5_FEED.idFromName(x.symbol));
+      const obj=env.MT5_FEED.get(env.MT5_FEED.idFromName(x.platform==="MT4"?"MT4:"+x.symbol:x.symbol));
       return obj.fetch(new Request("https://mt5.internal/ingest",{method:"POST",body:JSON.stringify(x),headers:{"Content-Type":"application/json"}}));
     }
     const symbol=canonicalSymbol(u.searchParams.get("symbol")||"XAUUSD");
+    const platform=(u.searchParams.get("platform")||"MT5").toUpperCase();
+    if(platform!=="MT4"&&platform!=="MT5")return json({ok:false,error:"unknown platform"},400);
     if(!SYMBOLS.has(symbol))return json({ok:false,error:"unknown symbol"},400);
-    return env.MT5_FEED.get(env.MT5_FEED.idFromName(symbol)).fetch(new Request("https://mt5.internal/snapshot?history="+(u.searchParams.get("history")==="1"?"1":"0")));
+    return env.MT5_FEED.get(env.MT5_FEED.idFromName(platform==="MT4"?"MT4:"+symbol:symbol)).fetch(new Request("https://mt5.internal/snapshot?history="+(u.searchParams.get("history")==="1"?"1":"0")));
   }catch(e){return json({ok:false,error:e instanceof RangeError?"body too large":e instanceof TypeError||e instanceof SyntaxError?"invalid batch":"feed unavailable"},e instanceof RangeError?413:e instanceof TypeError||e instanceof SyntaxError?400:503);}
 }
