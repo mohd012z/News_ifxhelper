@@ -1,4 +1,4 @@
-name: Staging V6 broker verification
+name: Staging V7 broker and archive verification
 on:
   push:
     branches: ["fix/gold-candle-sync-20261212"]
