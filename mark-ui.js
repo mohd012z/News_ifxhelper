@@ -4,7 +4,7 @@ const tf=el.querySelector('select'),mode=el.querySelectorAll('select')[1],out=el
 const file=el.querySelector('#mark-csv'),symbol=el.querySelector('#mark-symbol'),cost=el.querySelector('#mark-cost'),csvTf=el.querySelector('#mark-csv-tf'),go=el.querySelector('#mark-run'),stop=el.querySelector('#mark-stop'),status=el.querySelector('#mark-progress'),results=el.querySelector('#mark-results');
 const tfMs={M1:60000,M5:300000,M15:900000,M30:1800000,H1:3600000,H4:14400000,D1:86400000};
 let key='',cached=null,worker=null,runId=0;
-function overlay(r){const chart=window.BBMAFullView;if(chart&&chart.setMarkPlan)chart.setMarkPlan(show.checked?r:null,tf.value);}
+function overlay(r){const chart=window.BBMAFullView;if(chart&&chart.setMarkPlan)chart.setMarkPlan(show.checked&&r&&r.direction?{...r,orderType:'HIST '+r.orderType}:null,tf.value);}
 function wait(msg){key='';cached=null;overlay(null);out.textContent=msg;}
 function historical(){const rt=window.BBMARuntime,rows=rt&&rt.frames[tf.value];
  if(!rt||!rt.realTfs[tf.value]||!Array.isArray(rows))return [];
@@ -15,6 +15,7 @@ function historical(){const rt=window.BBMARuntime,rows=rt&&rt.frames[tf.value];
  return rows.slice(0,firstDerived<0?rows.length:firstDerived).slice(0,-1);
 }
 function render(){try{
+ mode.disabled=model.value!=='v2';strict.disabled=model.value!=='v2';
  if(!window.MarkScan||!window.MarkResearch)return wait('WAIT — Mark engine unavailable');
  const closed=historical();if(closed.length<60)return wait('WAIT — insufficient provider history');
  const next=tf.value+'|'+mode.value+'|'+model.value+'|'+strict.checked+'|'+JSON.stringify(closed);
