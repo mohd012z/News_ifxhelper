@@ -1,15 +1,15 @@
 {
   "overall": {
-    "samples": 93,
-    "correct": 32,
-    "accuracyPct": 34.4
+    "samples": 97,
+    "correct": 35,
+    "accuracyPct": 36.1
   },
   "lineage": {
-    "liveGenerationId": "bbma-928c180f6f48e72dd5e7",
+    "liveGenerationId": "bbma-72073b7495190188b878",
     "history": {
       "status": "MIXED",
       "generationId": null,
-      "generations": 25,
+      "generations": 26,
       "missing": 0
     },
     "status": "LIVE_LINKED"
@@ -21,31 +21,31 @@
       "accuracyPct": 0
     },
     "M5": {
-      "samples": 23,
-      "correct": 6,
-      "accuracyPct": 26.1
+      "samples": 24,
+      "correct": 7,
+      "accuracyPct": 29.2
     },
     "M15": {
-      "samples": 23,
-      "correct": 9,
-      "accuracyPct": 39.1
+      "samples": 24,
+      "correct": 10,
+      "accuracyPct": 41.7
     },
     "M30": {
-      "samples": 23,
+      "samples": 24,
       "correct": 7,
-      "accuracyPct": 30.4
+      "accuracyPct": 29.2
     },
     "H1": {
-      "samples": 23,
-      "correct": 10,
-      "accuracyPct": 43.5
+      "samples": 24,
+      "correct": 11,
+      "accuracyPct": 45.8
     }
   },
   "byMarketMode": {
     "NORMAL": {
-      "samples": 89,
-      "correct": 28,
-      "accuracyPct": 31.5
+      "samples": 93,
+      "correct": 31,
+      "accuracyPct": 33.3
     },
     "PRE_NEWS": {
       "samples": 4,
@@ -55,19 +55,19 @@
   },
   "byLocation": {
     "EMA50": {
-      "samples": 11,
-      "correct": 3,
-      "accuracyPct": 27.3
+      "samples": 12,
+      "correct": 4,
+      "accuracyPct": 33.3
     },
     "MID_BB": {
-      "samples": 26,
-      "correct": 8,
-      "accuracyPct": 30.8
+      "samples": 28,
+      "correct": 9,
+      "accuracyPct": 32.1
     },
     "INSIDE_BB": {
-      "samples": 40,
-      "correct": 15,
-      "accuracyPct": 37.5
+      "samples": 41,
+      "correct": 16,
+      "accuracyPct": 39
     },
     "ABOVE_TOP_BB": {
       "samples": 5,
@@ -92,14 +92,14 @@
   },
   "bySqueeze": {
     "NORMAL": {
-      "samples": 55,
-      "correct": 22,
-      "accuracyPct": 40
+      "samples": 57,
+      "correct": 23,
+      "accuracyPct": 40.4
     },
     "SQUEEZE": {
-      "samples": 25,
-      "correct": 4,
-      "accuracyPct": 16
+      "samples": 26,
+      "correct": 5,
+      "accuracyPct": 19.2
     },
     "TIGHT": {
       "samples": 7,
@@ -107,16 +107,16 @@
       "accuracyPct": 57.1
     },
     "UNKNOWN": {
-      "samples": 6,
-      "correct": 2,
-      "accuracyPct": 33.3
+      "samples": 7,
+      "correct": 3,
+      "accuracyPct": 42.9
     }
   },
   "byPattern": {
     "DOWN": {
-      "samples": 17,
-      "correct": 7,
-      "accuracyPct": 41.2
+      "samples": 19,
+      "correct": 9,
+      "accuracyPct": 47.4
     },
     "MIXED": {
       "samples": 17,
@@ -124,9 +124,9 @@
       "accuracyPct": 5.9
     },
     "UP": {
-      "samples": 17,
+      "samples": 18,
       "correct": 8,
-      "accuracyPct": 47.1
+      "accuracyPct": 44.4
     },
     "REENTRY_UP_ZONE": {
       "samples": 6,
@@ -144,9 +144,9 @@
       "accuracyPct": 37.5
     },
     "REENTRY_DOWN_ZONE": {
-      "samples": 14,
-      "correct": 7,
-      "accuracyPct": 50
+      "samples": 15,
+      "correct": 8,
+      "accuracyPct": 53.3
     },
     "MOMENTUM_UP": {
       "samples": 5,
@@ -161,9 +161,9 @@
   },
   "calibration": {
     "100-99": {
-      "samples": 73,
-      "correct": 25,
-      "accuracyPct": 34.2
+      "samples": 76,
+      "correct": 27,
+      "accuracyPct": 35.5
     },
     "50-59": {
       "samples": 11,
@@ -171,15 +171,15 @@
       "accuracyPct": 0
     },
     "60-69": {
-      "samples": 9,
-      "correct": 7,
-      "accuracyPct": 77.8
+      "samples": 10,
+      "correct": 8,
+      "accuracyPct": 80
     }
   },
-  "generatedAt": "2026-12-10T16:04:24.398Z",
-  "pending": 37,
-  "settled": 93,
+  "generatedAt": "2026-12-11T17:15:44.068Z",
+  "pending": 38,
+  "settled": 97,
   "schemaVersion": 3,
-  "generationId": "bbma-928c180f6f48e72dd5e7",
-  "sourceGeneratedAt": "2026-12-10T05:53:32.470Z"
+  "generationId": "bbma-72073b7495190188b878",
+  "sourceGeneratedAt": "2026-12-11T11:08:50.188Z"
 }
