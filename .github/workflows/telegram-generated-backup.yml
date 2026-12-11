@@ -1,0 +1,79 @@
+name: Telegram generated data backup
+on:
+  push:
+    branches: ["fix/gold-candle-sync-20261212"]
+    paths: [".github/workflows/telegram-generated-backup.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: telegram-generated-backup
+  cancel-in-progress: false
+jobs:
+  backup:
+    if: github.ref == 'refs/heads/fix/gold-candle-sync-20261212'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Package public generated data only
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,os,zipfile,datetime
+          from pathlib import Path
+          files=['candles-auto.json','data-manifest.json','data/bbma-watch.json','data/agent-health.json']
+          now=datetime.datetime.now(datetime.timezone.utc).isoformat()
+          manifest={'createdAt':now,'sourceCommit':os.environ['GITHUB_SHA'],'files':[],'purpose':'backup only; not a live signal'}
+          with zipfile.ZipFile('ifxhelper-generated-data-backup.zip','w',zipfile.ZIP_DEFLATED) as z:
+              for name in files:
+                  raw=Path(name).read_bytes()
+                  d=json.loads(raw)
+                  status='ARCHIVE_UNVERIFIED'
+                  if name=='candles-auto.json':
+                      status='SPOT_SNAPSHOT_NOT_LIVE' if d.get('schemaVersion')==2 and d.get('source')=='DUKASCOPY_SPOT_BID' else 'QUARANTINED_MIXED_SOURCE'
+                  if name=='data/bbma-watch.json' and d.get('symbol')=='GC=F':
+                      status='FUTURES_ONLY'
+                  manifest['files'].append({'path':name,'bytes':len(raw),'sha256':hashlib.sha256(raw).hexdigest(),'generatedAt':d.get('generatedAt'),'state':status})
+                  z.writestr(name,raw)
+              z.writestr('BACKUP_MANIFEST.json',json.dumps(manifest,indent=2))
+          print('Backup packaged:',len(manifest['files']),'data files; no credentials or private EA source')
+          PY
+      - name: Send one backup to verified private bot chat
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        shell: bash
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          const token=process.env.TELEGRAM_BOT_TOKEN;
+          const chat=process.env.TELEGRAM_CHAT_ID;
+          function fail(s){throw Error(s)}
+          async function call(method,body){
+            let response;
+            try{response=await fetch('https://api.telegram.org/bot'+token+'/'+method,{method:'POST',...(body instanceof FormData?{body}:{headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}),signal:AbortSignal.timeout(20000)});}catch{fail('Telegram transport failed; no retry');}
+            let result;
+            try{result=await response.json();}catch{fail('Invalid Telegram response');}
+            if(!response.ok||result.ok!==true)fail('Telegram '+method+' rejected (HTTP '+response.status+')');
+            return result.result;
+          }
+          try{
+            if(!token||!chat||!/^[1-9]\d*$/.test(chat))fail('Missing verified private chat configuration; channel delivery prohibited');
+            const bot=await call('getMe',{});
+            if(String(bot.username||'').toLowerCase()!=='news_ifxhelperbot')fail('Unexpected Telegram bot; no document sent');
+            const target=await call('getChat',{chat_id:chat});
+            if(target.type!=='private'||String(target.id)!==chat)fail('Private destination not verified');
+            const form=new FormData();
+            form.append('chat_id',chat);
+            form.append('document',new Blob([fs.readFileSync('ifxhelper-generated-data-backup.zip')],{type:'application/zip'}),'ifxhelper-generated-data-backup.zip');
+            form.append('caption','IFXHelper generated data backup. Archive only; check BACKUP_MANIFEST for mixed-source quarantine and freshness. No trading instructions.');
+            form.append('disable_notification','true');
+            const result=await call('sendDocument',form);
+            if(!Number.isInteger(result.message_id)||String(result.chat?.id)!==chat||!result.document?.file_id)fail('Telegram delivery receipt not verified');
+            console.log(JSON.stringify({delivered:true,bot:'news_ifxhelperbot',messageId:result.message_id,filename:result.document.file_name}));
+          }catch(e){console.error(e.message);process.exitCode=1;}
+          JS
