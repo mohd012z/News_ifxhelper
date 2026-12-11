@@ -9,8 +9,9 @@
 (function(){'use strict';
 var TFS={M5:300000,M15:900000,M30:1800000,H1:3600000,H4:14400000,D1:86400000,W1:604800000,MN1:2592000000};
 var frames={},lastPrice=null,lastAt=null,max=240,realTfs={};
-var brokerMode=false,brokerToken="",brokerState="NO_DATA",brokerIdentity="",brokerQuote=null,brokerPolls=0,brokerInflight=false;
+var brokerMode=false,brokerToken="",brokerState="NO_DATA",brokerIdentity="",brokerQuote=null,brokerLiveTfs=[],brokerPolls=0,brokerInflight=false;
 try{brokerMode=new URLSearchParams(location.search).get("feed")==="mt5";}catch(e){}
+if(brokerMode)TFS={M1:60000,M2:120000,M3:180000,M4:240000,M5:300000,M6:360000,M10:600000,M12:720000,M15:900000,M20:1200000,M30:1800000,H1:3600000,H2:7200000,H3:10800000,H4:14400000,H6:21600000,H8:28800000,H12:43200000,D1:86400000,W1:604800000,MN1:2592000000};
 function brokerBanner(){
   if(!brokerMode||typeof document==="undefined")return;
   var el=document.getElementById("mt5-feed-banner");
@@ -29,7 +30,7 @@ function pollBroker(){
       if(!d.ok||d.symbol!=="XAUUSD"||!d.broker||!d.brokerSymbol||!d.quote||!d.frames)throw Error("Invalid broker snapshot");
       var identity=d.broker+" / "+d.brokerSymbol;
       if(brokerIdentity&&brokerIdentity!==identity)throw Error("Feed identity changed");
-      brokerIdentity=identity;brokerQuote=d.quote;
+      brokerIdentity=identity;brokerQuote=d.quote;brokerLiveTfs=Array.isArray(d.liveTfs)?d.liveTfs:[];
       Object.keys(TFS).forEach(function(tf){
         var a=d.frames[tf];if(!Array.isArray(a)||!a.length)return;
         var map=new Map((frames[tf]||[]).map(function(c){return [c._b,c];}));
@@ -272,10 +273,10 @@ function publish(){
 
   if(brokerMode){
     out.fresh=brokerState==="LIVE";out.freshness=brokerState;out.alertState=out.fresh?"PRE-EVENT":"STALE";
-    out.source="MT5_BROKER_ONLY";out.broker=brokerIdentity;out.quote=brokerQuote;out.timeBasis="broker_server_clock_not_utc";
+    out.source="MT5_BROKER_ONLY";out.price=out.last=lastPrice==null?null:lastPrice.toFixed(2);out.at=lastAt;out.liveTfs=brokerLiveTfs.slice();out.broker=brokerIdentity;out.quote=brokerQuote;out.timeBasis="broker_server_clock_not_utc";
     out.alerts=[];out.alertHistory=[];out.event=null;
   }
-  Object.keys(frames).forEach(function(tf){out.frames[tf]=classify(brokerMode&&(!out.fresh||frames[tf].length<50)?[]:frames[tf]);});
+  Object.keys(frames).forEach(function(tf){out.frames[tf]=classify(brokerMode&&(!["LIVE","WARMING_UP"].includes(brokerState)||!realTfs[tf]||brokerLiveTfs.indexOf(tf)<0)?[]:frames[tf]);});
   out.mtf=out.frames;
   out.timeframes=out.frames;
   window.BBMA_RUNTIME=out;
