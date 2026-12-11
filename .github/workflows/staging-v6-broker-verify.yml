@@ -1,0 +1,38 @@
+name: Staging V6 broker verification
+on:
+  push:
+    branches: ["fix/gold-candle-sync-20261212"]
+    paths: [".github/workflows/staging-v6-broker-verify.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: staging-v6-broker-verify
+  cancel-in-progress: true
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/fix/gold-candle-sync-20261212'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install locked dependencies
+        run: npm ci --ignore-scripts
+      - name: Broker contracts
+        run: npm run test:broker-runtime
+      - name: Chart, spot and MARK regression
+        run: |
+          node --check bbma-runtime.js
+          node --check bbma-fullview.js
+          node --check bbma-dashboard-ui.js
+          node --check mark-ui.js
+          npm run test:gold-candle-sync
+          npm run test:mark
+          npm run test:candle-archive
+          npm run test:bbma-chart-ohlc
+          npm run test:worker
+      - name: Full repository tests
+        run: npm test
