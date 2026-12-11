@@ -19,7 +19,8 @@ const MIME = {
   ".jpeg": "image/jpeg",
   ".ico": "image/x-icon",
   ".txt": "text/plain; charset=utf-8",
-  ".md": "text/markdown; charset=utf-8"
+  ".md": "text/markdown; charset=utf-8",
+  ".mq4": "text/plain; charset=utf-8", ".cs": "text/plain; charset=utf-8"
 };
 
 const VOLATILE = new Set([
@@ -27,7 +28,7 @@ const VOLATILE = new Set([
   "xauusd-data.js", "macro-auto.js", "atr.js", "sw.js",
   "bbma-fullview.js", "bbma-camarilla-ui.js", "pivots.js", "lib/bbma-supply-demand.js", "lib/bbma-indicators.js", "candles-auto.json",
   "lib/elliott-wave.js",
-  "interactive-market-chart.html", "bbma-runtime.js", "bbma-chart-lwc.js", "bbma-dashboard-ui.js",
+  "mark-ui.js", "mark-research-worker.js", "lib/mark-engine.js", "lib/mark-research.js", "interactive-market-chart.html", "bbma-runtime.js", "bbma-chart-lwc.js", "bbma-dashboard-ui.js",
   "lib/bbma-news-symbol-advisor.js", "bbma-news-symbol-advisor-ui.js",
   "bbma-router-fix.js", "bbma-link.js"
 ]);
