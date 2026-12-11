@@ -27,7 +27,7 @@ const VOLATILE = new Set([
   "xauusd-data.js", "macro-auto.js", "atr.js", "sw.js",
   "bbma-fullview.js", "bbma-camarilla-ui.js", "pivots.js", "lib/bbma-supply-demand.js", "lib/bbma-indicators.js", "candles-auto.json",
   "lib/elliott-wave.js",
-  "bbma-runtime.js", "bbma-chart-lwc.js", "bbma-dashboard-ui.js",
+  "interactive-market-chart.html", "bbma-runtime.js", "bbma-chart-lwc.js", "bbma-dashboard-ui.js",
   "lib/bbma-news-symbol-advisor.js", "bbma-news-symbol-advisor-ui.js",
   "bbma-router-fix.js", "bbma-link.js"
 ]);
@@ -195,140 +195,29 @@ async function liveCalendar() {
   });
 }
 
-// --- /api/candles: real OHLC history for the 8 BBMA timeframes.
-// Primary: the repo's candles-auto.json — Dukascopy spot XAU/USD bars (the same
-// feed class TradingView charts; listed since 2003, ~24k ticks/hour), built by
-// build-candles.js and committed every 30 min by the local poller. Served via
-// the GitHub/jsDelivr CDN proxy = no rate limits, no 429s, ~200ms.
-// Fallback: live keyless Yahoo v8 GC=F (rate-limited; last-ditch only).
-// The app's live-tick merge completes the freshest bar on top of either source.
-const TF_LIMIT = { M5: 240, M15: 240, M30: 240, H1: 240, H4: 240, D1: 240, W1: 240, MN1: 240 };
-const TF_YAHOO = {
-  M5: { interval: "5m", range: "1mo", baseMs: 300000, limit: 240 },
-  M15: { interval: "15m", range: "2mo", baseMs: 900000, limit: 240 },
-  M30: { interval: "30m", range: "3mo", baseMs: 1800000, limit: 240 },
-  H1: { interval: "60m", range: "1y", baseMs: 3600000, limit: 240 },
-  H4: { interval: "60m", range: "2y", fallbackRange: "1y", baseMs: 14400000, limit: 240, aggregate: true },
-  D1: { interval: "60m", range: "2y", fallbackRange: "1y", baseMs: 86400000, limit: 240, aggregate: true },
-  W1: { interval: "60m", range: "2y", fallbackRange: "1y", baseMs: 604800000, limit: 240, aggregate: true },
-  MN1: { interval: "1mo", range: "10y", baseMs: 2592000000, limit: 240 }
-};
-
-function aggregateBars(bars, baseMs, limit) {
-  const out = [];
-  for (const b of bars) {
-    const bucket = Math.floor(b.t / baseMs) * baseMs;
-    const last = out[out.length - 1];
-    if (last && last.t === bucket) {
-      if (b.h > last.h) last.h = b.h;
-      if (b.l < last.l) last.l = b.l;
-      last.c = b.c;
-    } else {
-      out.push({ t: bucket, o: b.o, h: b.h, l: b.l, c: b.c });
-    }
-  }
-  // The in-progress bucket is kept (the app's own live-tick merge completes it),
-  // but everything older than the window is trimmed.
-  return out.slice(-limit);
-}
-
-function candlePayload(tf, bars, source, generatedAt, lastPrice) {
-  const last = bars[bars.length - 1];
-  return {
-    ok: true, tf,
-    symbol: "XAU/USD", label: "Dukascopy spot (XAU/USD)",
-    fetchedAt: new Date().toISOString(),
-    generatedAt: generatedAt || null,
-    source,
-    lastPrice: lastPrice != null ? lastPrice : last.c,
-    lastBarTime: last.t,
-    bars
-  };
-}
-
-async function candlesRoute(url) {
-  const tf = url.searchParams.get("tf") || "H1";
-  const limit = TF_LIMIT[tf];
-  const cfg = TF_YAHOO[tf];
-  const jsonHead = {
-    "Content-Type": "application/json; charset=utf-8",
-    "Access-Control-Allow-Origin": "*",
-    "X-Content-Type-Options": "nosniff",
-    "Cache-Control": "public, max-age=60, s-maxage=120, stale-while-revalidate=300"
-  };
-  if (!limit || !cfg) {
-    return new Response(JSON.stringify({ error: "unknown tf", ok: false }), { status: 400, headers: jsonHead });
-  }
-
-  // 1) Primary: CDN-hosted Dukascopy snapshot (build-candles.js, 30-min cadence).
-  const snapResp = await fetchRaw("candles-auto.json");
-  if (snapResp.ok) {
-    try {
-      const snap = await snapResp.json();
-      const bars = snap && snap.bars && snap.bars[tf];
-      if (Array.isArray(bars) && bars.length) {
-        return new Response(JSON.stringify(candlePayload(
-          tf, bars.slice(-limit),
-          (snap.source || "candles-auto.json (dukascopy)") + " @ " + (snap.generatedAt || "?"),
-          snap.generatedAt
-        )), { status: 200, headers: jsonHead });
-      }
-    } catch (e) { /* malformed snapshot -> yahoo fallback */ }
-  }
-
-  // 2) Fallback: live keyless Yahoo (rate-limited; one 422 range-shrink + one
-  //    429 retry, then 502 with the reason for observability).
-  let upstream;
-  let range = cfg.range;
-  try {
-    for (let attempt = 0; attempt < 3; attempt++) {
-      upstream = await fetch(`${YAHOO_BASE}GC=F?interval=${cfg.interval}&range=${range}`, {
-        cache: "no-store",
-        headers: { "User-Agent": YAHOO_UA, "Accept": "application/json" }
-      });
-      if (upstream.status === 422 && cfg.fallbackRange && range !== cfg.fallbackRange) {
-        range = cfg.fallbackRange; // >10k-bar response cap
-        continue;
-      }
-      if (upstream.status === 429) {
-        await new Promise((r) => setTimeout(r, 400));
-        continue;
-      }
-      break;
-    }
-  } catch (e) {
-    upstream = null;
-  }
-  let doc = null;
-  if (upstream && upstream.ok) {
-    try { doc = await upstream.json(); } catch (e) { doc = null; }
-    if (!doc || !doc.chart || !doc.chart.result || !doc.chart.result[0] ||
-        !Array.isArray(doc.chart.result[0].timestamp) || doc.chart.error) doc = null;
-  }
-  if (!doc) {
-    const st = upstream ? upstream.status : 0;
-    return new Response(JSON.stringify({ error: "no snapshot + yahoo " + st, ok: false }), { status: 502, headers: jsonHead });
-  }
-  const res = doc.chart.result[0];
-  const q = res.indicators && res.indicators.quote && res.indicators.quote[0];
-  if (!q) return new Response(JSON.stringify({ error: "no quote", ok: false }), { status: 502, headers: jsonHead });
-  const raw = [];
-  for (let i = 0; i < res.timestamp.length; i++) {
-    const o = q.open[i], h = q.high[i], l = q.low[i], c = q.close[i];
-    if (o == null || h == null || l == null || c == null) continue;
-    raw.push({ t: res.timestamp[i] * 1000, o: +o, h: +h, l: +l, c: +c });
-  }
-  const bars = cfg.aggregate ? aggregateBars(raw, cfg.baseMs, cfg.limit) : raw.slice(-cfg.limit);
-  if (!bars.length) {
-    return new Response(JSON.stringify({ error: "no bars", ok: false }), { status: 502, headers: jsonHead });
-  }
-  const last = bars[bars.length - 1];
-  return new Response(JSON.stringify(candlePayload(
-    tf, bars,
-    "yahoo GC=F (futures proxy) @ " + new Date().toISOString(),
-    null,
-    res.meta ? res.meta.regularMarketPrice : last.c
-  )), { status: 200, headers: jsonHead });
+// Public candle endpoint: spot-only, versioned provenance, no futures fallback.
+const TF_LIMIT = { M1:240,M2:240,M3:240,M4:240,M5:240,M6:240,M10:240,M12:240,M15:240,M20:240,M30:240,H1:240,H2:240,H3:240,H4:240,H6:240,H8:240,H12:240,D1:240,W1:240,MN1:240 };
+function validSpotBar(b){return b&&Number.isSafeInteger(b.t)&&b.t>0&&b.t<=Date.now()&&[b.o,b.h,b.l,b.c].every(x=>Number.isFinite(x)&&x>0)&&b.l<=Math.min(b.o,b.c)&&b.h>=Math.max(b.o,b.c);}
+async function candlesRoute(url,assetRef="main"){
+ const tf=(url.searchParams.get("tf")||"H1").toUpperCase();
+ const input=(url.searchParams.get("symbol")||"XAUUSD").trim().toUpperCase();
+ const headers={"Content-Type":"application/json; charset=utf-8","Access-Control-Allow-Origin":"*","X-Content-Type-Options":"nosniff","Cache-Control":"no-store"};
+ const reply=(body,status=200)=>new Response(JSON.stringify(body),{status,headers});
+ if(!Object.hasOwn(TF_LIMIT,tf))return reply({ok:false,error:"unknown tf"},400);
+ if(!["GOLD","XAUUSD","XAU/USD"].includes(input))return reply({ok:false,error:"unsupported spot symbol"},400);
+ try{
+  const r=await fetchRaw("candles-auto.json",assetRef);
+  if(!r.ok)throw Error("snapshot unavailable");
+  const d=await r.json();
+  if(d.schemaVersion!==2||d.source!=="DUKASCOPY_SPOT_BID"||d.instrument!=="xauusd")return reply({ok:false,state:"QUARANTINED",error:"unverified or mixed-source snapshot"},503);
+  const meta=d.frames?.[tf],rows=d.bars?.[tf];
+  if(!Array.isArray(rows)||!rows.length||!meta||meta.source!==d.source)return reply({ok:false,state:"NO_DATA",tf},503);
+  const bars=[...new Map(rows.filter(validSpotBar).map(b=>[b.t,b])).values()].sort((a,b)=>a.t-b.t).slice(-TF_LIMIT[tf]);
+  if(!bars.length)return reply({ok:false,state:"NO_DATA",tf},503);
+  const age=Date.now()-Date.parse(meta.sourceAt),last=bars.at(-1);
+  const fresh=Number.isFinite(age)&&age>=0&&age<=3600000&&meta.state==="SNAPSHOT"&&bars.length>=50;
+  return reply({ok:true,tf,symbol:"XAU/USD",canonicalSymbol:"XAUUSD",label:"Dukascopy spot (XAU/USD)",source:d.source,generatedAt:d.generatedAt,sourceAt:meta.sourceAt||null,lastBarTime:last.t,lastPrice:last.c,state:fresh?"SNAPSHOT":meta.state==="WARMING_UP"?"WARMING_UP":"STALE",fresh:false,timeBasis:"UTC",bars});
+ }catch(e){return reply({ok:false,state:"UNAVAILABLE",error:"spot history unavailable"},503);}
 }
 
 export default {
@@ -355,7 +244,7 @@ export default {
 
     if (url.pathname === "/api/ff-calendar") return liveCalendar();
 
-    if (url.pathname === "/api/candles") return candlesRoute(url);
+    if (url.pathname === "/api/candles") return candlesRoute(url, assetRef);
 
     if (url.pathname === "/api/health") {
       return new Response(JSON.stringify({
