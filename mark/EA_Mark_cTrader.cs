@@ -10,6 +10,8 @@ namespace cAlgo.Robots
   [Parameter("Method 0-4",DefaultValue=0,MinValue=0,MaxValue=4)] public int Mode {get;set;}
   [Parameter("Strict S/R",DefaultValue=true)] public bool Strict {get;set;}
   [Parameter("Backtest Orders",DefaultValue=false)] public bool TestOrders {get;set;}
+  [Parameter("Enable cBot Execution",DefaultValue=false)] public bool EnableCBotExecution {get;set;}
+  [Parameter("Allow Real Money",DefaultValue=false)] public bool AllowRealMoney {get;set;}
   [Parameter("Risk %",DefaultValue=0.25,MinValue=0.01,MaxValue=1)] public double Risk {get;set;}
   [Parameter("Max spread / ATR",DefaultValue=0.15,MinValue=0.01,MaxValue=0.5)] public double SpreadRatio {get;set;}
   [Parameter("Unique instance label",DefaultValue="Mark-A")] public string Label {get;set;}
@@ -17,13 +19,16 @@ namespace cAlgo.Robots
   private SimpleMovingAverage sma;
   private AverageTrueRange atr;
   private string prefix;
-  private bool CanTrade => TestOrders && (RunningMode==RunningMode.SilentBacktesting || RunningMode==RunningMode.VisualBacktesting || RunningMode==RunningMode.Optimization);
+  private bool IsBacktest => RunningMode==RunningMode.SilentBacktesting || RunningMode==RunningMode.VisualBacktesting || RunningMode==RunningMode.Optimization;
+  private bool CanTrade => IsBacktest ? TestOrders : RunningMode==RunningMode.RealTime && EnableCBotExecution && (!Account.IsLive || AllowRealMoney);
+  private string ExecutionStatus => !CanTrade ? "SIGNAL ONLY" : IsBacktest ? "BACKTEST" : Account.IsLive ? "LIVE ACCOUNT ENABLED" : "DEMO EXECUTION";
   protected override void OnStart(){
    if(string.IsNullOrWhiteSpace(Label)||Mode<0||Mode>4||Risk<=0||Risk>1||SpreadRatio<=0){Stop();return;}
    prefix="MARK-"+Label+"-"+SymbolName+"-"+TimeFrame;
    ema=Indicators.ExponentialMovingAverage(Bars.ClosePrices,20);
    sma=Indicators.SimpleMovingAverage(Bars.ClosePrices,20);
    atr=Indicators.AverageTrueRange(14,MovingAverageType.WilderSmoothing);
+   Print("EA MARK | {0} | {1}",ExecutionStatus,SymbolName);
   }
   double E(int k)=>ema.Result[k]; double S(int k)=>sma.Result[k]; double A(int k)=>atr.Result[k];
   double O(int k)=>Bars.OpenPrices[k]; double H(int k)=>Bars.HighPrices[k]; double L(int k)=>Bars.LowPrices[k]; double C(int k)=>Bars.ClosePrices[k];
@@ -67,14 +72,14 @@ namespace cAlgo.Robots
   void Clear(){if(Chart==null||string.IsNullOrEmpty(prefix))return;foreach(var suffix in new[]{"zone","entry","sl","tp1","tp2"})Chart.RemoveObject(prefix+suffix);}
   void Draw(Plan p,int i){
    if(Chart==null||RunningMode==RunningMode.SilentBacktesting||RunningMode==RunningMode.Optimization)return;
-   Clear();if(p==null){Chart.DrawStaticText(prefix+"status","EA Mark | WAIT",VerticalAlignment.Top,HorizontalAlignment.Right,Color.Gray);return;}
+   Clear();if(p==null){Chart.DrawStaticText(prefix+"status","EA Mark | WAIT | "+ExecutionStatus,VerticalAlignment.Top,HorizontalAlignment.Right,Color.Gray);return;}
    var col=p.Dir>0?Color.Green:Color.Red;
    var rect=Chart.DrawRectangle(prefix+"zone",p.Signal,p.Low,i+1,p.High,Color.FromArgb(60,col));rect.IsFilled=true;
    Chart.DrawHorizontalLine(prefix+"entry",p.Entry,Color.Gold);
    Chart.DrawHorizontalLine(prefix+"sl",p.SL,Color.Red);
    Chart.DrawHorizontalLine(prefix+"tp1",p.TP1,Color.Green);
    Chart.DrawHorizontalLine(prefix+"tp2",p.TP2,Color.Green);
-   Chart.DrawStaticText(prefix+"status",(p.Dir>0?"BUY STOP":"SELL STOP")+" | historical plan | backtest only",VerticalAlignment.Top,HorizontalAlignment.Right,col);
+   Chart.DrawStaticText(prefix+"status",(p.Dir>0?"BUY STOP":"SELL STOP")+" | "+ExecutionStatus,VerticalAlignment.Top,HorizontalAlignment.Right,col);
   }
   bool CancelOwn(){
    bool ok=true;
@@ -95,8 +100,8 @@ namespace cAlgo.Robots
    var span=Bars.OpenTimes[i]-Bars.OpenTimes[i-1];
    if(span<=TimeSpan.Zero||span>TimeSpan.FromDays(1))return;
    var result=PlaceStopOrder(p.Dir>0?TradeType.Buy:TradeType.Sell,SymbolName,volume,p.Entry,prefix,p.SL,p.TP2,ProtectionType.Absolute,Server.Time.Add(span));
-   Print("Mark tester order {0}: {1}",result.IsSuccessful,result.Error);
+   Print("MARK {0} order {1}: {2}",ExecutionStatus,result.IsSuccessful,result.Error);
   }
-  protected override void OnStop(){if(CanTrade)CancelOwn();Clear();if(Chart!=null&&!string.IsNullOrEmpty(prefix))Chart.RemoveObject(prefix+"status");}
+  protected override void OnStop(){if(CanTrade&&!string.IsNullOrEmpty(prefix))CancelOwn();Clear();if(Chart!=null&&!string.IsNullOrEmpty(prefix))Chart.RemoveObject(prefix+"status");}
  }
 }
