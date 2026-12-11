@@ -22,4 +22,8 @@ assert.ok(!chart.includes('seedDemo();if'));
 assert.ok(chart.includes('if(d.price&&d.symbol)pushTick(d.symbol'));
 new Function(runtime);
 new Function(chart.match(/<script>\s*([\s\S]*?)<\/script>/)[1]);
+assert.ok(!runtime.includes('genBaseline('));
+assert.ok(!runtime.includes('GC=F'));
+assert.ok(runtime.includes('setInterval(loadRealHistory,60000)'));
+assert.ok(chart.includes('<script src="./bbma-runtime.js"></script>'));
 console.log('gold candle sync regression checks passed');
