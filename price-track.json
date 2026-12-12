@@ -3158,9 +3158,9 @@
           "key": "D1",
           "minutes": 1440,
           "dueAt": "2026-12-12T01:26:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-12T08:45:51.549Z",
+          "price": 47472.88,
+          "realizedPct": 0.672
         },
         {
           "key": "W1",
@@ -3181,7 +3181,7 @@
       ],
       "reaction": {
         "state": "OBSERVING",
-        "mfePct": 0.18,
+        "mfePct": 0.672,
         "maePct": -3.137
       }
     },
@@ -3249,9 +3249,9 @@
           "key": "D1",
           "minutes": 1440,
           "dueAt": "2026-12-12T01:26:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-12T08:45:51.549Z",
+          "price": 47472.88,
+          "realizedPct": 0.672
         },
         {
           "key": "W1",
@@ -3272,7 +3272,7 @@
       ],
       "reaction": {
         "state": "OBSERVING",
-        "mfePct": 0.18,
+        "mfePct": 0.672,
         "maePct": -3.137
       }
     },
@@ -3605,9 +3605,9 @@
           "key": "H4",
           "minutes": 240,
           "dueAt": "2026-12-11T18:59:48.691Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-12T08:45:51.549Z",
+          "price": 47472.88,
+          "realizedPct": 3.932
         },
         {
           "key": "D1",
@@ -3636,7 +3636,7 @@
       ],
       "reaction": {
         "state": "OBSERVING",
-        "mfePct": 2.383,
+        "mfePct": 3.932,
         "maePct": 2.383
       }
     },
@@ -3730,6 +3730,92 @@
         "mfePct": 0.009,
         "maePct": 0.009
       }
+    },
+    {
+      "key": "news:crypto:The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+      "tabId": "crypto",
+      "kind": "news",
+      "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+      "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+      "impactScore": -0.14,
+      "priceSource": "coinbase:BTC-USD",
+      "priceSymbol": "BTC-USD",
+      "priceAtDetect": 47472.88,
+      "createdAt": "2026-12-12T08:45:51.549Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-12T08:46:51.549Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-12T08:50:51.549Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-12T09:00:51.549Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-12T09:15:51.549Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-12T09:45:51.549Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-12T12:45:51.549Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-13T08:45:51.549Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-19T08:45:51.549Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-11T08:45:51.549Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ]
     }
   ],
   "results": [
