@@ -3779,17 +3779,17 @@
           "key": "H1",
           "minutes": 60,
           "dueAt": "2026-12-12T09:45:51.549Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-12T14:45:40.409Z",
+          "price": 48055.89,
+          "realizedPct": 1.228
         },
         {
           "key": "H4",
           "minutes": 240,
           "dueAt": "2026-12-12T12:45:51.549Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-12T14:45:40.409Z",
+          "price": 48055.89,
+          "realizedPct": 1.228
         },
         {
           "key": "D1",
@@ -3818,7 +3818,7 @@
       ],
       "reaction": {
         "state": "OBSERVING",
-        "mfePct": 0.259,
+        "mfePct": 1.228,
         "maePct": 0.259
       }
     }
