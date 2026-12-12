@@ -4,7 +4,7 @@ window.ATR_MTF = {
   "instrument": "GC=F",
   "provider": "YAHOO_CHART",
   "source": "yahoo:GC=F",
-  "generatedAt": "2026-12-11T18:01:17.377Z",
+  "generatedAt": "2026-12-12T09:26:08.923Z",
   "timeframes": {
     "M1": {
       "tf": "M1",
@@ -12,16 +12,16 @@ window.ATR_MTF = {
       "instrument": "GC=F",
       "provider": "YAHOO_CHART",
       "source": "yahoo:GC=F",
-      "state": "READY",
-      "reason": null,
-      "atr": 1.45287,
-      "last": 3737.699951,
-      "asOf": "2026-12-11T17:52:08.000Z",
-      "closedBars": 6270,
+      "state": "UNAVAILABLE",
+      "reason": "STALE_CANDLES",
+      "atr": 2.071495,
+      "last": 3743.699951,
+      "asOf": "2026-12-11T22:00:00.000Z",
+      "closedBars": 6529,
       "period": 14,
-      "ageHours": 0.15,
+      "ageHours": 11.44,
       "evidence": {
-        "sourceCandles": 6270,
+        "sourceCandles": 6529,
         "rejected": 0,
         "duplicates": 0,
         "formingExcluded": 0
@@ -33,16 +33,16 @@ window.ATR_MTF = {
       "instrument": "GC=F",
       "provider": "YAHOO_CHART",
       "source": "yahoo:GC=F",
-      "state": "READY",
-      "reason": null,
-      "atr": 5.155069,
-      "last": 3737.699951,
-      "asOf": "2026-12-11T17:56:08.000Z",
-      "closedBars": 5622,
+      "state": "UNAVAILABLE",
+      "reason": "STALE_CANDLES",
+      "atr": 3.6889,
+      "last": 3743.699951,
+      "asOf": "2026-12-11T22:00:00.000Z",
+      "closedBars": 5552,
       "period": 14,
-      "ageHours": 0.09,
+      "ageHours": 11.44,
       "evidence": {
-        "sourceCandles": 5622,
+        "sourceCandles": 5552,
         "rejected": 0,
         "duplicates": 0,
         "formingExcluded": 0
@@ -54,16 +54,16 @@ window.ATR_MTF = {
       "instrument": "GC=F",
       "provider": "YAHOO_CHART",
       "source": "yahoo:GC=F",
-      "state": "READY",
-      "reason": null,
-      "atr": 11.215361,
-      "last": 3738.800049,
-      "asOf": "2026-12-11T17:45:00.000Z",
-      "closedBars": 1869,
+      "state": "UNAVAILABLE",
+      "reason": "STALE_CANDLES",
+      "atr": 7.628539,
+      "last": 3743.699951,
+      "asOf": "2026-12-11T22:00:00.000Z",
+      "closedBars": 1847,
       "period": 14,
-      "ageHours": 0.27,
+      "ageHours": 11.44,
       "evidence": {
-        "sourceCandles": 5622,
+        "sourceCandles": 5552,
         "rejected": 0,
         "duplicates": 0,
         "formingExcluded": 0
@@ -75,16 +75,16 @@ window.ATR_MTF = {
       "instrument": "GC=F",
       "provider": "YAHOO_CHART",
       "source": "yahoo:GC=F",
-      "state": "READY",
-      "reason": null,
-      "atr": 17.398371,
-      "last": 3735.800049,
-      "asOf": "2026-12-11T17:30:00.000Z",
-      "closedBars": 930,
+      "state": "UNAVAILABLE",
+      "reason": "STALE_CANDLES",
+      "atr": 13.222473,
+      "last": 3743.699951,
+      "asOf": "2026-12-11T22:00:00.000Z",
+      "closedBars": 920,
       "period": 14,
-      "ageHours": 0.52,
+      "ageHours": 11.44,
       "evidence": {
-        "sourceCandles": 5622,
+        "sourceCandles": 5552,
         "rejected": 0,
         "duplicates": 0,
         "formingExcluded": 0
@@ -96,19 +96,19 @@ window.ATR_MTF = {
       "instrument": "GC=F",
       "provider": "YAHOO_CHART",
       "source": "yahoo:GC=F",
-      "state": "READY",
-      "reason": null,
-      "atr": 24.216249,
-      "last": 3737.300049,
-      "asOf": "2026-12-11T18:00:00.000Z",
+      "state": "UNAVAILABLE",
+      "reason": "STALE_CANDLES",
+      "atr": 20.624566,
+      "last": 3743.699951,
+      "asOf": "2026-12-11T22:00:00.000Z",
       "closedBars": 1465,
       "period": 14,
-      "ageHours": 0.02,
+      "ageHours": 11.44,
       "evidence": {
         "sourceCandles": 1465,
         "rejected": 0,
         "duplicates": 0,
-        "formingExcluded": 1
+        "formingExcluded": 0
       }
     },
     "H4": {
@@ -117,19 +117,19 @@ window.ATR_MTF = {
       "instrument": "GC=F",
       "provider": "YAHOO_CHART",
       "source": "yahoo:GC=F",
-      "state": "READY",
-      "reason": null,
-      "atr": 51.85253,
-      "last": 3715.699951,
-      "asOf": "2026-12-11T16:00:00.000Z",
-      "closedBars": 320,
+      "state": "UNAVAILABLE",
+      "reason": "STALE_CANDLES",
+      "atr": 50.741633,
+      "last": 3743.899902,
+      "asOf": "2026-12-11T20:00:00.000Z",
+      "closedBars": 321,
       "period": 14,
-      "ageHours": 2.02,
+      "ageHours": 13.44,
       "evidence": {
         "sourceCandles": 1465,
         "rejected": 0,
         "duplicates": 0,
-        "formingExcluded": 1
+        "formingExcluded": 0
       }
     },
     "D1": {
@@ -140,17 +140,17 @@ window.ATR_MTF = {
       "source": "yahoo:GC=F",
       "state": "READY",
       "reason": null,
-      "atr": 115.916882,
-      "last": 3745.800049,
-      "asOf": "2026-12-11T00:00:00.000Z",
-      "closedBars": 1257,
+      "atr": 114.837108,
+      "last": 3743.699951,
+      "asOf": "2026-12-12T00:00:00.000Z",
+      "closedBars": 1258,
       "period": 14,
-      "ageHours": 18.02,
+      "ageHours": 9.44,
       "evidence": {
-        "sourceCandles": 1257,
+        "sourceCandles": 1258,
         "rejected": 0,
         "duplicates": 0,
-        "formingExcluded": 1
+        "formingExcluded": 0
       }
     },
     "W1": {
@@ -166,12 +166,12 @@ window.ATR_MTF = {
       "asOf": "2026-12-07T00:00:00.000Z",
       "closedBars": 260,
       "period": 14,
-      "ageHours": 114.02,
+      "ageHours": 129.44,
       "evidence": {
-        "sourceCandles": 1257,
+        "sourceCandles": 1258,
         "rejected": 0,
         "duplicates": 0,
-        "formingExcluded": 1
+        "formingExcluded": 0
       }
     },
     "MN1": {
@@ -187,33 +187,33 @@ window.ATR_MTF = {
       "asOf": "2026-12-01T00:00:00.000Z",
       "closedBars": 60,
       "period": 14,
-      "ageHours": 258.02,
+      "ageHours": 273.44,
       "evidence": {
-        "sourceCandles": 1257,
+        "sourceCandles": 1258,
         "rejected": 0,
         "duplicates": 0,
-        "formingExcluded": 1
+        "formingExcluded": 0
       }
     }
   },
-  "readyCount": 9,
+  "readyCount": 3,
   "total": 9,
-  "state": "READY",
+  "state": "PARTIAL",
   "note": "Completed OHLC candles; Wilder ATR14 by timeframe. No calibrated direction or executable XAU/USD spot quote.",
   "feeds": {
     "1m": {
       "state": "OK",
-      "count": 6270,
+      "count": 6529,
       "provider": "YAHOO_CHART"
     },
     "5m": {
       "state": "OK",
-      "count": 5622,
+      "count": 5552,
       "provider": "YAHOO_CHART"
     },
     "1h": {
       "state": "OK",
-      "count": 1466,
+      "count": 1465,
       "provider": "YAHOO_CHART"
     },
     "1d": {
