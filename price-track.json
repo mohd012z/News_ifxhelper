@@ -3838,33 +3838,33 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-13T00:42:36.600Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-13T01:31:58.021Z",
+          "price": 47795.69,
+          "realizedPct": 0.256
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-13T00:46:36.600Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-13T01:31:58.021Z",
+          "price": 47795.69,
+          "realizedPct": 0.256
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-13T00:56:36.600Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-13T01:31:58.021Z",
+          "price": 47795.69,
+          "realizedPct": 0.256
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-13T01:11:36.600Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-13T01:31:58.021Z",
+          "price": 47795.69,
+          "realizedPct": 0.256
         },
         {
           "key": "H1",
@@ -3906,7 +3906,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": 0.256,
+        "maePct": 0.256
+      }
     }
   ],
   "results": [
