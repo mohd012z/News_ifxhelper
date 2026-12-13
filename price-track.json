@@ -3613,9 +3613,9 @@
           "key": "D1",
           "minutes": 1440,
           "dueAt": "2026-12-12T14:59:48.691Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-13T00:41:36.600Z",
+          "price": 47673.49,
+          "realizedPct": 4.372
         },
         {
           "key": "W1",
@@ -3636,7 +3636,7 @@
       ],
       "reaction": {
         "state": "OBSERVING",
-        "mfePct": 3.932,
+        "mfePct": 4.372,
         "maePct": 2.383
       }
     },
@@ -3821,6 +3821,92 @@
         "mfePct": 1.228,
         "maePct": 0.259
       }
+    },
+    {
+      "key": "news:crypto:The Iran war is costing American families $2,340 each. The Fed&#x2019;s rate hikes could make things worse.",
+      "tabId": "crypto",
+      "kind": "news",
+      "title": "The Iran war is costing American families $2,340 each. The Fed&#x2019;s rate hikes could make things worse.",
+      "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+      "impactScore": -0.08,
+      "priceSource": "coinbase:BTC-USD",
+      "priceSymbol": "BTC-USD",
+      "priceAtDetect": 47673.49,
+      "createdAt": "2026-12-13T00:41:36.600Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-13T00:42:36.600Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-13T00:46:36.600Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-13T00:56:36.600Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-13T01:11:36.600Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-13T01:41:36.600Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-13T04:41:36.600Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-14T00:41:36.600Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-20T00:41:36.600Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-12T00:41:36.600Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ]
     }
   ],
   "results": [
