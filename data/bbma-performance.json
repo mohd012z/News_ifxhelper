@@ -1,15 +1,15 @@
 {
   "overall": {
-    "samples": 97,
+    "samples": 101,
     "correct": 35,
-    "accuracyPct": 36.1
+    "accuracyPct": 34.7
   },
   "lineage": {
-    "liveGenerationId": "bbma-72073b7495190188b878",
+    "liveGenerationId": "bbma-b37d46d19844bf042f75",
     "history": {
       "status": "MIXED",
       "generationId": null,
-      "generations": 26,
+      "generations": 27,
       "missing": 0
     },
     "status": "LIVE_LINKED"
@@ -21,31 +21,31 @@
       "accuracyPct": 0
     },
     "M5": {
-      "samples": 24,
+      "samples": 25,
       "correct": 7,
-      "accuracyPct": 29.2
+      "accuracyPct": 28
     },
     "M15": {
-      "samples": 24,
+      "samples": 25,
       "correct": 10,
-      "accuracyPct": 41.7
+      "accuracyPct": 40
     },
     "M30": {
-      "samples": 24,
+      "samples": 25,
       "correct": 7,
-      "accuracyPct": 29.2
+      "accuracyPct": 28
     },
     "H1": {
-      "samples": 24,
+      "samples": 25,
       "correct": 11,
-      "accuracyPct": 45.8
+      "accuracyPct": 44
     }
   },
   "byMarketMode": {
     "NORMAL": {
-      "samples": 93,
+      "samples": 97,
       "correct": 31,
-      "accuracyPct": 33.3
+      "accuracyPct": 32
     },
     "PRE_NEWS": {
       "samples": 4,
@@ -65,9 +65,9 @@
       "accuracyPct": 32.1
     },
     "INSIDE_BB": {
-      "samples": 41,
+      "samples": 45,
       "correct": 16,
-      "accuracyPct": 39
+      "accuracyPct": 35.6
     },
     "ABOVE_TOP_BB": {
       "samples": 5,
@@ -92,14 +92,14 @@
   },
   "bySqueeze": {
     "NORMAL": {
-      "samples": 57,
+      "samples": 60,
       "correct": 23,
-      "accuracyPct": 40.4
+      "accuracyPct": 38.3
     },
     "SQUEEZE": {
-      "samples": 26,
+      "samples": 27,
       "correct": 5,
-      "accuracyPct": 19.2
+      "accuracyPct": 18.5
     },
     "TIGHT": {
       "samples": 7,
@@ -119,14 +119,14 @@
       "accuracyPct": 47.4
     },
     "MIXED": {
-      "samples": 17,
+      "samples": 18,
       "correct": 1,
-      "accuracyPct": 5.9
+      "accuracyPct": 5.6
     },
     "UP": {
-      "samples": 18,
+      "samples": 21,
       "correct": 8,
-      "accuracyPct": 44.4
+      "accuracyPct": 38.1
     },
     "REENTRY_UP_ZONE": {
       "samples": 6,
@@ -161,12 +161,12 @@
   },
   "calibration": {
     "100-99": {
-      "samples": 76,
+      "samples": 79,
       "correct": 27,
-      "accuracyPct": 35.5
+      "accuracyPct": 34.2
     },
     "50-59": {
-      "samples": 11,
+      "samples": 12,
       "correct": 0,
       "accuracyPct": 0
     },
@@ -176,10 +176,10 @@
       "accuracyPct": 80
     }
   },
-  "generatedAt": "2026-12-11T17:15:44.068Z",
-  "pending": 38,
-  "settled": 97,
+  "generatedAt": "2026-12-14T16:28:19.613Z",
+  "pending": 39,
+  "settled": 101,
   "schemaVersion": 3,
-  "generationId": "bbma-72073b7495190188b878",
-  "sourceGeneratedAt": "2026-12-11T11:08:50.188Z"
+  "generationId": "bbma-b37d46d19844bf042f75",
+  "sourceGeneratedAt": "2026-12-14T11:38:37.809Z"
 }
