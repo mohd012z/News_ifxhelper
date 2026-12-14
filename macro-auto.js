@@ -4,23 +4,23 @@
  * Regenerate: node build-macro.js (run on the same cron as build-atr.js / build-news.js).
  */
 window.MACRO_AUTO = {
-  "generatedAt": "2026-12-14 13:58:28Z",
+  "generatedAt": "2026-12-14 23:21:49Z",
   "dxy": {
     "label": "DXY",
-    "value": "105.78",
-    "delta": "+0.26%",
+    "value": "105.93",
+    "delta": "+0.40%",
     "note": "Dollar strengthening"
   },
   "us10y": {
     "label": "US 10Y",
-    "value": "4.883%",
-    "delta": "+0.00%",
+    "value": "4.859%",
+    "delta": "-0.49%",
     "note": "Elevated real yields"
   },
   "brent": {
     "label": "Brent",
-    "value": "$85.45",
-    "delta": "+0.80%",
+    "value": "$84.52",
+    "delta": "-0.31%",
     "note": "Steady"
   }
 };
