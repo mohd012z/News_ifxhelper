@@ -3929,33 +3929,33 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-14T04:59:22.122Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-14T05:37:25.273Z",
+          "price": 3733.4,
+          "realizedPct": 0.239
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-14T05:03:22.122Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-14T05:37:25.273Z",
+          "price": 3733.4,
+          "realizedPct": 0.239
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-14T05:13:22.122Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-14T05:37:25.273Z",
+          "price": 3733.4,
+          "realizedPct": 0.239
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-14T05:28:22.122Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-14T05:37:25.273Z",
+          "price": 3733.4,
+          "realizedPct": 0.239
         },
         {
           "key": "H1",
@@ -3997,7 +3997,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": 0.239,
+        "maePct": 0.239
+      }
     },
     {
       "key": "news:gold:The Iran war is costing American families $2,340 each. The Fed&#x2019;s rate hikes could make things worse.",
@@ -4015,33 +4020,33 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-14T04:59:22.123Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-14T05:37:25.273Z",
+          "price": 3733.4,
+          "realizedPct": 0.239
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-14T05:03:22.123Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-14T05:37:25.273Z",
+          "price": 3733.4,
+          "realizedPct": 0.239
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-14T05:13:22.123Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-14T05:37:25.273Z",
+          "price": 3733.4,
+          "realizedPct": 0.239
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-14T05:28:22.123Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-14T05:37:25.273Z",
+          "price": 3733.4,
+          "realizedPct": 0.239
         },
         {
           "key": "H1",
@@ -4083,7 +4088,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": 0.239,
+        "maePct": 0.239
+      }
     },
     {
       "key": "news:crypto:Gold slips as stronger dollar, hawkish Fed outlook weigh",
@@ -4101,33 +4111,33 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-14T04:59:22.123Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-14T05:37:25.273Z",
+          "price": 47263.98,
+          "realizedPct": 0.008
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-14T05:03:22.123Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-14T05:37:25.273Z",
+          "price": 47263.98,
+          "realizedPct": 0.008
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-14T05:13:22.123Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-14T05:37:25.273Z",
+          "price": 47263.98,
+          "realizedPct": 0.008
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-14T05:28:22.123Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-14T05:37:25.273Z",
+          "price": 47263.98,
+          "realizedPct": 0.008
         },
         {
           "key": "H1",
@@ -4169,7 +4179,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": 0.008,
+        "maePct": 0.008
+      }
     },
     {
       "key": "news:forex:Gold slips as stronger dollar, hawkish Fed outlook weigh",
@@ -4187,33 +4202,33 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-14T04:59:22.123Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-14T05:37:25.273Z",
+          "price": 1.079,
+          "realizedPct": 0.009
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-14T05:03:22.123Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-14T05:37:25.273Z",
+          "price": 1.079,
+          "realizedPct": 0.009
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-14T05:13:22.123Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-14T05:37:25.273Z",
+          "price": 1.079,
+          "realizedPct": 0.009
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-14T05:28:22.123Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-14T05:37:25.273Z",
+          "price": 1.079,
+          "realizedPct": 0.009
         },
         {
           "key": "H1",
@@ -4255,7 +4270,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": 0.009,
+        "maePct": 0.009
+      }
     },
     {
       "key": "news:forex:The Iran war is costing American families $2,340 each. The Fed&#x2019;s rate hikes could make things worse.",
@@ -4273,33 +4293,33 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-14T04:59:22.123Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-14T05:37:25.273Z",
+          "price": 1.079,
+          "realizedPct": 0.009
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-14T05:03:22.123Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-14T05:37:25.273Z",
+          "price": 1.079,
+          "realizedPct": 0.009
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-14T05:13:22.123Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-14T05:37:25.273Z",
+          "price": 1.079,
+          "realizedPct": 0.009
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-14T05:28:22.123Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-14T05:37:25.273Z",
+          "price": 1.079,
+          "realizedPct": 0.009
         },
         {
           "key": "H1",
@@ -4341,7 +4361,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": 0.009,
+        "maePct": 0.009
+      }
     }
   ],
   "results": [
