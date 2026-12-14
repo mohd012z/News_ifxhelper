@@ -2976,9 +2976,9 @@
           "key": "D1",
           "minutes": 1440,
           "dueAt": "2026-12-12T01:26:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-14T04:58:22.122Z",
+          "price": 3724.5,
+          "realizedPct": 1.05
         },
         {
           "key": "W1",
@@ -3067,9 +3067,9 @@
           "key": "D1",
           "minutes": 1440,
           "dueAt": "2026-12-12T01:26:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-14T04:58:22.122Z",
+          "price": 3724.5,
+          "realizedPct": 1.05
         },
         {
           "key": "W1",
@@ -3340,9 +3340,9 @@
           "key": "D1",
           "minutes": 1440,
           "dueAt": "2026-12-12T01:26:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-14T04:58:22.122Z",
+          "price": 1.0789,
+          "realizedPct": 0.13
         },
         {
           "key": "W1",
@@ -3431,9 +3431,9 @@
           "key": "D1",
           "minutes": 1440,
           "dueAt": "2026-12-12T01:26:52.145Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-14T04:58:22.122Z",
+          "price": 1.0789,
+          "realizedPct": 0.13
         },
         {
           "key": "W1",
@@ -3514,17 +3514,17 @@
           "key": "H4",
           "minutes": 240,
           "dueAt": "2026-12-11T18:59:48.691Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-14T04:58:22.122Z",
+          "price": 3724.5,
+          "realizedPct": -0.121
         },
         {
           "key": "D1",
           "minutes": 1440,
           "dueAt": "2026-12-12T14:59:48.691Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-14T04:58:22.122Z",
+          "price": 3724.5,
+          "realizedPct": -0.121
         },
         {
           "key": "W1",
@@ -3546,7 +3546,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": 0.11,
-        "maePct": 0.11
+        "maePct": -0.121
       }
     },
     {
@@ -3696,17 +3696,17 @@
           "key": "H4",
           "minutes": 240,
           "dueAt": "2026-12-11T18:59:48.691Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-14T04:58:22.122Z",
+          "price": 1.0789,
+          "realizedPct": -0.009
         },
         {
           "key": "D1",
           "minutes": 1440,
           "dueAt": "2026-12-12T14:59:48.691Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-14T04:58:22.122Z",
+          "price": 1.0789,
+          "realizedPct": -0.009
         },
         {
           "key": "W1",
@@ -3728,7 +3728,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": 0.009,
-        "maePct": 0.009
+        "maePct": -0.009
       }
     },
     {
@@ -3886,9 +3886,9 @@
           "key": "D1",
           "minutes": 1440,
           "dueAt": "2026-12-14T00:41:36.600Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-14T04:58:22.122Z",
+          "price": 47260.21,
+          "realizedPct": -0.867
         },
         {
           "key": "W1",
@@ -3910,8 +3910,438 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": 0.256,
-        "maePct": 0.207
+        "maePct": -0.867
       }
+    },
+    {
+      "key": "news:gold:Gold slips as stronger dollar, hawkish Fed outlook weigh",
+      "tabId": "gold",
+      "kind": "news",
+      "title": "Gold slips as stronger dollar, hawkish Fed outlook weigh",
+      "url": "https://www.investing.com/news/commodities-news/gold-slips-as-stronger-dollar-hawkish-fed-outlook-weigh-5084267",
+      "impactScore": -0.26,
+      "priceSource": "yahoo:GC=F",
+      "priceSymbol": "GC=F",
+      "priceAtDetect": 3724.5,
+      "createdAt": "2026-12-14T04:58:22.122Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-14T04:59:22.122Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-14T05:03:22.122Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-14T05:13:22.122Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-14T05:28:22.122Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-14T05:58:22.122Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-14T08:58:22.122Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-15T04:58:22.122Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-21T04:58:22.122Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-13T04:58:22.122Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ]
+    },
+    {
+      "key": "news:gold:The Iran war is costing American families $2,340 each. The Fed&#x2019;s rate hikes could make things worse.",
+      "tabId": "gold",
+      "kind": "news",
+      "title": "The Iran war is costing American families $2,340 each. The Fed&#x2019;s rate hikes could make things worse.",
+      "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+      "impactScore": -0.08,
+      "priceSource": "yahoo:GC=F",
+      "priceSymbol": "GC=F",
+      "priceAtDetect": 3724.5,
+      "createdAt": "2026-12-14T04:58:22.123Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-14T04:59:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-14T05:03:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-14T05:13:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-14T05:28:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-14T05:58:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-14T08:58:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-15T04:58:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-21T04:58:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-13T04:58:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ]
+    },
+    {
+      "key": "news:crypto:Gold slips as stronger dollar, hawkish Fed outlook weigh",
+      "tabId": "crypto",
+      "kind": "news",
+      "title": "Gold slips as stronger dollar, hawkish Fed outlook weigh",
+      "url": "https://www.investing.com/news/commodities-news/gold-slips-as-stronger-dollar-hawkish-fed-outlook-weigh-5084267",
+      "impactScore": -0.24,
+      "priceSource": "coinbase:BTC-USD",
+      "priceSymbol": "BTC-USD",
+      "priceAtDetect": 47260.21,
+      "createdAt": "2026-12-14T04:58:22.123Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-14T04:59:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-14T05:03:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-14T05:13:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-14T05:28:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-14T05:58:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-14T08:58:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-15T04:58:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-21T04:58:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-13T04:58:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ]
+    },
+    {
+      "key": "news:forex:Gold slips as stronger dollar, hawkish Fed outlook weigh",
+      "tabId": "forex",
+      "kind": "news",
+      "title": "Gold slips as stronger dollar, hawkish Fed outlook weigh",
+      "url": "https://www.investing.com/news/commodities-news/gold-slips-as-stronger-dollar-hawkish-fed-outlook-weigh-5084267",
+      "impactScore": -0.13,
+      "priceSource": "yahoo:EURUSD=X",
+      "priceSymbol": "EURUSD=X",
+      "priceAtDetect": 1.0789,
+      "createdAt": "2026-12-14T04:58:22.123Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-14T04:59:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-14T05:03:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-14T05:13:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-14T05:28:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-14T05:58:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-14T08:58:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-15T04:58:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-21T04:58:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-13T04:58:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ]
+    },
+    {
+      "key": "news:forex:The Iran war is costing American families $2,340 each. The Fed&#x2019;s rate hikes could make things worse.",
+      "tabId": "forex",
+      "kind": "news",
+      "title": "The Iran war is costing American families $2,340 each. The Fed&#x2019;s rate hikes could make things worse.",
+      "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+      "impactScore": -0.08,
+      "priceSource": "yahoo:EURUSD=X",
+      "priceSymbol": "EURUSD=X",
+      "priceAtDetect": 1.0789,
+      "createdAt": "2026-12-14T04:58:22.123Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-14T04:59:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-14T05:03:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-14T05:13:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-14T05:28:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-14T05:58:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-14T08:58:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-15T04:58:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-21T04:58:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-13T04:58:22.123Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ]
     }
   ],
   "results": [
