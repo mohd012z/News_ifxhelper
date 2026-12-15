@@ -5833,8 +5833,18 @@
     "state": "RANGE_OR_BREAKOUT_WATCH",
     "confidence": 100,
     "reasons": [],
-    "status": "PENDING",
-    "id": "a3da5575e94420bd3184"
+    "status": "SETTLED",
+    "id": "a3da5575e94420bd3184",
+    "settledAt": "2026-12-15T20:57:42.154Z",
+    "nextCandleTime": "2026-12-14T16:20:00.000Z",
+    "actualDirection": "DOWN",
+    "predictedDirection": "FLAT",
+    "correct": false,
+    "nextReturnPct": -0.1595,
+    "mfePct": 0.0162,
+    "maePct": -0.2055,
+    "rangePct": 0.2217,
+    "closeLocationPct": 20.73
   },
   {
     "schemaVersion": 4,
@@ -5868,8 +5878,18 @@
     "reasons": [
       "trend_down"
     ],
-    "status": "PENDING",
-    "id": "9ea3b1a5b5db3dcab1e4"
+    "status": "SETTLED",
+    "id": "9ea3b1a5b5db3dcab1e4",
+    "settledAt": "2026-12-15T20:57:42.154Z",
+    "nextCandleTime": "2026-12-14T16:15:00.000Z",
+    "actualDirection": "DOWN",
+    "predictedDirection": "DOWN",
+    "correct": true,
+    "nextReturnPct": -0.2379,
+    "mfePct": 0.0189,
+    "maePct": -0.2487,
+    "rangePct": 0.2676,
+    "closeLocationPct": 4.04
   },
   {
     "schemaVersion": 4,
@@ -5903,8 +5923,18 @@
     "reasons": [
       "trend_down"
     ],
-    "status": "PENDING",
-    "id": "1f2cc9c81653d410c651"
+    "status": "SETTLED",
+    "id": "1f2cc9c81653d410c651",
+    "settledAt": "2026-12-15T20:57:42.154Z",
+    "nextCandleTime": "2026-12-14T16:00:00.000Z",
+    "actualDirection": "DOWN",
+    "predictedDirection": "DOWN",
+    "correct": true,
+    "nextReturnPct": -0.0433,
+    "mfePct": 0.214,
+    "maePct": -0.0542,
+    "rangePct": 0.2681,
+    "closeLocationPct": 4.04
   },
   {
     "schemaVersion": 4,
@@ -5938,7 +5968,194 @@
     "reasons": [
       "trend_down"
     ],
+    "status": "SETTLED",
+    "id": "466c5c916a8443a88990",
+    "settledAt": "2026-12-15T20:57:42.154Z",
+    "nextCandleTime": "2026-12-14T16:00:00.000Z",
+    "actualDirection": "DOWN",
+    "predictedDirection": "DOWN",
+    "correct": true,
+    "nextReturnPct": -0.2167,
+    "mfePct": 0.214,
+    "maePct": -0.279,
+    "rangePct": 0.4929,
+    "closeLocationPct": 12.64
+  },
+  {
+    "schemaVersion": 4,
+    "generationId": "bbma-54206bbecb1f37bd84a0",
+    "sourceGeneratedAt": "2026-12-15T08:56:02.110Z",
+    "symbol": "GC=F",
+    "tf": "M1",
+    "candleTime": "2026-12-15T20:47:30.000Z",
+    "createdAt": "2026-12-15T20:57:42.154Z",
+    "marketMode": "NORMAL",
+    "event": {
+      "title": "FOMC Member Bowman Speaks",
+      "currency": "USD",
+      "impact": "LOW",
+      "actual": null,
+      "forecast": "",
+      "previous": "",
+      "time": "2026-12-15T12:00:00.000Z"
+    },
+    "location": "INSIDE_BB",
+    "bbma": {
+      "trend": "DOWN",
+      "extreme": "NONE",
+      "momentum": "NONE",
+      "reentry": "NONE",
+      "csak": "NONE"
+    },
+    "squeeze": "TIGHT",
+    "state": "DOWN_BIAS",
+    "confidence": 100,
+    "reasons": [
+      "trend_down"
+    ],
     "status": "PENDING",
-    "id": "466c5c916a8443a88990"
+    "id": "bc436f8ccd8c47797a5f"
+  },
+  {
+    "schemaVersion": 4,
+    "generationId": "bbma-54206bbecb1f37bd84a0",
+    "sourceGeneratedAt": "2026-12-15T08:56:02.110Z",
+    "symbol": "GC=F",
+    "tf": "M5",
+    "candleTime": "2026-12-15T20:40:00.000Z",
+    "createdAt": "2026-12-15T20:57:42.155Z",
+    "marketMode": "NORMAL",
+    "event": {
+      "title": "FOMC Member Bowman Speaks",
+      "currency": "USD",
+      "impact": "LOW",
+      "actual": null,
+      "forecast": "",
+      "previous": "",
+      "time": "2026-12-15T12:00:00.000Z"
+    },
+    "location": "MID_BB",
+    "bbma": {
+      "trend": "MIXED",
+      "extreme": "NONE",
+      "momentum": "NONE",
+      "reentry": "NONE",
+      "csak": "CSAK_DOWN"
+    },
+    "squeeze": "SQUEEZE",
+    "state": "RANGE_OR_BREAKOUT_WATCH",
+    "confidence": 100,
+    "reasons": [
+      "squeeze_pre_breakout"
+    ],
+    "status": "PENDING",
+    "id": "5bc83238d4ecacc003c9"
+  },
+  {
+    "schemaVersion": 4,
+    "generationId": "bbma-54206bbecb1f37bd84a0",
+    "sourceGeneratedAt": "2026-12-15T08:56:02.110Z",
+    "symbol": "GC=F",
+    "tf": "M15",
+    "candleTime": "2026-12-15T20:30:00.000Z",
+    "createdAt": "2026-12-15T20:57:42.155Z",
+    "marketMode": "NORMAL",
+    "event": {
+      "title": "FOMC Member Bowman Speaks",
+      "currency": "USD",
+      "impact": "LOW",
+      "actual": null,
+      "forecast": "",
+      "previous": "",
+      "time": "2026-12-15T12:00:00.000Z"
+    },
+    "location": "INSIDE_BB",
+    "bbma": {
+      "trend": "UP",
+      "extreme": "NONE",
+      "momentum": "NONE",
+      "reentry": "REENTRY_UP_ZONE",
+      "csak": "NONE"
+    },
+    "squeeze": "SQUEEZE",
+    "state": "UP_BIAS",
+    "confidence": 60,
+    "reasons": [
+      "trend_up",
+      "reentry_up",
+      "squeeze_pre_breakout"
+    ],
+    "status": "PENDING",
+    "id": "1abac7bc18661344d1f0"
+  },
+  {
+    "schemaVersion": 4,
+    "generationId": "bbma-54206bbecb1f37bd84a0",
+    "sourceGeneratedAt": "2026-12-15T08:56:02.110Z",
+    "symbol": "GC=F",
+    "tf": "M30",
+    "candleTime": "2026-12-15T20:00:00.000Z",
+    "createdAt": "2026-12-15T20:57:42.155Z",
+    "marketMode": "NORMAL",
+    "event": {
+      "title": "FOMC Member Bowman Speaks",
+      "currency": "USD",
+      "impact": "LOW",
+      "actual": null,
+      "forecast": "",
+      "previous": "",
+      "time": "2026-12-15T12:00:00.000Z"
+    },
+    "location": "INSIDE_BB",
+    "bbma": {
+      "trend": "UP",
+      "extreme": "NONE",
+      "momentum": "NONE",
+      "reentry": "NONE",
+      "csak": "NONE"
+    },
+    "squeeze": "NORMAL",
+    "state": "UP_BIAS",
+    "confidence": 100,
+    "reasons": [
+      "trend_up"
+    ],
+    "status": "PENDING",
+    "id": "16295adb7028ff4ceb1f"
+  },
+  {
+    "schemaVersion": 4,
+    "generationId": "bbma-54206bbecb1f37bd84a0",
+    "sourceGeneratedAt": "2026-12-15T08:56:02.110Z",
+    "symbol": "GC=F",
+    "tf": "H1",
+    "candleTime": "2026-12-15T19:00:00.000Z",
+    "createdAt": "2026-12-15T20:57:42.155Z",
+    "marketMode": "NORMAL",
+    "event": {
+      "title": "FOMC Member Bowman Speaks",
+      "currency": "USD",
+      "impact": "LOW",
+      "actual": null,
+      "forecast": "",
+      "previous": "",
+      "time": "2026-12-15T12:00:00.000Z"
+    },
+    "location": "EMA50",
+    "bbma": {
+      "trend": "UP",
+      "extreme": "NONE",
+      "momentum": "NONE",
+      "reentry": "NONE",
+      "csak": "CSAK_UP"
+    },
+    "squeeze": "UNKNOWN",
+    "state": "UP_BIAS",
+    "confidence": 100,
+    "reasons": [
+      "trend_up"
+    ],
+    "status": "PENDING",
+    "id": "db44478fef0cac05cf67"
   }
 ]

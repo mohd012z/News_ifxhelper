@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T16:28:19.662Z",
+  "generatedAt": "2026-12-15T20:57:42.211Z",
   "agents": {
     "market": {
       "state": "STALE",
-      "lastSuccess": "2026-12-14T11:38:37.809Z",
-      "gaps": 10,
+      "lastSuccess": "2026-12-15T08:56:02.110Z",
+      "gaps": 7,
       "duplicates": 0
     },
     "intelligence": {
       "state": "ACCEPTED",
-      "lastSuccess": "2026-12-14T14:40:44.398Z",
+      "lastSuccess": "2026-12-15T12:09:09.413Z",
       "conflicts": []
     },
     "learning": {
       "state": "OK",
-      "pending": 39,
-      "settled": 101,
-      "accuracyPct": 34.7
+      "pending": 40,
+      "settled": 105,
+      "accuracyPct": 36.2
     }
   }
 }
