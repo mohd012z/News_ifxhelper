@@ -72,9 +72,9 @@
           "key": "W1",
           "minutes": 10080,
           "dueAt": "2026-12-15T19:46:44.214Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T07:42:27.245Z",
+          "price": 3704.3,
+          "realizedPct": -2.354
         },
         {
           "key": "MN1",
@@ -88,7 +88,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": 0.39,
-        "maePct": -0.105
+        "maePct": -2.354
       }
     },
     {
@@ -163,9 +163,9 @@
           "key": "W1",
           "minutes": 10080,
           "dueAt": "2026-12-15T19:46:44.214Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T07:42:27.245Z",
+          "price": 44333.76,
+          "realizedPct": -6.869
         },
         {
           "key": "MN1",
@@ -179,7 +179,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": 1.687,
-        "maePct": -0.343
+        "maePct": -6.869
       }
     },
     {
@@ -254,9 +254,9 @@
           "key": "W1",
           "minutes": 10080,
           "dueAt": "2026-12-15T19:46:44.214Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T07:42:27.245Z",
+          "price": 1.0743,
+          "realizedPct": -1.15
         },
         {
           "key": "MN1",
@@ -270,7 +270,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": 0.028,
-        "maePct": 0
+        "maePct": -1.15
       }
     },
     {
@@ -345,9 +345,9 @@
           "key": "W1",
           "minutes": 10080,
           "dueAt": "2026-12-15T20:28:31.999Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T07:42:27.245Z",
+          "price": 3704.3,
+          "realizedPct": -2.251
         },
         {
           "key": "MN1",
@@ -361,7 +361,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": 0.496,
-        "maePct": 0.127
+        "maePct": -2.251
       }
     },
     {
@@ -436,9 +436,9 @@
           "key": "W1",
           "minutes": 10080,
           "dueAt": "2026-12-15T20:28:31.999Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T07:42:27.245Z",
+          "price": 44333.76,
+          "realizedPct": -6.912
         },
         {
           "key": "MN1",
@@ -452,7 +452,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": 1.64,
-        "maePct": -0.388
+        "maePct": -6.912
       }
     },
     {
@@ -527,9 +527,9 @@
           "key": "W1",
           "minutes": 10080,
           "dueAt": "2026-12-15T20:28:31.999Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T07:42:27.245Z",
+          "price": 1.0743,
+          "realizedPct": -1.177
         },
         {
           "key": "MN1",
@@ -543,7 +543,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": -0.028,
-        "maePct": -0.028
+        "maePct": -1.177
       }
     },
     {
@@ -618,9 +618,9 @@
           "key": "W1",
           "minutes": 10080,
           "dueAt": "2026-12-16T04:43:32.421Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T07:42:27.245Z",
+          "price": 3704.3,
+          "realizedPct": -2.733
         },
         {
           "key": "MN1",
@@ -634,7 +634,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": -0.05,
-        "maePct": -0.368
+        "maePct": -2.733
       }
     },
     {
@@ -709,9 +709,9 @@
           "key": "W1",
           "minutes": 10080,
           "dueAt": "2026-12-16T04:43:32.421Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T07:42:27.245Z",
+          "price": 44333.76,
+          "realizedPct": -6.549
         },
         {
           "key": "MN1",
@@ -725,7 +725,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": 2.26,
-        "maePct": 0.162
+        "maePct": -6.549
       }
     },
     {
@@ -800,9 +800,9 @@
           "key": "W1",
           "minutes": 10080,
           "dueAt": "2026-12-16T04:43:32.421Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T07:42:27.245Z",
+          "price": 1.0743,
+          "realizedPct": -1.15
         },
         {
           "key": "MN1",
@@ -816,7 +816,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": 0,
-        "maePct": -0.018
+        "maePct": -1.15
       }
     },
     {
@@ -5251,9 +5251,9 @@
           "key": "D1",
           "minutes": 1440,
           "dueAt": "2026-12-15T22:18:53.751Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T07:42:27.245Z",
+          "price": 44333.76,
+          "realizedPct": -4.191
         },
         {
           "key": "W1",
@@ -5275,7 +5275,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": -1.214,
-        "maePct": -2.814
+        "maePct": -4.191
       }
     },
     {
@@ -5342,9 +5342,9 @@
           "key": "D1",
           "minutes": 1440,
           "dueAt": "2026-12-15T22:18:53.751Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T07:42:27.245Z",
+          "price": 1.0743,
+          "realizedPct": -0.019
         },
         {
           "key": "W1",
@@ -5433,9 +5433,9 @@
           "key": "D1",
           "minutes": 1440,
           "dueAt": "2026-12-15T23:21:49.589Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T07:42:27.245Z",
+          "price": 3704.3,
+          "realizedPct": 0.587
         },
         {
           "key": "W1",
@@ -5457,8 +5457,266 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": 1.086,
-        "maePct": 1.086
+        "maePct": 0.587
       }
+    },
+    {
+      "key": "news:gold:Dollar holds at 21-mth peak as rate hike bets persist; c.banks awaited",
+      "tabId": "gold",
+      "kind": "news",
+      "title": "Dollar holds at 21-mth peak as rate hike bets persist; c.banks awaited",
+      "url": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-holds-at-21mth-peak-on-rate-hike-bets-5088908",
+      "impactScore": -0.12,
+      "priceSource": "yahoo:GC=F",
+      "priceSymbol": "GC=F",
+      "priceAtDetect": 3704.3,
+      "createdAt": "2026-12-16T07:42:27.245Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-16T07:43:27.245Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-16T07:47:27.245Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-16T07:57:27.245Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-16T08:12:27.245Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-16T08:42:27.245Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-16T11:42:27.245Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-17T07:42:27.245Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-23T07:42:27.245Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-15T07:42:27.245Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ]
+    },
+    {
+      "key": "news:crypto:Dollar holds at 21-mth peak as rate hike bets persist; c.banks awaited",
+      "tabId": "crypto",
+      "kind": "news",
+      "title": "Dollar holds at 21-mth peak as rate hike bets persist; c.banks awaited",
+      "url": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-holds-at-21mth-peak-on-rate-hike-bets-5088908",
+      "impactScore": -0.14,
+      "priceSource": "coinbase:BTC-USD",
+      "priceSymbol": "BTC-USD",
+      "priceAtDetect": 44333.76,
+      "createdAt": "2026-12-16T07:42:27.246Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-16T07:43:27.246Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-16T07:47:27.246Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-16T07:57:27.246Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-16T08:12:27.246Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-16T08:42:27.246Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-16T11:42:27.246Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-17T07:42:27.246Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-23T07:42:27.246Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-15T07:42:27.246Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ]
+    },
+    {
+      "key": "news:forex:Dollar holds at 21-mth peak as rate hike bets persist; c.banks awaited",
+      "tabId": "forex",
+      "kind": "news",
+      "title": "Dollar holds at 21-mth peak as rate hike bets persist; c.banks awaited",
+      "url": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-holds-at-21mth-peak-on-rate-hike-bets-5088908",
+      "impactScore": -0.08,
+      "priceSource": "yahoo:EURUSD=X",
+      "priceSymbol": "EURUSD=X",
+      "priceAtDetect": 1.0743,
+      "createdAt": "2026-12-16T07:42:27.246Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-16T07:43:27.246Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-16T07:47:27.246Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-16T07:57:27.246Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-16T08:12:27.246Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-16T08:42:27.246Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-16T11:42:27.246Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-17T07:42:27.246Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-23T07:42:27.246Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-15T07:42:27.246Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ]
     }
   ],
   "results": [
