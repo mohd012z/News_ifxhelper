@@ -891,9 +891,9 @@
           "key": "W1",
           "minutes": 10080,
           "dueAt": "2026-12-16T18:51:48.965Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:53:58.418Z",
+          "price": 3646.5,
+          "realizedPct": -4.062
         },
         {
           "key": "MN1",
@@ -907,7 +907,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": -0.171,
-        "maePct": -3.028
+        "maePct": -4.062
       }
     },
     {
@@ -982,9 +982,9 @@
           "key": "W1",
           "minutes": 10080,
           "dueAt": "2026-12-16T18:51:48.965Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:53:58.419Z",
+          "price": 3646.5,
+          "realizedPct": -4.062
         },
         {
           "key": "MN1",
@@ -998,7 +998,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": -0.171,
-        "maePct": -3.028
+        "maePct": -4.062
       }
     },
     {
@@ -1073,9 +1073,9 @@
           "key": "W1",
           "minutes": 10080,
           "dueAt": "2026-12-16T18:51:48.965Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:53:58.419Z",
+          "price": 3646.5,
+          "realizedPct": -4.062
         },
         {
           "key": "MN1",
@@ -1089,7 +1089,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": -0.171,
-        "maePct": -3.028
+        "maePct": -4.062
       }
     },
     {
@@ -1164,9 +1164,9 @@
           "key": "W1",
           "minutes": 10080,
           "dueAt": "2026-12-16T18:51:48.965Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:53:58.419Z",
+          "price": 43476.17,
+          "realizedPct": -14.356
         },
         {
           "key": "MN1",
@@ -1180,7 +1180,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": -4.644,
-        "maePct": -7.107
+        "maePct": -14.356
       }
     },
     {
@@ -1255,9 +1255,9 @@
           "key": "W1",
           "minutes": 10080,
           "dueAt": "2026-12-16T18:51:48.965Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:53:58.419Z",
+          "price": 43476.17,
+          "realizedPct": -14.356
         },
         {
           "key": "MN1",
@@ -1271,7 +1271,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": -4.644,
-        "maePct": -7.107
+        "maePct": -14.356
       }
     },
     {
@@ -1346,9 +1346,9 @@
           "key": "W1",
           "minutes": 10080,
           "dueAt": "2026-12-16T18:51:48.965Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:53:58.419Z",
+          "price": 43476.17,
+          "realizedPct": -14.356
         },
         {
           "key": "MN1",
@@ -1362,7 +1362,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": -4.644,
-        "maePct": -7.107
+        "maePct": -14.356
       }
     },
     {
@@ -1437,9 +1437,9 @@
           "key": "W1",
           "minutes": 10080,
           "dueAt": "2026-12-16T18:51:48.965Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:53:58.419Z",
+          "price": 1.067,
+          "realizedPct": -1.849
         },
         {
           "key": "MN1",
@@ -1453,7 +1453,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": -0.028,
-        "maePct": -0.883
+        "maePct": -1.849
       }
     },
     {
@@ -1528,9 +1528,9 @@
           "key": "W1",
           "minutes": 10080,
           "dueAt": "2026-12-16T18:51:48.965Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:53:58.419Z",
+          "price": 1.067,
+          "realizedPct": -1.849
         },
         {
           "key": "MN1",
@@ -1544,7 +1544,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": -0.028,
-        "maePct": -0.883
+        "maePct": -1.849
       }
     },
     {
@@ -1619,9 +1619,9 @@
           "key": "W1",
           "minutes": 10080,
           "dueAt": "2026-12-16T18:51:48.965Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:53:58.419Z",
+          "price": 1.067,
+          "realizedPct": -1.849
         },
         {
           "key": "MN1",
@@ -1635,7 +1635,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": -0.028,
-        "maePct": -0.883
+        "maePct": -1.849
       }
     },
     {
@@ -6295,25 +6295,25 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-16T18:27:11.767Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:53:58.419Z",
+          "price": 3646.5,
+          "realizedPct": 0.25
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-16T18:31:11.767Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:53:58.419Z",
+          "price": 3646.5,
+          "realizedPct": 0.25
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-16T18:41:11.767Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:53:58.419Z",
+          "price": 3646.5,
+          "realizedPct": 0.25
         },
         {
           "key": "M30",
@@ -6363,7 +6363,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": 0.25,
+        "maePct": 0.25
+      }
     },
     {
       "key": "news:crypto:Gold prices drop amid firmer dollar, Fed rate hike expectations",
@@ -6381,25 +6386,25 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-16T18:27:11.767Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:53:58.419Z",
+          "price": 43476.17,
+          "realizedPct": 2.021
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-16T18:31:11.767Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:53:58.419Z",
+          "price": 43476.17,
+          "realizedPct": 2.021
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-16T18:41:11.767Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:53:58.419Z",
+          "price": 43476.17,
+          "realizedPct": 2.021
         },
         {
           "key": "M30",
@@ -6449,7 +6454,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": 2.021,
+        "maePct": 2.021
+      }
     },
     {
       "key": "news:forex:Gold prices drop amid firmer dollar, Fed rate hike expectations",
@@ -6467,25 +6477,25 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-16T18:27:11.767Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:53:58.419Z",
+          "price": 1.067,
+          "realizedPct": 0.009
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-16T18:31:11.767Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:53:58.419Z",
+          "price": 1.067,
+          "realizedPct": 0.009
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-16T18:41:11.767Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:53:58.419Z",
+          "price": 1.067,
+          "realizedPct": 0.009
         },
         {
           "key": "M30",
@@ -6535,7 +6545,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": 0.009,
+        "maePct": 0.009
+      }
     }
   ],
   "results": [
