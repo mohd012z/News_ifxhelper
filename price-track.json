@@ -5476,25 +5476,25 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-16T07:43:27.245Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T08:00:25.032Z",
+          "price": 3696.6,
+          "realizedPct": -0.208
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-16T07:47:27.245Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T08:00:25.032Z",
+          "price": 3696.6,
+          "realizedPct": -0.208
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-16T07:57:27.245Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T08:00:25.032Z",
+          "price": 3696.6,
+          "realizedPct": -0.208
         },
         {
           "key": "M30",
@@ -5544,7 +5544,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.208,
+        "maePct": -0.208
+      }
     },
     {
       "key": "news:crypto:Dollar holds at 21-mth peak as rate hike bets persist; c.banks awaited",
@@ -5562,25 +5567,25 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-16T07:43:27.246Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T08:00:25.032Z",
+          "price": 44489.33,
+          "realizedPct": 0.351
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-16T07:47:27.246Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T08:00:25.032Z",
+          "price": 44489.33,
+          "realizedPct": 0.351
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-16T07:57:27.246Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T08:00:25.032Z",
+          "price": 44489.33,
+          "realizedPct": 0.351
         },
         {
           "key": "M30",
@@ -5630,7 +5635,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": 0.351,
+        "maePct": 0.351
+      }
     },
     {
       "key": "news:forex:Dollar holds at 21-mth peak as rate hike bets persist; c.banks awaited",
@@ -5648,25 +5658,25 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-16T07:43:27.246Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T08:00:25.032Z",
+          "price": 1.0742,
+          "realizedPct": -0.009
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-16T07:47:27.246Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T08:00:25.032Z",
+          "price": 1.0742,
+          "realizedPct": -0.009
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-16T07:57:27.246Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T08:00:25.032Z",
+          "price": 1.0742,
+          "realizedPct": -0.009
         },
         {
           "key": "M30",
@@ -5716,7 +5726,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.009,
+        "maePct": -0.009
+      }
     }
   ],
   "results": [
