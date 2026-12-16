@@ -5749,49 +5749,49 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-16T11:45:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 3637.4,
+          "realizedPct": -1.08
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-16T11:49:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 3637.4,
+          "realizedPct": -1.08
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-16T11:59:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 3637.4,
+          "realizedPct": -1.08
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-16T12:14:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 3637.4,
+          "realizedPct": -1.08
         },
         {
           "key": "H1",
           "minutes": 60,
           "dueAt": "2026-12-16T12:44:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 3637.4,
+          "realizedPct": -1.08
         },
         {
           "key": "H4",
           "minutes": 240,
           "dueAt": "2026-12-16T15:44:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 3637.4,
+          "realizedPct": -1.08
         },
         {
           "key": "D1",
@@ -5817,7 +5817,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -1.08,
+        "maePct": -1.08
+      }
     },
     {
       "key": "news:gold:Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist",
@@ -5835,49 +5840,49 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-16T11:45:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 3637.4,
+          "realizedPct": -1.08
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-16T11:49:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 3637.4,
+          "realizedPct": -1.08
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-16T11:59:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 3637.4,
+          "realizedPct": -1.08
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-16T12:14:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 3637.4,
+          "realizedPct": -1.08
         },
         {
           "key": "H1",
           "minutes": 60,
           "dueAt": "2026-12-16T12:44:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 3637.4,
+          "realizedPct": -1.08
         },
         {
           "key": "H4",
           "minutes": 240,
           "dueAt": "2026-12-16T15:44:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 3637.4,
+          "realizedPct": -1.08
         },
         {
           "key": "D1",
@@ -5903,7 +5908,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -1.08,
+        "maePct": -1.08
+      }
     },
     {
       "key": "news:crypto:Gold prices slip amid firmer dollar, Fed rate hike expectations",
@@ -5921,49 +5931,49 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-16T11:45:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 42615.04,
+          "realizedPct": -2.829
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-16T11:49:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 42615.04,
+          "realizedPct": -2.829
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-16T11:59:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 42615.04,
+          "realizedPct": -2.829
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-16T12:14:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 42615.04,
+          "realizedPct": -2.829
         },
         {
           "key": "H1",
           "minutes": 60,
           "dueAt": "2026-12-16T12:44:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 42615.04,
+          "realizedPct": -2.829
         },
         {
           "key": "H4",
           "minutes": 240,
           "dueAt": "2026-12-16T15:44:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 42615.04,
+          "realizedPct": -2.829
         },
         {
           "key": "D1",
@@ -5989,7 +5999,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -2.829,
+        "maePct": -2.829
+      }
     },
     {
       "key": "news:crypto:Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist",
@@ -6007,49 +6022,49 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-16T11:45:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 42615.04,
+          "realizedPct": -2.829
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-16T11:49:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 42615.04,
+          "realizedPct": -2.829
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-16T11:59:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 42615.04,
+          "realizedPct": -2.829
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-16T12:14:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 42615.04,
+          "realizedPct": -2.829
         },
         {
           "key": "H1",
           "minutes": 60,
           "dueAt": "2026-12-16T12:44:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 42615.04,
+          "realizedPct": -2.829
         },
         {
           "key": "H4",
           "minutes": 240,
           "dueAt": "2026-12-16T15:44:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 42615.04,
+          "realizedPct": -2.829
         },
         {
           "key": "D1",
@@ -6075,7 +6090,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -2.829,
+        "maePct": -2.829
+      }
     },
     {
       "key": "news:forex:Gold prices slip amid firmer dollar, Fed rate hike expectations",
@@ -6093,49 +6113,49 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-16T11:45:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 1.0669,
+          "realizedPct": -0.355
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-16T11:49:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 1.0669,
+          "realizedPct": -0.355
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-16T11:59:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 1.0669,
+          "realizedPct": -0.355
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-16T12:14:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 1.0669,
+          "realizedPct": -0.355
         },
         {
           "key": "H1",
           "minutes": 60,
           "dueAt": "2026-12-16T12:44:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 1.0669,
+          "realizedPct": -0.355
         },
         {
           "key": "H4",
           "minutes": 240,
           "dueAt": "2026-12-16T15:44:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 1.0669,
+          "realizedPct": -0.355
         },
         {
           "key": "D1",
@@ -6161,7 +6181,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.355,
+        "maePct": -0.355
+      }
     },
     {
       "key": "news:forex:Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist",
@@ -6179,49 +6204,49 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-16T11:45:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 1.0669,
+          "realizedPct": -0.355
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-16T11:49:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 1.0669,
+          "realizedPct": -0.355
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-16T11:59:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 1.0669,
+          "realizedPct": -0.355
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-16T12:14:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 1.0669,
+          "realizedPct": -0.355
         },
         {
           "key": "H1",
           "minutes": 60,
           "dueAt": "2026-12-16T12:44:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 1.0669,
+          "realizedPct": -0.355
         },
         {
           "key": "H4",
           "minutes": 240,
           "dueAt": "2026-12-16T15:44:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-16T18:26:11.766Z",
+          "price": 1.0669,
+          "realizedPct": -0.355
         },
         {
           "key": "D1",
@@ -6243,6 +6268,269 @@
           "key": "MN1",
           "minutes": 43200,
           "dueAt": "2027-01-15T11:44:15.941Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.355,
+        "maePct": -0.355
+      }
+    },
+    {
+      "key": "news:gold:Gold prices drop amid firmer dollar, Fed rate hike expectations",
+      "tabId": "gold",
+      "kind": "news",
+      "title": "Gold prices drop amid firmer dollar, Fed rate hike expectations",
+      "url": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837",
+      "impactScore": -0.15,
+      "priceSource": "yahoo:GC=F",
+      "priceSymbol": "GC=F",
+      "priceAtDetect": 3637.4,
+      "createdAt": "2026-12-16T18:26:11.767Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-16T18:27:11.767Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-16T18:31:11.767Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-16T18:41:11.767Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-16T18:56:11.767Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-16T19:26:11.767Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-16T22:26:11.767Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-17T18:26:11.767Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-23T18:26:11.767Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-15T18:26:11.767Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ]
+    },
+    {
+      "key": "news:crypto:Gold prices drop amid firmer dollar, Fed rate hike expectations",
+      "tabId": "crypto",
+      "kind": "news",
+      "title": "Gold prices drop amid firmer dollar, Fed rate hike expectations",
+      "url": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837",
+      "impactScore": -0.14,
+      "priceSource": "coinbase:BTC-USD",
+      "priceSymbol": "BTC-USD",
+      "priceAtDetect": 42615.04,
+      "createdAt": "2026-12-16T18:26:11.767Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-16T18:27:11.767Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-16T18:31:11.767Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-16T18:41:11.767Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-16T18:56:11.767Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-16T19:26:11.767Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-16T22:26:11.767Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-17T18:26:11.767Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-23T18:26:11.767Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-15T18:26:11.767Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ]
+    },
+    {
+      "key": "news:forex:Gold prices drop amid firmer dollar, Fed rate hike expectations",
+      "tabId": "forex",
+      "kind": "news",
+      "title": "Gold prices drop amid firmer dollar, Fed rate hike expectations",
+      "url": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837",
+      "impactScore": -0.08,
+      "priceSource": "yahoo:EURUSD=X",
+      "priceSymbol": "EURUSD=X",
+      "priceAtDetect": 1.0669,
+      "createdAt": "2026-12-16T18:26:11.767Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-16T18:27:11.767Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-16T18:31:11.767Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-16T18:41:11.767Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-16T18:56:11.767Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-16T19:26:11.767Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-16T22:26:11.767Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-17T18:26:11.767Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-23T18:26:11.767Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-15T18:26:11.767Z",
           "capturedAt": null,
           "price": null,
           "realizedPct": null
