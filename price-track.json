@@ -6319,25 +6319,25 @@
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-16T18:56:11.767Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T00:34:37.040Z",
+          "price": 3679,
+          "realizedPct": 1.144
         },
         {
           "key": "H1",
           "minutes": 60,
           "dueAt": "2026-12-16T19:26:11.767Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T00:34:37.040Z",
+          "price": 3679,
+          "realizedPct": 1.144
         },
         {
           "key": "H4",
           "minutes": 240,
           "dueAt": "2026-12-16T22:26:11.767Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T00:34:37.040Z",
+          "price": 3679,
+          "realizedPct": 1.144
         },
         {
           "key": "D1",
@@ -6366,7 +6366,7 @@
       ],
       "reaction": {
         "state": "OBSERVING",
-        "mfePct": 0.25,
+        "mfePct": 1.144,
         "maePct": 0.25
       }
     },
@@ -6410,25 +6410,25 @@
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-16T18:56:11.767Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T00:34:37.040Z",
+          "price": 44281.47,
+          "realizedPct": 3.91
         },
         {
           "key": "H1",
           "minutes": 60,
           "dueAt": "2026-12-16T19:26:11.767Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T00:34:37.040Z",
+          "price": 44281.47,
+          "realizedPct": 3.91
         },
         {
           "key": "H4",
           "minutes": 240,
           "dueAt": "2026-12-16T22:26:11.767Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T00:34:37.040Z",
+          "price": 44281.47,
+          "realizedPct": 3.91
         },
         {
           "key": "D1",
@@ -6457,7 +6457,7 @@
       ],
       "reaction": {
         "state": "OBSERVING",
-        "mfePct": 2.021,
+        "mfePct": 3.91,
         "maePct": 2.021
       }
     },
@@ -6501,25 +6501,25 @@
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-16T18:56:11.767Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T00:34:37.040Z",
+          "price": 1.0672,
+          "realizedPct": 0.028
         },
         {
           "key": "H1",
           "minutes": 60,
           "dueAt": "2026-12-16T19:26:11.767Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T00:34:37.040Z",
+          "price": 1.0672,
+          "realizedPct": 0.028
         },
         {
           "key": "H4",
           "minutes": 240,
           "dueAt": "2026-12-16T22:26:11.767Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T00:34:37.040Z",
+          "price": 1.0672,
+          "realizedPct": 0.028
         },
         {
           "key": "D1",
@@ -6548,9 +6548,525 @@
       ],
       "reaction": {
         "state": "OBSERVING",
-        "mfePct": 0.009,
+        "mfePct": 0.028,
         "maePct": 0.009
       }
+    },
+    {
+      "key": "news:gold:Gold declines as U.S. dollar surges on reinforced Fed rate hike expectations",
+      "tabId": "gold",
+      "kind": "news",
+      "title": "Gold declines as U.S. dollar surges on reinforced Fed rate hike expectations",
+      "url": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837",
+      "impactScore": -0.15,
+      "priceSource": "yahoo:GC=F",
+      "priceSymbol": "GC=F",
+      "priceAtDetect": 3679,
+      "createdAt": "2026-12-17T00:34:37.040Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-17T00:35:37.040Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-17T00:39:37.040Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-17T00:49:37.040Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-17T01:04:37.040Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-17T01:34:37.040Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-17T04:34:37.040Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-18T00:34:37.040Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-24T00:34:37.040Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-16T00:34:37.040Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ]
+    },
+    {
+      "key": "news:gold:Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "tabId": "gold",
+      "kind": "news",
+      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "impactScore": -0.08,
+      "priceSource": "yahoo:GC=F",
+      "priceSymbol": "GC=F",
+      "priceAtDetect": 3679,
+      "createdAt": "2026-12-17T00:34:37.041Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-17T00:35:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-17T00:39:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-17T00:49:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-17T01:04:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-17T01:34:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-17T04:34:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-18T00:34:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-24T00:34:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-16T00:34:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ]
+    },
+    {
+      "key": "news:crypto:Gold declines as U.S. dollar surges on reinforced Fed rate hike expectations",
+      "tabId": "crypto",
+      "kind": "news",
+      "title": "Gold declines as U.S. dollar surges on reinforced Fed rate hike expectations",
+      "url": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837",
+      "impactScore": -0.14,
+      "priceSource": "coinbase:BTC-USD",
+      "priceSymbol": "BTC-USD",
+      "priceAtDetect": 44281.47,
+      "createdAt": "2026-12-17T00:34:37.041Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-17T00:35:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-17T00:39:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-17T00:49:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-17T01:04:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-17T01:34:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-17T04:34:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-18T00:34:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-24T00:34:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-16T00:34:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ]
+    },
+    {
+      "key": "news:crypto:Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "tabId": "crypto",
+      "kind": "news",
+      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "impactScore": -0.08,
+      "priceSource": "coinbase:BTC-USD",
+      "priceSymbol": "BTC-USD",
+      "priceAtDetect": 44281.47,
+      "createdAt": "2026-12-17T00:34:37.041Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-17T00:35:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-17T00:39:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-17T00:49:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-17T01:04:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-17T01:34:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-17T04:34:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-18T00:34:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-24T00:34:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-16T00:34:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ]
+    },
+    {
+      "key": "news:forex:Gold declines as U.S. dollar surges on reinforced Fed rate hike expectations",
+      "tabId": "forex",
+      "kind": "news",
+      "title": "Gold declines as U.S. dollar surges on reinforced Fed rate hike expectations",
+      "url": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-dollar-strengthens-on-fed-hike-expectations-5088837",
+      "impactScore": -0.08,
+      "priceSource": "yahoo:EURUSD=X",
+      "priceSymbol": "EURUSD=X",
+      "priceAtDetect": 1.0672,
+      "createdAt": "2026-12-17T00:34:37.041Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-17T00:35:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-17T00:39:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-17T00:49:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-17T01:04:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-17T01:34:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-17T04:34:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-18T00:34:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-24T00:34:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-16T00:34:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ]
+    },
+    {
+      "key": "news:forex:Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "tabId": "forex",
+      "kind": "news",
+      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "impactScore": -0.08,
+      "priceSource": "yahoo:EURUSD=X",
+      "priceSymbol": "EURUSD=X",
+      "priceAtDetect": 1.0672,
+      "createdAt": "2026-12-17T00:34:37.041Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-17T00:35:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-17T00:39:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-17T00:49:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-17T01:04:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-17T01:34:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-17T04:34:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-18T00:34:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-24T00:34:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-16T00:34:37.041Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ]
     }
   ],
   "results": [
