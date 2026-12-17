@@ -7114,25 +7114,25 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-17T13:50:54.277Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T14:17:53.423Z",
+          "price": 3685.4,
+          "realizedPct": -0.397
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-17T13:54:54.277Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T14:17:53.423Z",
+          "price": 3685.4,
+          "realizedPct": -0.397
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-17T14:04:54.277Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T14:17:53.423Z",
+          "price": 3685.4,
+          "realizedPct": -0.397
         },
         {
           "key": "M30",
@@ -7182,7 +7182,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.397,
+        "maePct": -0.397
+      }
     },
     {
       "key": "news:gold:European Central Bank follows Fed with rate hike after surprise UK hold",
@@ -7200,25 +7205,25 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-17T13:50:54.277Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T14:17:53.423Z",
+          "price": 3685.4,
+          "realizedPct": -0.397
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-17T13:54:54.277Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T14:17:53.423Z",
+          "price": 3685.4,
+          "realizedPct": -0.397
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-17T14:04:54.277Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T14:17:53.423Z",
+          "price": 3685.4,
+          "realizedPct": -0.397
         },
         {
           "key": "M30",
@@ -7268,7 +7273,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.397,
+        "maePct": -0.397
+      }
     },
     {
       "key": "news:crypto:Euro yields hold steady ahead of expected ECB, BoE rate hikes",
@@ -7286,25 +7296,25 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-17T13:50:54.277Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T14:17:53.423Z",
+          "price": 45356.05,
+          "realizedPct": -0.244
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-17T13:54:54.277Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T14:17:53.423Z",
+          "price": 45356.05,
+          "realizedPct": -0.244
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-17T14:04:54.277Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T14:17:53.423Z",
+          "price": 45356.05,
+          "realizedPct": -0.244
         },
         {
           "key": "M30",
@@ -7354,7 +7364,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.244,
+        "maePct": -0.244
+      }
     },
     {
       "key": "news:crypto:European Central Bank follows Fed with rate hike after surprise UK hold",
@@ -7372,25 +7387,25 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-17T13:50:54.277Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T14:17:53.423Z",
+          "price": 45356.05,
+          "realizedPct": -0.244
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-17T13:54:54.277Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T14:17:53.423Z",
+          "price": 45356.05,
+          "realizedPct": -0.244
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-17T14:04:54.277Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T14:17:53.423Z",
+          "price": 45356.05,
+          "realizedPct": -0.244
         },
         {
           "key": "M30",
@@ -7440,7 +7455,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.244,
+        "maePct": -0.244
+      }
     },
     {
       "key": "news:forex:Euro yields hold steady ahead of expected ECB, BoE rate hikes",
@@ -7458,25 +7478,25 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-17T13:50:54.277Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T14:17:53.423Z",
+          "price": 1.07,
+          "realizedPct": -0.131
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-17T13:54:54.277Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T14:17:53.423Z",
+          "price": 1.07,
+          "realizedPct": -0.131
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-17T14:04:54.277Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T14:17:53.423Z",
+          "price": 1.07,
+          "realizedPct": -0.131
         },
         {
           "key": "M30",
@@ -7526,7 +7546,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.131,
+        "maePct": -0.131
+      }
     },
     {
       "key": "news:forex:European Central Bank follows Fed with rate hike after surprise UK hold",
@@ -7544,25 +7569,25 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-17T13:50:54.277Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T14:17:53.423Z",
+          "price": 1.07,
+          "realizedPct": -0.131
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-17T13:54:54.277Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T14:17:53.423Z",
+          "price": 1.07,
+          "realizedPct": -0.131
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-17T14:04:54.277Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T14:17:53.423Z",
+          "price": 1.07,
+          "realizedPct": -0.131
         },
         {
           "key": "M30",
@@ -7612,7 +7637,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.131,
+        "maePct": -0.131
+      }
     }
   ],
   "results": [
