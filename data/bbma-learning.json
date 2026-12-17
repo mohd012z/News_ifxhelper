@@ -6266,8 +6266,18 @@
     "reasons": [
       "squeeze_pre_breakout"
     ],
-    "status": "PENDING",
-    "id": "cb47e3e3ec0c199cad85"
+    "status": "SETTLED",
+    "id": "cb47e3e3ec0c199cad85",
+    "settledAt": "2026-12-17T07:51:49.715Z",
+    "nextCandleTime": "2026-12-16T12:45:00.000Z",
+    "actualDirection": "UP",
+    "predictedDirection": "FLAT",
+    "correct": false,
+    "nextReturnPct": 0.019,
+    "mfePct": 0.0489,
+    "maePct": -0.0082,
+    "rangePct": 0.0571,
+    "closeLocationPct": 47.62
   },
   {
     "schemaVersion": 4,
@@ -6301,8 +6311,18 @@
     "reasons": [
       "trend_down"
     ],
-    "status": "PENDING",
-    "id": "6231e19d19926d625078"
+    "status": "SETTLED",
+    "id": "6231e19d19926d625078",
+    "settledAt": "2026-12-17T07:51:49.715Z",
+    "nextCandleTime": "2026-12-16T12:45:00.000Z",
+    "actualDirection": "DOWN",
+    "predictedDirection": "DOWN",
+    "correct": true,
+    "nextReturnPct": -0.0082,
+    "mfePct": 0.0734,
+    "maePct": -0.0435,
+    "rangePct": 0.1169,
+    "closeLocationPct": 30.23
   },
   {
     "schemaVersion": 4,
@@ -6337,8 +6357,18 @@
       "trend_down",
       "reentry_down"
     ],
-    "status": "PENDING",
-    "id": "e2cf78331cc4cedd9144"
+    "status": "SETTLED",
+    "id": "e2cf78331cc4cedd9144",
+    "settledAt": "2026-12-17T07:51:49.715Z",
+    "nextCandleTime": "2026-12-16T12:30:00.000Z",
+    "actualDirection": "UP",
+    "predictedDirection": "DOWN",
+    "correct": false,
+    "nextReturnPct": 0.0381,
+    "mfePct": 0.1196,
+    "maePct": -0.068,
+    "rangePct": 0.1876,
+    "closeLocationPct": 56.52
   },
   {
     "schemaVersion": 4,
@@ -6373,7 +6403,191 @@
       "trend_down",
       "squeeze_pre_breakout"
     ],
+    "status": "SETTLED",
+    "id": "d7836168379da6b31d2f",
+    "settledAt": "2026-12-17T07:51:49.715Z",
+    "nextCandleTime": "2026-12-16T12:00:00.000Z",
+    "actualDirection": "UP",
+    "predictedDirection": "FLAT",
+    "correct": false,
+    "nextReturnPct": 0.0653,
+    "mfePct": 0.1469,
+    "maePct": -0.0979,
+    "rangePct": 0.2448,
+    "closeLocationPct": 66.67
+  },
+  {
+    "schemaVersion": 4,
+    "generationId": "bbma-cab081bd31b703244e4c",
+    "sourceGeneratedAt": "2026-12-17T02:50:01.708Z",
+    "symbol": "GC=F",
+    "tf": "M1",
+    "candleTime": "2026-12-17T07:41:37.000Z",
+    "createdAt": "2026-12-17T07:51:49.716Z",
+    "marketMode": "NORMAL",
+    "event": {
+      "title": "Philly Fed Manufacturing Index",
+      "currency": "USD",
+      "impact": "MEDIUM",
+      "actual": null,
+      "forecast": "12.3",
+      "previous": "6.3",
+      "time": "2026-12-17T13:30:00.000Z"
+    },
+    "location": "INSIDE_BB",
+    "bbma": {
+      "trend": "UP",
+      "extreme": "NONE",
+      "momentum": "NONE",
+      "reentry": "NONE",
+      "csak": "NONE"
+    },
+    "squeeze": "NORMAL",
+    "state": "UP_BIAS",
+    "confidence": 100,
+    "reasons": [
+      "trend_up"
+    ],
     "status": "PENDING",
-    "id": "d7836168379da6b31d2f"
+    "id": "47625a7ec141b0baaf88"
+  },
+  {
+    "schemaVersion": 4,
+    "generationId": "bbma-cab081bd31b703244e4c",
+    "sourceGeneratedAt": "2026-12-17T02:50:01.708Z",
+    "symbol": "GC=F",
+    "tf": "M5",
+    "candleTime": "2026-12-17T07:35:00.000Z",
+    "createdAt": "2026-12-17T07:51:49.716Z",
+    "marketMode": "NORMAL",
+    "event": {
+      "title": "Philly Fed Manufacturing Index",
+      "currency": "USD",
+      "impact": "MEDIUM",
+      "actual": null,
+      "forecast": "12.3",
+      "previous": "6.3",
+      "time": "2026-12-17T13:30:00.000Z"
+    },
+    "location": "INSIDE_BB",
+    "bbma": {
+      "trend": "UP",
+      "extreme": "NONE",
+      "momentum": "NONE",
+      "reentry": "NONE",
+      "csak": "NONE"
+    },
+    "squeeze": "NORMAL",
+    "state": "UP_BIAS",
+    "confidence": 100,
+    "reasons": [
+      "trend_up"
+    ],
+    "status": "PENDING",
+    "id": "e2c012d55976e871a6a1"
+  },
+  {
+    "schemaVersion": 4,
+    "generationId": "bbma-cab081bd31b703244e4c",
+    "sourceGeneratedAt": "2026-12-17T02:50:01.708Z",
+    "symbol": "GC=F",
+    "tf": "M15",
+    "candleTime": "2026-12-17T07:15:00.000Z",
+    "createdAt": "2026-12-17T07:51:49.716Z",
+    "marketMode": "NORMAL",
+    "event": {
+      "title": "Philly Fed Manufacturing Index",
+      "currency": "USD",
+      "impact": "MEDIUM",
+      "actual": null,
+      "forecast": "12.3",
+      "previous": "6.3",
+      "time": "2026-12-17T13:30:00.000Z"
+    },
+    "location": "ABOVE_TOP_BB",
+    "bbma": {
+      "trend": "UP",
+      "extreme": "NONE",
+      "momentum": "MOMENTUM_UP",
+      "reentry": "NONE",
+      "csak": "CSAK_UP"
+    },
+    "squeeze": "TIGHT",
+    "state": "UP_BIAS",
+    "confidence": 100,
+    "reasons": [
+      "trend_up",
+      "bb_momentum_up"
+    ],
+    "status": "PENDING",
+    "id": "96a6384d18c802e235c7"
+  },
+  {
+    "schemaVersion": 4,
+    "generationId": "bbma-cab081bd31b703244e4c",
+    "sourceGeneratedAt": "2026-12-17T02:50:01.708Z",
+    "symbol": "GC=F",
+    "tf": "M30",
+    "candleTime": "2026-12-17T07:00:00.000Z",
+    "createdAt": "2026-12-17T07:51:49.716Z",
+    "marketMode": "NORMAL",
+    "event": {
+      "title": "Philly Fed Manufacturing Index",
+      "currency": "USD",
+      "impact": "MEDIUM",
+      "actual": null,
+      "forecast": "12.3",
+      "previous": "6.3",
+      "time": "2026-12-17T13:30:00.000Z"
+    },
+    "location": "TOP_BB",
+    "bbma": {
+      "trend": "UP",
+      "extreme": "NONE",
+      "momentum": "NONE",
+      "reentry": "NONE",
+      "csak": "CSAK_UP"
+    },
+    "squeeze": "NORMAL",
+    "state": "UP_BIAS",
+    "confidence": 100,
+    "reasons": [
+      "trend_up"
+    ],
+    "status": "PENDING",
+    "id": "43743cbd70200b591dfb"
+  },
+  {
+    "schemaVersion": 4,
+    "generationId": "bbma-cab081bd31b703244e4c",
+    "sourceGeneratedAt": "2026-12-17T02:50:01.708Z",
+    "symbol": "GC=F",
+    "tf": "H1",
+    "candleTime": "2026-12-17T06:00:00.000Z",
+    "createdAt": "2026-12-17T07:51:49.716Z",
+    "marketMode": "NORMAL",
+    "event": {
+      "title": "Philly Fed Manufacturing Index",
+      "currency": "USD",
+      "impact": "MEDIUM",
+      "actual": null,
+      "forecast": "12.3",
+      "previous": "6.3",
+      "time": "2026-12-17T13:30:00.000Z"
+    },
+    "location": "MID_BB",
+    "bbma": {
+      "trend": "MIXED",
+      "extreme": "NONE",
+      "momentum": "NONE",
+      "reentry": "NONE",
+      "csak": "NONE"
+    },
+    "squeeze": "NORMAL",
+    "state": "RANGE_OR_BREAKOUT_WATCH",
+    "confidence": 100,
+    "reasons": [],
+    "status": "PENDING",
+    "id": "454420f7e4c0561e8643"
   }
 ]
