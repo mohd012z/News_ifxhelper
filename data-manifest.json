@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "generationId": "bbma-cab081bd31b703244e4c",
-  "generatedAt": "2026-12-17T05:47:56.456Z",
+  "generatedAt": "2026-12-17T06:39:58.959Z",
   "lineage": {
     "status": "CONSISTENT",
     "generationId": "bbma-cab081bd31b703244e4c",
@@ -12,51 +12,51 @@
     {
       "file": "news-auto.js",
       "available": true,
-      "bytes": 343819,
-      "sha256": "354b064a19b723b423a558a88e5c57ce6c033b3d4e281c5bed57212edc7629cf",
-      "modifiedAt": "2026-12-17T05:47:56.122Z"
+      "bytes": 343788,
+      "sha256": "a045a5d0f9dbeb754ff9e718f33bfa9284835a1de33d0f9f403e3ecde24cc61b",
+      "modifiedAt": "2026-12-17T06:39:58.903Z"
     },
     {
       "file": "macro-auto.js",
       "available": true,
       "bytes": 1547,
       "sha256": "a2dc4338659f60d44848f967f2351c7edf0fbabd700a3826a6dd01a991c2955f",
-      "modifiedAt": "2026-12-17T05:47:56.408Z"
+      "modifiedAt": "2026-12-17T06:39:47.278Z"
     },
     {
       "file": "atr.js",
       "available": true,
       "bytes": 5806,
       "sha256": "f6d0e347089f3166574df4b0079f58c59d1e551f4c40fd978077a207a7e57e63",
-      "modifiedAt": "2026-12-17T05:47:47.412Z"
+      "modifiedAt": "2026-12-17T06:39:46.469Z"
     },
     {
       "file": "atr-mtf.js",
       "available": true,
       "bytes": 5422,
       "sha256": "8961e889c6e2d226a4bfac481c9db9cc61f9507b764e5e836a4866818420e4b5",
-      "modifiedAt": "2026-12-17T05:47:48.730Z"
+      "modifiedAt": "2026-12-17T06:39:46.469Z"
     },
     {
       "file": "spot-mtf.js",
       "available": true,
       "bytes": 2901,
       "sha256": "354ec38cc41994715a6359998f16fbaa0b599e07eb5131382eec658b3f9d46a7",
-      "modifiedAt": "2026-12-17T05:47:48.785Z"
+      "modifiedAt": "2026-12-17T06:39:47.281Z"
     },
     {
       "file": "xauusd-data.js",
       "available": true,
       "bytes": 38318,
       "sha256": "aa5f53d723fc0eb155e81e10e2e8c1e0944f49095d5e93a0344895ed4940bca4",
-      "modifiedAt": "2026-12-17T05:47:39.144Z"
+      "modifiedAt": "2026-12-17T06:39:47.286Z"
     },
     {
       "file": "data/bbma-watch.json",
       "available": true,
       "bytes": 24709,
       "sha256": "55ac6a960d2fd1aa703d1f76e7ace64f5a5d934262ec6a1e70987106fe70c20f",
-      "modifiedAt": "2026-12-17T05:47:38.354Z",
+      "modifiedAt": "2026-12-17T06:39:46.472Z",
       "lineage": {
         "generationId": "bbma-cab081bd31b703244e4c",
         "generatedAt": "2026-12-17T02:50:01.708Z",
@@ -68,7 +68,7 @@
       "available": true,
       "bytes": 165631,
       "sha256": "479764204399ccab1e67acacb3a6fbac70f5d45b97df2815f7d5855568e8d7bd",
-      "modifiedAt": "2026-12-17T05:47:38.354Z",
+      "modifiedAt": "2026-12-17T06:39:46.472Z",
       "lineage": {
         "generationId": null,
         "generatedAt": null,
@@ -80,7 +80,7 @@
       "available": true,
       "bytes": 3342,
       "sha256": "9b7eea95944d5aedfae03c62b9a0f0c045cb4cde0688293c59be2165279b2a3c",
-      "modifiedAt": "2026-12-17T05:47:38.354Z",
+      "modifiedAt": "2026-12-17T06:39:46.472Z",
       "lineage": {
         "generationId": "bbma-0e46b263c30c268fa94b",
         "generatedAt": "2026-12-16T12:57:19.750Z",
@@ -92,7 +92,7 @@
       "available": true,
       "bytes": 465,
       "sha256": "e9718683497306bd9c3c373a4aeb544e0d7216d3416ca6bbd225cbe5c5109c2d",
-      "modifiedAt": "2026-12-17T05:47:38.353Z",
+      "modifiedAt": "2026-12-17T06:39:46.471Z",
       "lineage": {
         "generationId": null,
         "generatedAt": "2026-12-16T12:57:19.796Z",
@@ -104,7 +104,7 @@
       "available": true,
       "bytes": 16439,
       "sha256": "935bb28bee5f70e75ee1e2a7a0e074be6e8d3700975e27955959584a47e6ed9d",
-      "modifiedAt": "2026-12-17T05:47:39.130Z",
+      "modifiedAt": "2026-12-17T06:39:47.273Z",
       "lineage": {
         "generationId": "bbma-cab081bd31b703244e4c",
         "generatedAt": "2026-12-17T03:26:29.834Z",
@@ -116,7 +116,7 @@
       "available": true,
       "bytes": 1793,
       "sha256": "241f9d8402585b076e804212d8303ba8d4b90b8081034bca9b05a7438ad236dd",
-      "modifiedAt": "2026-12-17T05:47:39.130Z",
+      "modifiedAt": "2026-12-17T06:39:47.273Z",
       "lineage": {
         "generationId": null,
         "generatedAt": "2026-12-14T17:38:53.343Z",
@@ -128,7 +128,7 @@
       "available": true,
       "bytes": 1794,
       "sha256": "a40acb1c58d2d8e40c15b1c471a6950a29d0bed5a86088596c450f16a2b96386",
-      "modifiedAt": "2026-12-17T05:47:39.130Z",
+      "modifiedAt": "2026-12-17T06:39:47.273Z",
       "lineage": {
         "generationId": null,
         "generatedAt": "2026-12-14T17:38:53.343Z",
