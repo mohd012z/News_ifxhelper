@@ -1,19 +1,19 @@
 {
   "schemaVersion": 3,
-  "generationId": "bbma-10aedc216afc10f29d93",
-  "generatedAt": "2026-12-17T15:46:47.388Z",
-  "sourceGeneratedAt": "2026-12-17T15:46:47.388Z",
+  "generationId": "bbma-24ba487edffdee2ab14b",
+  "generatedAt": "2026-12-17T20:10:27.437Z",
+  "sourceGeneratedAt": "2026-12-17T20:10:27.437Z",
   "symbol": "GC=F",
   "provider": "YAHOO_CHART",
-  "httpMs": 120,
+  "httpMs": 255,
   "source": {
-    "candles": 5109,
-    "valid": 5109,
+    "candles": 5373,
+    "valid": 5373,
     "gaps": 13,
     "duplicates": 0
   },
   "news": {
-    "state": "POST_NEWS",
+    "state": "NORMAL",
     "event": {
       "title": "Natural Gas Storage",
       "currency": "USD",
@@ -23,37 +23,37 @@
       "previous": "-23B",
       "time": "2026-12-17T15:30:00.000Z"
     },
-    "minutes": -16.8
+    "minutes": -280.5
   },
   "analysis": {
     "M1": {
       "bbma": {
         "state": "READY",
         "trend": "UP",
-        "momentum": "NONE",
+        "momentum": "MOMENTUM_UP",
         "extreme": "NONE",
         "csak": "NONE",
         "reentry": "NONE",
         "emaGap": "EMA50_INSIDE_BB",
         "squeeze": "TIGHT",
-        "zone": "INSIDE_BB",
+        "zone": "ABOVE_TOP_BB",
         "values": {
           "bb": {
-            "mid": 3689.339990234375,
-            "upper": 3693.27215100156,
-            "lower": 3685.40782946719,
-            "widthPct": 0.21316337218002646
+            "mid": 3731.404992675781,
+            "upper": 3734.087143588265,
+            "lower": 3728.7228417632973,
+            "widthPct": 0.143760911385836
           },
-          "ma5High": 3690.853336588542,
-          "ma10High": 3690.105459872159,
-          "ma5Low": 3689.3466634114584,
-          "ma10Low": 3688.2745250355115,
-          "ema50": 3689.3234132147268,
-          "close": 3691.199951171875
+          "ma5High": 3734.0666341145834,
+          "ma10High": 3733.078173828125,
+          "ma5Low": 3733.133268229167,
+          "ma10Low": 3732.069060724432,
+          "ema50": 3730.331228810115,
+          "close": 3734.39990234375
         },
-        "lastTime": "2026-12-17T15:36:41.000Z",
-        "previousTime": "2026-12-17T15:36:00.000Z",
-        "tolerance": 0.5536799926757812,
+        "lastTime": "2026-12-17T20:00:23.000Z",
+        "previousTime": "2026-12-17T20:00:00.000Z",
+        "tolerance": 0.5601599853515624,
         "candle": {
           "direction": "FLAT",
           "bodyRatio": 0,
@@ -61,15 +61,82 @@
           "lowerWick": 0
         },
         "distance": {
-          "topPct": 0.05613892113937169,
-          "midPct": -0.050389059441485806,
-          "lowPct": -0.1569170400223433,
-          "ema50Pct": -0.05083815512493357
+          "topPct": -0.008375074005563829,
+          "midPct": -0.08019788309466276,
+          "lowPct": -0.15202069218376169,
+          "ema50Pct": -0.1089512007292342
         }
       },
       "squeeze": {
         "state": "READY",
-        "widthPct": 0.2132,
+        "widthPct": 0.1438,
+        "percentile": 50,
+        "squeeze": "NORMAL",
+        "expanding": true
+      },
+      "next": {
+        "state": "UP_BIAS",
+        "confidence": 100,
+        "scores": {
+          "up": 4,
+          "down": 0,
+          "range": 0
+        },
+        "reasons": [
+          "trend_up",
+          "bb_momentum_up"
+        ],
+        "location": "ABOVE_TOP_BB",
+        "squeeze": "NORMAL",
+        "dataNote": "Research bias only; validate on next closed candle and historical samples.",
+        "newsState": "NORMAL"
+      },
+      "marketMode": "NORMAL"
+    },
+    "M5": {
+      "bbma": {
+        "state": "READY",
+        "trend": "UP",
+        "momentum": "NONE",
+        "extreme": "NONE",
+        "csak": "CSAK_UP",
+        "reentry": "NONE",
+        "emaGap": "EMA50_BELOW_BB",
+        "squeeze": "NORMAL",
+        "zone": "INSIDE_BB",
+        "values": {
+          "bb": {
+            "mid": 3729.084997558594,
+            "upper": 3735.8865446677673,
+            "lower": 3722.2834504494203,
+            "widthPct": 0.36478369968108537
+          },
+          "ma5High": 3732.93330078125,
+          "ma10High": 3732.2199840198864,
+          "ma5Low": 3729.57333984375,
+          "ma10Low": 3728.6890980113635,
+          "ema50": 3719.7760952920576,
+          "close": 3733.699951171875
+        },
+        "lastTime": "2026-12-17T19:55:00.000Z",
+        "previousTime": "2026-12-17T19:50:00.000Z",
+        "tolerance": 0.5600549926757812,
+        "candle": {
+          "direction": "UP",
+          "bodyRatio": 0.545,
+          "upperWick": 0.159,
+          "lowerWick": 0.295
+        },
+        "distance": {
+          "topPct": 0.05856371761223195,
+          "midPct": -0.12360269099376049,
+          "lowPct": -0.30576909959975296,
+          "ema50Pct": -0.37292380378469453
+        }
+      },
+      "squeeze": {
+        "state": "READY",
+        "widthPct": 0.3648,
         "percentile": 5,
         "squeeze": "SQUEEZE",
         "expanding": false
@@ -89,279 +156,216 @@
         "location": "INSIDE_BB",
         "squeeze": "SQUEEZE",
         "dataNote": "Research bias only; validate on next closed candle and historical samples.",
-        "newsState": "POST_NEWS"
+        "newsState": "NORMAL"
       },
-      "marketMode": "POST_NEWS"
+      "marketMode": "NORMAL"
     },
-    "M5": {
+    "M15": {
       "bbma": {
         "state": "READY",
-        "trend": "MIXED",
+        "trend": "UP",
+        "momentum": "NONE",
+        "extreme": "NONE",
+        "csak": "CSAK_UP",
+        "reentry": "NONE",
+        "emaGap": "EMA50_INSIDE_BB",
+        "squeeze": "NORMAL",
+        "zone": "INSIDE_BB",
+        "values": {
+          "bb": {
+            "mid": 3713.0349731445312,
+            "upper": 3747.7573967254134,
+            "lower": 3678.312549563649,
+            "widthPct": 1.870298762711423
+          },
+          "ma5High": 3732.88662109375,
+          "ma10High": 3732.8308904474434,
+          "ma5Low": 3726.386653645833,
+          "ma10Low": 3725.6109153053976,
+          "ema50": 3706.560607379389,
+          "close": 3733.699951171875
+        },
+        "lastTime": "2026-12-17T19:45:00.000Z",
+        "previousTime": "2026-12-17T19:30:00.000Z",
+        "tolerance": 2.083345414852929,
+        "candle": {
+          "direction": "UP",
+          "bodyRatio": 0.444,
+          "upperWick": 0.13,
+          "lowerWick": 0.426
+        },
+        "distance": {
+          "topPct": 0.37650174725813923,
+          "midPct": -0.5534718455578561,
+          "lowPct": -1.4834454383738516,
+          "ema50Pct": -0.7268753286928733
+        }
+      },
+      "squeeze": {
+        "state": "READY",
+        "widthPct": 1.8703,
+        "percentile": 90,
+        "squeeze": "NORMAL",
+        "expanding": false
+      },
+      "next": {
+        "state": "UP_BIAS",
+        "confidence": 100,
+        "scores": {
+          "up": 2,
+          "down": 0,
+          "range": 0
+        },
+        "reasons": [
+          "trend_up"
+        ],
+        "location": "INSIDE_BB",
+        "squeeze": "NORMAL",
+        "dataNote": "Research bias only; validate on next closed candle and historical samples.",
+        "newsState": "NORMAL"
+      },
+      "marketMode": "NORMAL"
+    },
+    "M30": {
+      "bbma": {
+        "state": "READY",
+        "trend": "UP",
         "momentum": "NONE",
         "extreme": "NONE",
         "csak": "NONE",
         "reentry": "NONE",
         "emaGap": "EMA50_INSIDE_BB",
         "squeeze": "NORMAL",
-        "zone": "MID_BB",
+        "zone": "INSIDE_BB",
         "values": {
           "bb": {
-            "mid": 3689.1249755859376,
-            "upper": 3696.2917916814804,
-            "lower": 3681.958159490395,
-            "widthPct": 0.3885374522669537
+            "mid": 3705.359973144531,
+            "upper": 3737.184676348116,
+            "lower": 3673.535269940946,
+            "widthPct": 1.717765800583048
           },
-          "ma5High": 3692.4400227864585,
-          "ma10High": 3692.1927379261365,
-          "ma5Low": 3686.2466796875,
-          "ma10Low": 3685.6163751775566,
-          "ema50": 3694.337258408496,
-          "close": 3690
+          "ma5High": 3733.7332845052083,
+          "ma10High": 3725.5636141690343,
+          "ma5Low": 3723.5933430989585,
+          "ma10Low": 3714.3072798295457,
+          "ema50": 3699.2291989083133,
+          "close": 3733.699951171875
         },
-        "lastTime": "2026-12-17T15:30:00.000Z",
-        "previousTime": "2026-12-17T15:25:00.000Z",
-        "tolerance": 0.5535,
+        "lastTime": "2026-12-17T19:30:00.000Z",
+        "previousTime": "2026-12-17T19:00:00.000Z",
+        "tolerance": 1.9094821922151095,
         "candle": {
           "direction": "UP",
-          "bodyRatio": 0.114,
-          "upperWick": 0.023,
-          "lowerWick": 0.864
+          "bodyRatio": 0.629,
+          "upperWick": 0.079,
+          "lowerWick": 0.292
         },
         "distance": {
-          "topPct": 0.17050925966071517,
-          "midPct": -0.023713398755078836,
-          "lowPct": -0.21793605717087286,
-          "ema50Pct": 0.1175408782790224
+          "topPct": 0.09333168765067736,
+          "midPct": -0.759032016443877,
+          "lowPct": -1.6113957205384313,
+          "ema50Pct": -0.9232330587449213
         }
       },
       "squeeze": {
         "state": "READY",
-        "widthPct": 0.3885,
-        "percentile": 5,
-        "squeeze": "SQUEEZE",
-        "expanding": false
-      },
-      "next": {
-        "state": "RANGE_OR_BREAKOUT_WATCH",
-        "confidence": 100,
-        "scores": {
-          "up": 0,
-          "down": 0,
-          "range": 3
-        },
-        "reasons": [
-          "squeeze_pre_breakout"
-        ],
-        "location": "MID_BB",
-        "squeeze": "SQUEEZE",
-        "dataNote": "Research bias only; validate on next closed candle and historical samples.",
-        "newsState": "POST_NEWS"
-      },
-      "marketMode": "POST_NEWS"
-    },
-    "M15": {
-      "bbma": {
-        "state": "READY",
-        "trend": "DOWN",
-        "momentum": "NONE",
-        "extreme": "NONE",
-        "csak": "NONE",
-        "reentry": "REENTRY_DOWN_ZONE",
-        "emaGap": "EMA50_INSIDE_BB",
-        "squeeze": "NORMAL",
-        "zone": "EMA50",
-        "values": {
-          "bb": {
-            "mid": 3696.4399658203124,
-            "upper": 3709.795509189465,
-            "lower": 3683.0844224511598,
-            "widthPct": 0.7226165441693552
-          },
-          "ma5High": 3694.6399739583335,
-          "ma10High": 3696.7854359019884,
-          "ma5Low": 3683.5400390625,
-          "ma10Low": 3685.4472833806817,
-          "ema50": 3693.8869328182664,
-          "close": 3689.39990234375
-        },
-        "lastTime": "2026-12-17T15:15:00.000Z",
-        "previousTime": "2026-12-17T15:00:00.000Z",
-        "tolerance": 0.8013326021491594,
-        "candle": {
-          "direction": "DOWN",
-          "bodyRatio": 0.234,
-          "upperWick": 0.378,
-          "lowerWick": 0.387
-        },
-        "distance": {
-          "topPct": 0.552816376255619,
-          "midPct": 0.19081866056564095,
-          "lowPct": -0.1711790551243371,
-          "ema50Pct": 0.12161952060729177
-        }
-      },
-      "squeeze": {
-        "state": "READY",
-        "widthPct": 0.7226,
+        "widthPct": 1.7178,
         "percentile": 100,
         "squeeze": "NORMAL",
         "expanding": true
       },
       "next": {
-        "state": "DOWN_BIAS",
+        "state": "UP_BIAS",
         "confidence": 100,
         "scores": {
-          "up": 0,
-          "down": 3,
+          "up": 2,
+          "down": 0,
           "range": 0
         },
         "reasons": [
-          "trend_down",
-          "reentry_down"
+          "trend_up"
         ],
-        "location": "EMA50",
+        "location": "INSIDE_BB",
         "squeeze": "NORMAL",
         "dataNote": "Research bias only; validate on next closed candle and historical samples.",
-        "newsState": "POST_NEWS"
+        "newsState": "NORMAL"
       },
-      "marketMode": "POST_NEWS"
-    },
-    "M30": {
-      "bbma": {
-        "state": "READY",
-        "trend": "DOWN",
-        "momentum": "NONE",
-        "extreme": "EXTREME_LOW",
-        "csak": "NONE",
-        "reentry": "NONE",
-        "emaGap": "EMA50_INSIDE_BB",
-        "squeeze": "NORMAL",
-        "zone": "EMA50",
-        "values": {
-          "bb": {
-            "mid": 3697.1949829101563,
-            "upper": 3709.3811639651863,
-            "lower": 3685.0088018551264,
-            "widthPct": 0.659212246655058
-          },
-          "ma5High": 3698.866634114583,
-          "ma10High": 3702.659969815341,
-          "ma5Low": 3683.506640625,
-          "ma10Low": 3688.143621271307,
-          "ema50": 3691.087610878483,
-          "close": 3689.39990234375
-        },
-        "lastTime": "2026-12-17T15:00:00.000Z",
-        "previousTime": "2026-12-17T14:30:00.000Z",
-        "tolerance": 0.7311708633017951,
-        "candle": {
-          "direction": "UP",
-          "bodyRatio": 0.168,
-          "upperWick": 0.407,
-          "lowerWick": 0.425
-        },
-        "distance": {
-          "topPct": 0.5415856819626099,
-          "midPct": 0.21128315641398462,
-          "lowPct": -0.11901936913464063,
-          "ema50Pct": 0.04574479805403172
-        }
-      },
-      "squeeze": {
-        "state": "READY",
-        "widthPct": 0.6592,
-        "percentile": 40,
-        "squeeze": "TIGHT",
-        "expanding": true
-      },
-      "next": {
-        "state": "DOWN_BIAS",
-        "confidence": 100,
-        "scores": {
-          "up": 0,
-          "down": 2,
-          "range": 0
-        },
-        "reasons": [
-          "trend_down"
-        ],
-        "location": "EMA50",
-        "squeeze": "TIGHT",
-        "dataNote": "Research bias only; validate on next closed candle and historical samples.",
-        "newsState": "POST_NEWS"
-      },
-      "marketMode": "POST_NEWS"
+      "marketMode": "NORMAL"
     },
     "H1": {
       "bbma": {
         "state": "READY",
-        "trend": "MIXED",
-        "momentum": "NONE",
+        "trend": "UP",
+        "momentum": "MOMENTUM_UP",
         "extreme": "NONE",
-        "csak": "NONE",
+        "csak": "CSAK_UP",
         "reentry": "NONE",
         "emaGap": "EMA50_INSIDE_BB",
         "squeeze": "NORMAL",
-        "zone": "MID_BB",
+        "zone": "ABOVE_TOP_BB",
         "values": {
           "bb": {
-            "mid": 3682.0599975585938,
-            "upper": 3724.6128833075927,
-            "lower": 3639.507111809595,
-            "widthPct": 2.3113629749223965
+            "mid": 3698.8749877929686,
+            "upper": 3729.320205813421,
+            "lower": 3668.429769772516,
+            "widthPct": 1.64618799613005
           },
-          "ma5High": 3706.2132975260415,
-          "ma10High": 3705.8308860085226,
-          "ma5Low": 3688.046630859375,
-          "ma10Low": 3690.365416370739,
-          "ema50": 3694.7953692952983,
-          "close": 3686.89990234375
+          "ma5High": 3727.82666015625,
+          "ma10High": 3718.4654430042615,
+          "ma5Low": 3710.493310546875,
+          "ma10Low": 3700.6836115056817,
+          "ema50": 3698.809879153122,
+          "close": 3733.699951171875
         },
-        "lastTime": "2026-12-17T14:00:00.000Z",
-        "previousTime": "2026-12-17T13:00:00.000Z",
-        "tolerance": 2.5531731449399375,
+        "lastTime": "2026-12-17T19:00:00.000Z",
+        "previousTime": "2026-12-17T18:00:00.000Z",
+        "tolerance": 1.8267130812271535,
         "candle": {
-          "direction": "DOWN",
-          "bodyRatio": 0.539,
-          "upperWick": 0.02,
-          "lowerWick": 0.441
+          "direction": "UP",
+          "bodyRatio": 0.445,
+          "upperWick": 0.064,
+          "lowerWick": 0.491
         },
         "distance": {
-          "topPct": 1.0228913711454084,
-          "midPct": -0.13127301834474916,
-          "lowPct": -1.285437407834907,
-          "ema50Pct": 0.2141492082963574
+          "topPct": -0.11730308851088124,
+          "midPct": -0.9327199248556681,
+          "lowPct": -1.7481367612004552,
+          "ema50Pct": -0.9344637350358662
         }
       },
       "squeeze": {
         "state": "READY",
-        "widthPct": 2.3114,
-        "percentile": 55,
-        "squeeze": "NORMAL",
-        "expanding": false
+        "widthPct": 1.6462,
+        "percentile": 15,
+        "squeeze": "SQUEEZE",
+        "expanding": true
       },
       "next": {
-        "state": "RANGE_OR_BREAKOUT_WATCH",
-        "confidence": 100,
+        "state": "UP_BIAS",
+        "confidence": 67,
         "scores": {
-          "up": 0,
+          "up": 4,
           "down": 0,
-          "range": 1
+          "range": 2
         },
-        "reasons": [],
-        "location": "MID_BB",
-        "squeeze": "NORMAL",
+        "reasons": [
+          "trend_up",
+          "bb_momentum_up",
+          "squeeze_pre_breakout"
+        ],
+        "location": "ABOVE_TOP_BB",
+        "squeeze": "SQUEEZE",
         "dataNote": "Research bias only; validate on next closed candle and historical samples.",
-        "newsState": "POST_NEWS"
+        "newsState": "NORMAL"
       },
-      "marketMode": "POST_NEWS"
+      "marketMode": "NORMAL"
     }
   },
   "dashboard": {
-    "generatedAt": "2026-12-17T15:46:47.387Z",
-    "overall": "DOWN_ALIGNED",
-    "up": 0,
-    "down": 2,
+    "generatedAt": "2026-12-17T20:10:27.437Z",
+    "overall": "UP_ALIGNED",
+    "up": 4,
+    "down": 0,
     "rows": [
       {
         "tf": "D1",
@@ -384,38 +388,38 @@
       {
         "tf": "H1",
         "role": "SETUP",
-        "trend": "MIXED",
-        "pattern": "RANGE_OR_TRANSITION",
+        "trend": "UP",
+        "pattern": "MOMENTUM_UP",
         "squeeze": "NORMAL",
         "quality": "NEAR",
-        "lastTime": "2026-12-17T14:00:00.000Z"
+        "lastTime": "2026-12-17T19:00:00.000Z"
       },
       {
         "tf": "M30",
         "role": "BRIDGE",
-        "trend": "DOWN",
-        "pattern": "EXTREME_LOW",
+        "trend": "UP",
+        "pattern": "UP",
         "squeeze": "NORMAL",
         "quality": "NEAR",
-        "lastTime": "2026-12-17T15:00:00.000Z"
+        "lastTime": "2026-12-17T19:30:00.000Z"
       },
       {
         "tf": "M15",
         "role": "TRIGGER",
-        "trend": "DOWN",
-        "pattern": "REENTRY_DOWN_ZONE",
+        "trend": "UP",
+        "pattern": "CSAK_UP",
         "squeeze": "NORMAL",
         "quality": "NEAR",
-        "lastTime": "2026-12-17T15:15:00.000Z"
+        "lastTime": "2026-12-17T19:45:00.000Z"
       },
       {
         "tf": "M5",
         "role": "EXECUTION",
-        "trend": "MIXED",
-        "pattern": "RANGE_OR_TRANSITION",
+        "trend": "UP",
+        "pattern": "CSAK_UP",
         "squeeze": "NORMAL",
         "quality": "NEAR",
-        "lastTime": "2026-12-17T15:30:00.000Z"
+        "lastTime": "2026-12-17T19:55:00.000Z"
       }
     ],
     "chains": [
@@ -471,30 +475,30 @@
             "tf": "H1",
             "state": {
               "state": "READY",
-              "trend": "MIXED",
-              "momentum": "NONE",
+              "trend": "UP",
+              "momentum": "MOMENTUM_UP",
               "extreme": "NONE",
-              "csak": "NONE",
+              "csak": "CSAK_UP",
               "reentry": "NONE",
               "emaGap": "EMA50_INSIDE_BB",
               "squeeze": "NORMAL",
-              "zone": "MID_TO_TOP",
+              "zone": "ABOVE_TOP_BB",
               "values": {
                 "bb": {
-                  "mid": 3682.0599975585938,
-                  "upper": 3724.6128833075927,
-                  "lower": 3639.507111809595,
-                  "widthPct": 2.3113629749223965
+                  "mid": 3698.8749877929686,
+                  "upper": 3729.320205813421,
+                  "lower": 3668.429769772516,
+                  "widthPct": 1.64618799613005
                 },
-                "ma5High": 3706.2132975260415,
-                "ma10High": 3705.8308860085226,
-                "ma5Low": 3688.046630859375,
-                "ma10Low": 3690.365416370739,
-                "ema50": 3694.7953692952983,
-                "close": 3686.89990234375
+                "ma5High": 3727.82666015625,
+                "ma10High": 3718.4654430042615,
+                "ma5Low": 3710.493310546875,
+                "ma10Low": 3700.6836115056817,
+                "ema50": 3698.809879153122,
+                "close": 3733.699951171875
               },
-              "lastTime": "2026-12-17T14:00:00.000Z",
-              "previousTime": "2026-12-17T13:00:00.000Z"
+              "lastTime": "2026-12-17T19:00:00.000Z",
+              "previousTime": "2026-12-17T18:00:00.000Z"
             }
           }
         ]
@@ -517,7 +521,37 @@
             "tf": "H1",
             "state": {
               "state": "READY",
-              "trend": "MIXED",
+              "trend": "UP",
+              "momentum": "MOMENTUM_UP",
+              "extreme": "NONE",
+              "csak": "CSAK_UP",
+              "reentry": "NONE",
+              "emaGap": "EMA50_INSIDE_BB",
+              "squeeze": "NORMAL",
+              "zone": "ABOVE_TOP_BB",
+              "values": {
+                "bb": {
+                  "mid": 3698.8749877929686,
+                  "upper": 3729.320205813421,
+                  "lower": 3668.429769772516,
+                  "widthPct": 1.64618799613005
+                },
+                "ma5High": 3727.82666015625,
+                "ma10High": 3718.4654430042615,
+                "ma5Low": 3710.493310546875,
+                "ma10Low": 3700.6836115056817,
+                "ema50": 3698.809879153122,
+                "close": 3733.699951171875
+              },
+              "lastTime": "2026-12-17T19:00:00.000Z",
+              "previousTime": "2026-12-17T18:00:00.000Z"
+            }
+          },
+          {
+            "tf": "M30",
+            "state": {
+              "state": "READY",
+              "trend": "UP",
               "momentum": "NONE",
               "extreme": "NONE",
               "csak": "NONE",
@@ -527,50 +561,20 @@
               "zone": "MID_TO_TOP",
               "values": {
                 "bb": {
-                  "mid": 3682.0599975585938,
-                  "upper": 3724.6128833075927,
-                  "lower": 3639.507111809595,
-                  "widthPct": 2.3113629749223965
+                  "mid": 3705.359973144531,
+                  "upper": 3737.184676348116,
+                  "lower": 3673.535269940946,
+                  "widthPct": 1.717765800583048
                 },
-                "ma5High": 3706.2132975260415,
-                "ma10High": 3705.8308860085226,
-                "ma5Low": 3688.046630859375,
-                "ma10Low": 3690.365416370739,
-                "ema50": 3694.7953692952983,
-                "close": 3686.89990234375
+                "ma5High": 3733.7332845052083,
+                "ma10High": 3725.5636141690343,
+                "ma5Low": 3723.5933430989585,
+                "ma10Low": 3714.3072798295457,
+                "ema50": 3699.2291989083133,
+                "close": 3733.699951171875
               },
-              "lastTime": "2026-12-17T14:00:00.000Z",
-              "previousTime": "2026-12-17T13:00:00.000Z"
-            }
-          },
-          {
-            "tf": "M30",
-            "state": {
-              "state": "READY",
-              "trend": "DOWN",
-              "momentum": "NONE",
-              "extreme": "EXTREME_LOW",
-              "csak": "NONE",
-              "reentry": "NONE",
-              "emaGap": "EMA50_INSIDE_BB",
-              "squeeze": "NORMAL",
-              "zone": "LOW_TO_MID",
-              "values": {
-                "bb": {
-                  "mid": 3697.1949829101563,
-                  "upper": 3709.3811639651863,
-                  "lower": 3685.0088018551264,
-                  "widthPct": 0.659212246655058
-                },
-                "ma5High": 3698.866634114583,
-                "ma10High": 3702.659969815341,
-                "ma5Low": 3683.506640625,
-                "ma10Low": 3688.143621271307,
-                "ema50": 3691.087610878483,
-                "close": 3689.39990234375
-              },
-              "lastTime": "2026-12-17T15:00:00.000Z",
-              "previousTime": "2026-12-17T14:30:00.000Z"
+              "lastTime": "2026-12-17T19:30:00.000Z",
+              "previousTime": "2026-12-17T19:00:00.000Z"
             }
           }
         ]
@@ -581,13 +585,43 @@
           "M30",
           "M15"
         ],
-        "alignment": "INSUFFICIENT_DATA",
+        "alignment": "UP_ALIGNED",
         "rows": [
           {
             "tf": "H1",
             "state": {
               "state": "READY",
-              "trend": "MIXED",
+              "trend": "UP",
+              "momentum": "MOMENTUM_UP",
+              "extreme": "NONE",
+              "csak": "CSAK_UP",
+              "reentry": "NONE",
+              "emaGap": "EMA50_INSIDE_BB",
+              "squeeze": "NORMAL",
+              "zone": "ABOVE_TOP_BB",
+              "values": {
+                "bb": {
+                  "mid": 3698.8749877929686,
+                  "upper": 3729.320205813421,
+                  "lower": 3668.429769772516,
+                  "widthPct": 1.64618799613005
+                },
+                "ma5High": 3727.82666015625,
+                "ma10High": 3718.4654430042615,
+                "ma5Low": 3710.493310546875,
+                "ma10Low": 3700.6836115056817,
+                "ema50": 3698.809879153122,
+                "close": 3733.699951171875
+              },
+              "lastTime": "2026-12-17T19:00:00.000Z",
+              "previousTime": "2026-12-17T18:00:00.000Z"
+            }
+          },
+          {
+            "tf": "M30",
+            "state": {
+              "state": "READY",
+              "trend": "UP",
               "momentum": "NONE",
               "extreme": "NONE",
               "csak": "NONE",
@@ -597,80 +631,50 @@
               "zone": "MID_TO_TOP",
               "values": {
                 "bb": {
-                  "mid": 3682.0599975585938,
-                  "upper": 3724.6128833075927,
-                  "lower": 3639.507111809595,
-                  "widthPct": 2.3113629749223965
+                  "mid": 3705.359973144531,
+                  "upper": 3737.184676348116,
+                  "lower": 3673.535269940946,
+                  "widthPct": 1.717765800583048
                 },
-                "ma5High": 3706.2132975260415,
-                "ma10High": 3705.8308860085226,
-                "ma5Low": 3688.046630859375,
-                "ma10Low": 3690.365416370739,
-                "ema50": 3694.7953692952983,
-                "close": 3686.89990234375
+                "ma5High": 3733.7332845052083,
+                "ma10High": 3725.5636141690343,
+                "ma5Low": 3723.5933430989585,
+                "ma10Low": 3714.3072798295457,
+                "ema50": 3699.2291989083133,
+                "close": 3733.699951171875
               },
-              "lastTime": "2026-12-17T14:00:00.000Z",
-              "previousTime": "2026-12-17T13:00:00.000Z"
-            }
-          },
-          {
-            "tf": "M30",
-            "state": {
-              "state": "READY",
-              "trend": "DOWN",
-              "momentum": "NONE",
-              "extreme": "EXTREME_LOW",
-              "csak": "NONE",
-              "reentry": "NONE",
-              "emaGap": "EMA50_INSIDE_BB",
-              "squeeze": "NORMAL",
-              "zone": "LOW_TO_MID",
-              "values": {
-                "bb": {
-                  "mid": 3697.1949829101563,
-                  "upper": 3709.3811639651863,
-                  "lower": 3685.0088018551264,
-                  "widthPct": 0.659212246655058
-                },
-                "ma5High": 3698.866634114583,
-                "ma10High": 3702.659969815341,
-                "ma5Low": 3683.506640625,
-                "ma10Low": 3688.143621271307,
-                "ema50": 3691.087610878483,
-                "close": 3689.39990234375
-              },
-              "lastTime": "2026-12-17T15:00:00.000Z",
-              "previousTime": "2026-12-17T14:30:00.000Z"
+              "lastTime": "2026-12-17T19:30:00.000Z",
+              "previousTime": "2026-12-17T19:00:00.000Z"
             }
           },
           {
             "tf": "M15",
             "state": {
               "state": "READY",
-              "trend": "DOWN",
+              "trend": "UP",
               "momentum": "NONE",
               "extreme": "NONE",
-              "csak": "NONE",
-              "reentry": "REENTRY_DOWN_ZONE",
+              "csak": "CSAK_UP",
+              "reentry": "NONE",
               "emaGap": "EMA50_INSIDE_BB",
               "squeeze": "NORMAL",
-              "zone": "LOW_TO_MID",
+              "zone": "MID_TO_TOP",
               "values": {
                 "bb": {
-                  "mid": 3696.4399658203124,
-                  "upper": 3709.795509189465,
-                  "lower": 3683.0844224511598,
-                  "widthPct": 0.7226165441693552
+                  "mid": 3713.0349731445312,
+                  "upper": 3747.7573967254134,
+                  "lower": 3678.312549563649,
+                  "widthPct": 1.870298762711423
                 },
-                "ma5High": 3694.6399739583335,
-                "ma10High": 3696.7854359019884,
-                "ma5Low": 3683.5400390625,
-                "ma10Low": 3685.4472833806817,
-                "ema50": 3693.8869328182664,
-                "close": 3689.39990234375
+                "ma5High": 3732.88662109375,
+                "ma10High": 3732.8308904474434,
+                "ma5Low": 3726.386653645833,
+                "ma10Low": 3725.6109153053976,
+                "ema50": 3706.560607379389,
+                "close": 3733.699951171875
               },
-              "lastTime": "2026-12-17T15:15:00.000Z",
-              "previousTime": "2026-12-17T15:00:00.000Z"
+              "lastTime": "2026-12-17T19:45:00.000Z",
+              "previousTime": "2026-12-17T19:30:00.000Z"
             }
           }
         ]
@@ -681,73 +685,13 @@
           "M15",
           "M5"
         ],
-        "alignment": "INSUFFICIENT_DATA",
+        "alignment": "UP_ALIGNED",
         "rows": [
           {
             "tf": "M30",
             "state": {
               "state": "READY",
-              "trend": "DOWN",
-              "momentum": "NONE",
-              "extreme": "EXTREME_LOW",
-              "csak": "NONE",
-              "reentry": "NONE",
-              "emaGap": "EMA50_INSIDE_BB",
-              "squeeze": "NORMAL",
-              "zone": "LOW_TO_MID",
-              "values": {
-                "bb": {
-                  "mid": 3697.1949829101563,
-                  "upper": 3709.3811639651863,
-                  "lower": 3685.0088018551264,
-                  "widthPct": 0.659212246655058
-                },
-                "ma5High": 3698.866634114583,
-                "ma10High": 3702.659969815341,
-                "ma5Low": 3683.506640625,
-                "ma10Low": 3688.143621271307,
-                "ema50": 3691.087610878483,
-                "close": 3689.39990234375
-              },
-              "lastTime": "2026-12-17T15:00:00.000Z",
-              "previousTime": "2026-12-17T14:30:00.000Z"
-            }
-          },
-          {
-            "tf": "M15",
-            "state": {
-              "state": "READY",
-              "trend": "DOWN",
-              "momentum": "NONE",
-              "extreme": "NONE",
-              "csak": "NONE",
-              "reentry": "REENTRY_DOWN_ZONE",
-              "emaGap": "EMA50_INSIDE_BB",
-              "squeeze": "NORMAL",
-              "zone": "LOW_TO_MID",
-              "values": {
-                "bb": {
-                  "mid": 3696.4399658203124,
-                  "upper": 3709.795509189465,
-                  "lower": 3683.0844224511598,
-                  "widthPct": 0.7226165441693552
-                },
-                "ma5High": 3694.6399739583335,
-                "ma10High": 3696.7854359019884,
-                "ma5Low": 3683.5400390625,
-                "ma10Low": 3685.4472833806817,
-                "ema50": 3693.8869328182664,
-                "close": 3689.39990234375
-              },
-              "lastTime": "2026-12-17T15:15:00.000Z",
-              "previousTime": "2026-12-17T15:00:00.000Z"
-            }
-          },
-          {
-            "tf": "M5",
-            "state": {
-              "state": "READY",
-              "trend": "MIXED",
+              "trend": "UP",
               "momentum": "NONE",
               "extreme": "NONE",
               "csak": "NONE",
@@ -757,20 +701,80 @@
               "zone": "MID_TO_TOP",
               "values": {
                 "bb": {
-                  "mid": 3689.1249755859376,
-                  "upper": 3696.2917916814804,
-                  "lower": 3681.958159490395,
-                  "widthPct": 0.3885374522669537
+                  "mid": 3705.359973144531,
+                  "upper": 3737.184676348116,
+                  "lower": 3673.535269940946,
+                  "widthPct": 1.717765800583048
                 },
-                "ma5High": 3692.4400227864585,
-                "ma10High": 3692.1927379261365,
-                "ma5Low": 3686.2466796875,
-                "ma10Low": 3685.6163751775566,
-                "ema50": 3694.337258408496,
-                "close": 3690
+                "ma5High": 3733.7332845052083,
+                "ma10High": 3725.5636141690343,
+                "ma5Low": 3723.5933430989585,
+                "ma10Low": 3714.3072798295457,
+                "ema50": 3699.2291989083133,
+                "close": 3733.699951171875
               },
-              "lastTime": "2026-12-17T15:30:00.000Z",
-              "previousTime": "2026-12-17T15:25:00.000Z"
+              "lastTime": "2026-12-17T19:30:00.000Z",
+              "previousTime": "2026-12-17T19:00:00.000Z"
+            }
+          },
+          {
+            "tf": "M15",
+            "state": {
+              "state": "READY",
+              "trend": "UP",
+              "momentum": "NONE",
+              "extreme": "NONE",
+              "csak": "CSAK_UP",
+              "reentry": "NONE",
+              "emaGap": "EMA50_INSIDE_BB",
+              "squeeze": "NORMAL",
+              "zone": "MID_TO_TOP",
+              "values": {
+                "bb": {
+                  "mid": 3713.0349731445312,
+                  "upper": 3747.7573967254134,
+                  "lower": 3678.312549563649,
+                  "widthPct": 1.870298762711423
+                },
+                "ma5High": 3732.88662109375,
+                "ma10High": 3732.8308904474434,
+                "ma5Low": 3726.386653645833,
+                "ma10Low": 3725.6109153053976,
+                "ema50": 3706.560607379389,
+                "close": 3733.699951171875
+              },
+              "lastTime": "2026-12-17T19:45:00.000Z",
+              "previousTime": "2026-12-17T19:30:00.000Z"
+            }
+          },
+          {
+            "tf": "M5",
+            "state": {
+              "state": "READY",
+              "trend": "UP",
+              "momentum": "NONE",
+              "extreme": "NONE",
+              "csak": "CSAK_UP",
+              "reentry": "NONE",
+              "emaGap": "EMA50_BELOW_BB",
+              "squeeze": "NORMAL",
+              "zone": "MID_TO_TOP",
+              "values": {
+                "bb": {
+                  "mid": 3729.084997558594,
+                  "upper": 3735.8865446677673,
+                  "lower": 3722.2834504494203,
+                  "widthPct": 0.36478369968108537
+                },
+                "ma5High": 3732.93330078125,
+                "ma10High": 3732.2199840198864,
+                "ma5Low": 3729.57333984375,
+                "ma10Low": 3728.6890980113635,
+                "ema50": 3719.7760952920576,
+                "close": 3733.699951171875
+              },
+              "lastTime": "2026-12-17T19:55:00.000Z",
+              "previousTime": "2026-12-17T19:50:00.000Z"
             }
           }
         ]
@@ -787,60 +791,60 @@
             "tf": "M15",
             "state": {
               "state": "READY",
-              "trend": "DOWN",
+              "trend": "UP",
               "momentum": "NONE",
               "extreme": "NONE",
-              "csak": "NONE",
-              "reentry": "REENTRY_DOWN_ZONE",
-              "emaGap": "EMA50_INSIDE_BB",
-              "squeeze": "NORMAL",
-              "zone": "LOW_TO_MID",
-              "values": {
-                "bb": {
-                  "mid": 3696.4399658203124,
-                  "upper": 3709.795509189465,
-                  "lower": 3683.0844224511598,
-                  "widthPct": 0.7226165441693552
-                },
-                "ma5High": 3694.6399739583335,
-                "ma10High": 3696.7854359019884,
-                "ma5Low": 3683.5400390625,
-                "ma10Low": 3685.4472833806817,
-                "ema50": 3693.8869328182664,
-                "close": 3689.39990234375
-              },
-              "lastTime": "2026-12-17T15:15:00.000Z",
-              "previousTime": "2026-12-17T15:00:00.000Z"
-            }
-          },
-          {
-            "tf": "M5",
-            "state": {
-              "state": "READY",
-              "trend": "MIXED",
-              "momentum": "NONE",
-              "extreme": "NONE",
-              "csak": "NONE",
+              "csak": "CSAK_UP",
               "reentry": "NONE",
               "emaGap": "EMA50_INSIDE_BB",
               "squeeze": "NORMAL",
               "zone": "MID_TO_TOP",
               "values": {
                 "bb": {
-                  "mid": 3689.1249755859376,
-                  "upper": 3696.2917916814804,
-                  "lower": 3681.958159490395,
-                  "widthPct": 0.3885374522669537
+                  "mid": 3713.0349731445312,
+                  "upper": 3747.7573967254134,
+                  "lower": 3678.312549563649,
+                  "widthPct": 1.870298762711423
                 },
-                "ma5High": 3692.4400227864585,
-                "ma10High": 3692.1927379261365,
-                "ma5Low": 3686.2466796875,
-                "ma10Low": 3685.6163751775566,
-                "ema50": 3694.337258408496,
-                "close": 3690
+                "ma5High": 3732.88662109375,
+                "ma10High": 3732.8308904474434,
+                "ma5Low": 3726.386653645833,
+                "ma10Low": 3725.6109153053976,
+                "ema50": 3706.560607379389,
+                "close": 3733.699951171875
               },
-              "lastTime": "2026-12-17T15:30:00.000Z",
-              "previousTime": "2026-12-17T15:25:00.000Z"
+              "lastTime": "2026-12-17T19:45:00.000Z",
+              "previousTime": "2026-12-17T19:30:00.000Z"
+            }
+          },
+          {
+            "tf": "M5",
+            "state": {
+              "state": "READY",
+              "trend": "UP",
+              "momentum": "NONE",
+              "extreme": "NONE",
+              "csak": "CSAK_UP",
+              "reentry": "NONE",
+              "emaGap": "EMA50_BELOW_BB",
+              "squeeze": "NORMAL",
+              "zone": "MID_TO_TOP",
+              "values": {
+                "bb": {
+                  "mid": 3729.084997558594,
+                  "upper": 3735.8865446677673,
+                  "lower": 3722.2834504494203,
+                  "widthPct": 0.36478369968108537
+                },
+                "ma5High": 3732.93330078125,
+                "ma10High": 3732.2199840198864,
+                "ma5Low": 3729.57333984375,
+                "ma10Low": 3728.6890980113635,
+                "ema50": 3719.7760952920576,
+                "close": 3733.699951171875
+              },
+              "lastTime": "2026-12-17T19:55:00.000Z",
+              "previousTime": "2026-12-17T19:50:00.000Z"
             }
           },
           {
