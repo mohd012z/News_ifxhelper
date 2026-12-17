@@ -1710,9 +1710,9 @@
           "key": "W1",
           "minutes": 10080,
           "dueAt": "2026-12-17T08:00:27.391Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T13:49:54.276Z",
+          "price": 3700.1,
+          "realizedPct": -2.485
         },
         {
           "key": "MN1",
@@ -1726,7 +1726,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": 0.026,
-        "maePct": -1.724
+        "maePct": -2.485
       }
     },
     {
@@ -1801,9 +1801,9 @@
           "key": "W1",
           "minutes": 10080,
           "dueAt": "2026-12-17T08:00:27.391Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T13:49:54.276Z",
+          "price": 3700.1,
+          "realizedPct": -2.485
         },
         {
           "key": "MN1",
@@ -1817,7 +1817,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": 0.026,
-        "maePct": -1.724
+        "maePct": -2.485
       }
     },
     {
@@ -1892,9 +1892,9 @@
           "key": "W1",
           "minutes": 10080,
           "dueAt": "2026-12-17T08:00:27.391Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T13:49:54.276Z",
+          "price": 3700.1,
+          "realizedPct": -2.485
         },
         {
           "key": "MN1",
@@ -1908,7 +1908,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": 0.026,
-        "maePct": -1.724
+        "maePct": -2.485
       }
     },
     {
@@ -1983,9 +1983,9 @@
           "key": "W1",
           "minutes": 10080,
           "dueAt": "2026-12-17T08:00:27.391Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T13:49:54.276Z",
+          "price": 45466.98,
+          "realizedPct": -6.073
         },
         {
           "key": "MN1",
@@ -1999,7 +1999,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": -0.133,
-        "maePct": -5.64
+        "maePct": -6.073
       }
     },
     {
@@ -2074,9 +2074,9 @@
           "key": "W1",
           "minutes": 10080,
           "dueAt": "2026-12-17T08:00:27.391Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T13:49:54.276Z",
+          "price": 45466.98,
+          "realizedPct": -6.073
         },
         {
           "key": "MN1",
@@ -2090,7 +2090,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": -0.133,
-        "maePct": -5.64
+        "maePct": -6.073
       }
     },
     {
@@ -2165,9 +2165,9 @@
           "key": "W1",
           "minutes": 10080,
           "dueAt": "2026-12-17T08:00:27.391Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T13:49:54.276Z",
+          "price": 45466.98,
+          "realizedPct": -6.073
         },
         {
           "key": "MN1",
@@ -2181,7 +2181,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": -0.133,
-        "maePct": -5.64
+        "maePct": -6.073
       }
     },
     {
@@ -2256,9 +2256,9 @@
           "key": "W1",
           "minutes": 10080,
           "dueAt": "2026-12-17T08:00:27.391Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T13:49:54.276Z",
+          "price": 1.0714,
+          "realizedPct": -1.417
         },
         {
           "key": "MN1",
@@ -2272,7 +2272,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": -0.083,
-        "maePct": -0.718
+        "maePct": -1.417
       }
     },
     {
@@ -2347,9 +2347,9 @@
           "key": "W1",
           "minutes": 10080,
           "dueAt": "2026-12-17T08:00:27.391Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T13:49:54.276Z",
+          "price": 1.0714,
+          "realizedPct": -1.417
         },
         {
           "key": "MN1",
@@ -2363,7 +2363,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": -0.083,
-        "maePct": -0.718
+        "maePct": -1.417
       }
     },
     {
@@ -2438,9 +2438,9 @@
           "key": "W1",
           "minutes": 10080,
           "dueAt": "2026-12-17T08:00:27.391Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T13:49:54.276Z",
+          "price": 1.0714,
+          "realizedPct": -1.417
         },
         {
           "key": "MN1",
@@ -2454,7 +2454,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": -0.083,
-        "maePct": -0.718
+        "maePct": -1.417
       }
     },
     {
@@ -5524,9 +5524,9 @@
           "key": "D1",
           "minutes": 1440,
           "dueAt": "2026-12-17T07:42:27.245Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T13:49:54.276Z",
+          "price": 3700.1,
+          "realizedPct": -0.113
         },
         {
           "key": "W1",
@@ -5547,7 +5547,7 @@
       ],
       "reaction": {
         "state": "OBSERVING",
-        "mfePct": -0.208,
+        "mfePct": -0.113,
         "maePct": -0.734
       }
     },
@@ -5615,9 +5615,9 @@
           "key": "D1",
           "minutes": 1440,
           "dueAt": "2026-12-17T07:42:27.246Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T13:49:54.276Z",
+          "price": 45466.98,
+          "realizedPct": 2.556
         },
         {
           "key": "W1",
@@ -5638,7 +5638,7 @@
       ],
       "reaction": {
         "state": "OBSERVING",
-        "mfePct": 0.351,
+        "mfePct": 2.556,
         "maePct": -1.078
       }
     },
@@ -5706,9 +5706,9 @@
           "key": "D1",
           "minutes": 1440,
           "dueAt": "2026-12-17T07:42:27.246Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T13:49:54.276Z",
+          "price": 1.0714,
+          "realizedPct": -0.27
         },
         {
           "key": "W1",
@@ -5797,9 +5797,9 @@
           "key": "D1",
           "minutes": 1440,
           "dueAt": "2026-12-17T11:44:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T13:49:54.276Z",
+          "price": 3700.1,
+          "realizedPct": 0.625
         },
         {
           "key": "W1",
@@ -5820,7 +5820,7 @@
       ],
       "reaction": {
         "state": "OBSERVING",
-        "mfePct": -1.08,
+        "mfePct": 0.625,
         "maePct": -1.08
       }
     },
@@ -5888,9 +5888,9 @@
           "key": "D1",
           "minutes": 1440,
           "dueAt": "2026-12-17T11:44:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T13:49:54.276Z",
+          "price": 3700.1,
+          "realizedPct": 0.625
         },
         {
           "key": "W1",
@@ -5911,7 +5911,7 @@
       ],
       "reaction": {
         "state": "OBSERVING",
-        "mfePct": -1.08,
+        "mfePct": 0.625,
         "maePct": -1.08
       }
     },
@@ -5979,9 +5979,9 @@
           "key": "D1",
           "minutes": 1440,
           "dueAt": "2026-12-17T11:44:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T13:49:54.276Z",
+          "price": 45466.98,
+          "realizedPct": 3.674
         },
         {
           "key": "W1",
@@ -6002,7 +6002,7 @@
       ],
       "reaction": {
         "state": "OBSERVING",
-        "mfePct": -2.829,
+        "mfePct": 3.674,
         "maePct": -2.829
       }
     },
@@ -6070,9 +6070,9 @@
           "key": "D1",
           "minutes": 1440,
           "dueAt": "2026-12-17T11:44:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T13:49:54.276Z",
+          "price": 45466.98,
+          "realizedPct": 3.674
         },
         {
           "key": "W1",
@@ -6093,7 +6093,7 @@
       ],
       "reaction": {
         "state": "OBSERVING",
-        "mfePct": -2.829,
+        "mfePct": 3.674,
         "maePct": -2.829
       }
     },
@@ -6161,9 +6161,9 @@
           "key": "D1",
           "minutes": 1440,
           "dueAt": "2026-12-17T11:44:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T13:49:54.276Z",
+          "price": 1.0714,
+          "realizedPct": 0.065
         },
         {
           "key": "W1",
@@ -6184,7 +6184,7 @@
       ],
       "reaction": {
         "state": "OBSERVING",
-        "mfePct": -0.355,
+        "mfePct": 0.065,
         "maePct": -0.355
       }
     },
@@ -6252,9 +6252,9 @@
           "key": "D1",
           "minutes": 1440,
           "dueAt": "2026-12-17T11:44:15.941Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-17T13:49:54.276Z",
+          "price": 1.0714,
+          "realizedPct": 0.065
         },
         {
           "key": "W1",
@@ -6275,7 +6275,7 @@
       ],
       "reaction": {
         "state": "OBSERVING",
-        "mfePct": -0.355,
+        "mfePct": 0.065,
         "maePct": -0.355
       }
     },
@@ -7097,6 +7097,522 @@
         "mfePct": 0.075,
         "maePct": 0.047
       }
+    },
+    {
+      "key": "news:gold:Euro yields hold steady ahead of expected ECB, BoE rate hikes",
+      "tabId": "gold",
+      "kind": "news",
+      "title": "Euro yields hold steady ahead of expected ECB, BoE rate hikes",
+      "url": "https://www.investing.com/news/forex-news/euro-yields-hold-steady-ahead-of-expected-ecb-boe-rate-hikes-5091906",
+      "impactScore": -0.36,
+      "priceSource": "yahoo:GC=F",
+      "priceSymbol": "GC=F",
+      "priceAtDetect": 3700.1,
+      "createdAt": "2026-12-17T13:49:54.277Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-17T13:50:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-17T13:54:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-17T14:04:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-17T14:19:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-17T14:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-17T17:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-18T13:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-24T13:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-16T13:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ]
+    },
+    {
+      "key": "news:gold:European Central Bank follows Fed with rate hike after surprise UK hold",
+      "tabId": "gold",
+      "kind": "news",
+      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "impactScore": -0.23,
+      "priceSource": "yahoo:GC=F",
+      "priceSymbol": "GC=F",
+      "priceAtDetect": 3700.1,
+      "createdAt": "2026-12-17T13:49:54.277Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-17T13:50:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-17T13:54:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-17T14:04:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-17T14:19:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-17T14:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-17T17:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-18T13:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-24T13:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-16T13:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ]
+    },
+    {
+      "key": "news:crypto:Euro yields hold steady ahead of expected ECB, BoE rate hikes",
+      "tabId": "crypto",
+      "kind": "news",
+      "title": "Euro yields hold steady ahead of expected ECB, BoE rate hikes",
+      "url": "https://www.investing.com/news/forex-news/euro-yields-hold-steady-ahead-of-expected-ecb-boe-rate-hikes-5091906",
+      "impactScore": -0.41,
+      "priceSource": "coinbase:BTC-USD",
+      "priceSymbol": "BTC-USD",
+      "priceAtDetect": 45466.98,
+      "createdAt": "2026-12-17T13:49:54.277Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-17T13:50:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-17T13:54:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-17T14:04:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-17T14:19:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-17T14:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-17T17:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-18T13:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-24T13:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-16T13:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ]
+    },
+    {
+      "key": "news:crypto:European Central Bank follows Fed with rate hike after surprise UK hold",
+      "tabId": "crypto",
+      "kind": "news",
+      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "impactScore": -0.23,
+      "priceSource": "coinbase:BTC-USD",
+      "priceSymbol": "BTC-USD",
+      "priceAtDetect": 45466.98,
+      "createdAt": "2026-12-17T13:49:54.277Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-17T13:50:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-17T13:54:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-17T14:04:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-17T14:19:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-17T14:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-17T17:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-18T13:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-24T13:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-16T13:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ]
+    },
+    {
+      "key": "news:forex:Euro yields hold steady ahead of expected ECB, BoE rate hikes",
+      "tabId": "forex",
+      "kind": "news",
+      "title": "Euro yields hold steady ahead of expected ECB, BoE rate hikes",
+      "url": "https://www.investing.com/news/forex-news/euro-yields-hold-steady-ahead-of-expected-ecb-boe-rate-hikes-5091906",
+      "impactScore": -0.23,
+      "priceSource": "yahoo:EURUSD=X",
+      "priceSymbol": "EURUSD=X",
+      "priceAtDetect": 1.0714,
+      "createdAt": "2026-12-17T13:49:54.277Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-17T13:50:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-17T13:54:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-17T14:04:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-17T14:19:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-17T14:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-17T17:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-18T13:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-24T13:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-16T13:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ]
+    },
+    {
+      "key": "news:forex:European Central Bank follows Fed with rate hike after surprise UK hold",
+      "tabId": "forex",
+      "kind": "news",
+      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "impactScore": -0.23,
+      "priceSource": "yahoo:EURUSD=X",
+      "priceSymbol": "EURUSD=X",
+      "priceAtDetect": 1.0714,
+      "createdAt": "2026-12-17T13:49:54.277Z",
+      "checkpoints": [
+        {
+          "key": "M1",
+          "minutes": 1,
+          "dueAt": "2026-12-17T13:50:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M5",
+          "minutes": 5,
+          "dueAt": "2026-12-17T13:54:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M15",
+          "minutes": 15,
+          "dueAt": "2026-12-17T14:04:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "M30",
+          "minutes": 30,
+          "dueAt": "2026-12-17T14:19:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H1",
+          "minutes": 60,
+          "dueAt": "2026-12-17T14:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "H4",
+          "minutes": 240,
+          "dueAt": "2026-12-17T17:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "D1",
+          "minutes": 1440,
+          "dueAt": "2026-12-18T13:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "W1",
+          "minutes": 10080,
+          "dueAt": "2026-12-24T13:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        },
+        {
+          "key": "MN1",
+          "minutes": 43200,
+          "dueAt": "2027-01-16T13:49:54.277Z",
+          "capturedAt": null,
+          "price": null,
+          "realizedPct": null
+        }
+      ]
     }
   ],
   "results": [
