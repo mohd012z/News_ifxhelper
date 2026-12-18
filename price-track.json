@@ -7660,33 +7660,33 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-18T07:28:33.363Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T08:07:41.780Z",
+          "price": 3689,
+          "realizedPct": 0.033
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-18T07:32:33.363Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T08:07:41.780Z",
+          "price": 3689,
+          "realizedPct": 0.033
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-18T07:42:33.363Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T08:07:41.780Z",
+          "price": 3689,
+          "realizedPct": 0.033
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-18T07:57:33.363Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T08:07:41.780Z",
+          "price": 3689,
+          "realizedPct": 0.033
         },
         {
           "key": "H1",
@@ -7728,7 +7728,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": 0.033,
+        "maePct": 0.033
+      }
     },
     {
       "key": "news:crypto:Gold heads for second weekly loss as Fed rate hike bets weigh on bullion",
@@ -7746,33 +7751,33 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-18T07:28:33.363Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T08:07:41.780Z",
+          "price": 44795.97,
+          "realizedPct": -0.006
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-18T07:32:33.363Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T08:07:41.780Z",
+          "price": 44795.97,
+          "realizedPct": -0.006
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-18T07:42:33.363Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T08:07:41.780Z",
+          "price": 44795.97,
+          "realizedPct": -0.006
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-18T07:57:33.363Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T08:07:41.780Z",
+          "price": 44795.97,
+          "realizedPct": -0.006
         },
         {
           "key": "H1",
@@ -7814,7 +7819,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.006,
+        "maePct": -0.006
+      }
     },
     {
       "key": "news:forex:Gold heads for second weekly loss as Fed rate hike bets weigh on bullion",
@@ -7832,33 +7842,33 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-18T07:28:33.363Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T08:07:41.780Z",
+          "price": 1.0719,
+          "realizedPct": -0.065
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-18T07:32:33.363Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T08:07:41.780Z",
+          "price": 1.0719,
+          "realizedPct": -0.065
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-18T07:42:33.363Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T08:07:41.780Z",
+          "price": 1.0719,
+          "realizedPct": -0.065
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-18T07:57:33.363Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T08:07:41.780Z",
+          "price": 1.0719,
+          "realizedPct": -0.065
         },
         {
           "key": "H1",
@@ -7900,7 +7910,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.065,
+        "maePct": -0.065
+      }
     }
   ],
   "results": [
