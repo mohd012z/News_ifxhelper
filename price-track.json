@@ -7933,33 +7933,33 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-18T14:20:49.131Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T14:59:08.019Z",
+          "price": 3652.5,
+          "realizedPct": -0.036
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-18T14:24:49.131Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T14:59:08.019Z",
+          "price": 3652.5,
+          "realizedPct": -0.036
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-18T14:34:49.131Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T14:59:08.019Z",
+          "price": 3652.5,
+          "realizedPct": -0.036
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-18T14:49:49.131Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T14:59:08.019Z",
+          "price": 3652.5,
+          "realizedPct": -0.036
         },
         {
           "key": "H1",
@@ -8001,7 +8001,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.036,
+        "maePct": -0.036
+      }
     },
     {
       "key": "news:gold:The S&P 500 just jumped 4.4% in two days. Merrill Lynch&#x2019;s former head of technical analysis sees a 12% drop ahead.",
@@ -8019,33 +8024,33 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-18T14:20:49.132Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T14:59:08.019Z",
+          "price": 3652.5,
+          "realizedPct": -0.036
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-18T14:24:49.132Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T14:59:08.019Z",
+          "price": 3652.5,
+          "realizedPct": -0.036
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-18T14:34:49.132Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T14:59:08.019Z",
+          "price": 3652.5,
+          "realizedPct": -0.036
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-18T14:49:49.132Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T14:59:08.020Z",
+          "price": 3652.5,
+          "realizedPct": -0.036
         },
         {
           "key": "H1",
@@ -8087,7 +8092,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.036,
+        "maePct": -0.036
+      }
     },
     {
       "key": "news:crypto:Gold heads for second straight weekly loss amid Fed rate hike bets, stable dollar",
@@ -8105,33 +8115,33 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-18T14:20:49.132Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T14:59:08.020Z",
+          "price": 44633.09,
+          "realizedPct": 1.143
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-18T14:24:49.132Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T14:59:08.020Z",
+          "price": 44633.09,
+          "realizedPct": 1.143
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-18T14:34:49.132Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T14:59:08.020Z",
+          "price": 44633.09,
+          "realizedPct": 1.143
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-18T14:49:49.132Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T14:59:08.020Z",
+          "price": 44633.09,
+          "realizedPct": 1.143
         },
         {
           "key": "H1",
@@ -8173,7 +8183,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": 1.143,
+        "maePct": 1.143
+      }
     },
     {
       "key": "news:crypto:The S&P 500 just jumped 4.4% in two days. Merrill Lynch&#x2019;s former head of technical analysis sees a 12% drop ahead.",
@@ -8191,33 +8206,33 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-18T14:20:49.132Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T14:59:08.020Z",
+          "price": 44633.09,
+          "realizedPct": 1.143
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-18T14:24:49.132Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T14:59:08.020Z",
+          "price": 44633.09,
+          "realizedPct": 1.143
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-18T14:34:49.132Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T14:59:08.020Z",
+          "price": 44633.09,
+          "realizedPct": 1.143
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-18T14:49:49.132Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T14:59:08.020Z",
+          "price": 44633.09,
+          "realizedPct": 1.143
         },
         {
           "key": "H1",
@@ -8259,7 +8274,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": 1.143,
+        "maePct": 1.143
+      }
     },
     {
       "key": "news:forex:Gold heads for second straight weekly loss amid Fed rate hike bets, stable dollar",
@@ -8277,33 +8297,33 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-18T14:20:49.132Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T14:59:08.020Z",
+          "price": 1.0679,
+          "realizedPct": -0.131
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-18T14:24:49.132Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T14:59:08.020Z",
+          "price": 1.0679,
+          "realizedPct": -0.131
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-18T14:34:49.132Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T14:59:08.020Z",
+          "price": 1.0679,
+          "realizedPct": -0.131
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-18T14:49:49.132Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T14:59:08.020Z",
+          "price": 1.0679,
+          "realizedPct": -0.131
         },
         {
           "key": "H1",
@@ -8345,7 +8365,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.131,
+        "maePct": -0.131
+      }
     },
     {
       "key": "news:forex:The S&P 500 just jumped 4.4% in two days. Merrill Lynch&#x2019;s former head of technical analysis sees a 12% drop ahead.",
@@ -8363,33 +8388,33 @@
           "key": "M1",
           "minutes": 1,
           "dueAt": "2026-12-18T14:20:49.132Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T14:59:08.020Z",
+          "price": 1.0679,
+          "realizedPct": -0.131
         },
         {
           "key": "M5",
           "minutes": 5,
           "dueAt": "2026-12-18T14:24:49.132Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T14:59:08.020Z",
+          "price": 1.0679,
+          "realizedPct": -0.131
         },
         {
           "key": "M15",
           "minutes": 15,
           "dueAt": "2026-12-18T14:34:49.132Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T14:59:08.020Z",
+          "price": 1.0679,
+          "realizedPct": -0.131
         },
         {
           "key": "M30",
           "minutes": 30,
           "dueAt": "2026-12-18T14:49:49.132Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-18T14:59:08.020Z",
+          "price": 1.0679,
+          "realizedPct": -0.131
         },
         {
           "key": "H1",
@@ -8431,7 +8456,12 @@
           "price": null,
           "realizedPct": null
         }
-      ]
+      ],
+      "reaction": {
+        "state": "OBSERVING",
+        "mfePct": -0.131,
+        "maePct": -0.131
+      }
     }
   ],
   "results": [
