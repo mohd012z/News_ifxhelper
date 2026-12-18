@@ -1,15 +1,15 @@
 {
   "overall": {
-    "samples": 113,
-    "correct": 39,
-    "accuracyPct": 34.5
+    "samples": 117,
+    "correct": 40,
+    "accuracyPct": 34.2
   },
   "lineage": {
-    "liveGenerationId": "bbma-cab081bd31b703244e4c",
+    "liveGenerationId": "bbma-2984a735aa8ce4459a2b",
     "history": {
       "status": "MIXED",
       "generationId": null,
-      "generations": 30,
+      "generations": 31,
       "missing": 0
     },
     "status": "LIVE_LINKED"
@@ -21,31 +21,31 @@
       "accuracyPct": 0
     },
     "M5": {
-      "samples": 28,
+      "samples": 29,
       "correct": 7,
-      "accuracyPct": 25
+      "accuracyPct": 24.1
     },
     "M15": {
-      "samples": 28,
-      "correct": 12,
-      "accuracyPct": 42.9
+      "samples": 29,
+      "correct": 13,
+      "accuracyPct": 44.8
     },
     "M30": {
-      "samples": 28,
+      "samples": 29,
       "correct": 8,
-      "accuracyPct": 28.6
+      "accuracyPct": 27.6
     },
     "H1": {
-      "samples": 28,
+      "samples": 29,
       "correct": 12,
-      "accuracyPct": 42.9
+      "accuracyPct": 41.4
     }
   },
   "byMarketMode": {
     "NORMAL": {
-      "samples": 109,
-      "correct": 35,
-      "accuracyPct": 32.1
+      "samples": 113,
+      "correct": 36,
+      "accuracyPct": 31.9
     },
     "PRE_NEWS": {
       "samples": 4,
@@ -60,18 +60,18 @@
       "accuracyPct": 30.8
     },
     "MID_BB": {
-      "samples": 30,
+      "samples": 31,
       "correct": 9,
-      "accuracyPct": 30
+      "accuracyPct": 29
     },
     "INSIDE_BB": {
-      "samples": 52,
+      "samples": 53,
       "correct": 18,
-      "accuracyPct": 34.6
+      "accuracyPct": 34
     },
     "ABOVE_TOP_BB": {
-      "samples": 5,
-      "correct": 5,
+      "samples": 6,
+      "correct": 6,
       "accuracyPct": 100
     },
     "LOW_BB": {
@@ -85,16 +85,16 @@
       "accuracyPct": 0
     },
     "TOP_BB": {
-      "samples": 2,
+      "samples": 3,
       "correct": 1,
-      "accuracyPct": 50
+      "accuracyPct": 33.3
     }
   },
   "bySqueeze": {
     "NORMAL": {
-      "samples": 66,
+      "samples": 69,
       "correct": 26,
-      "accuracyPct": 39.4
+      "accuracyPct": 37.7
     },
     "SQUEEZE": {
       "samples": 31,
@@ -102,9 +102,9 @@
       "accuracyPct": 16.1
     },
     "TIGHT": {
-      "samples": 7,
-      "correct": 4,
-      "accuracyPct": 57.1
+      "samples": 8,
+      "correct": 5,
+      "accuracyPct": 62.5
     },
     "UNKNOWN": {
       "samples": 9,
@@ -119,14 +119,14 @@
       "accuracyPct": 54.2
     },
     "MIXED": {
-      "samples": 21,
+      "samples": 22,
       "correct": 1,
-      "accuracyPct": 4.8
+      "accuracyPct": 4.5
     },
     "UP": {
-      "samples": 23,
+      "samples": 25,
       "correct": 8,
-      "accuracyPct": 34.8
+      "accuracyPct": 32
     },
     "REENTRY_UP_ZONE": {
       "samples": 7,
@@ -149,8 +149,8 @@
       "accuracyPct": 50
     },
     "MOMENTUM_UP": {
-      "samples": 5,
-      "correct": 5,
+      "samples": 6,
+      "correct": 6,
       "accuracyPct": 100
     },
     "MOMENTUM_DOWN": {
@@ -161,9 +161,9 @@
   },
   "calibration": {
     "100-99": {
-      "samples": 89,
-      "correct": 31,
-      "accuracyPct": 34.8
+      "samples": 93,
+      "correct": 32,
+      "accuracyPct": 34.4
     },
     "50-59": {
       "samples": 13,
@@ -176,10 +176,10 @@
       "accuracyPct": 72.7
     }
   },
-  "generatedAt": "2026-12-17T07:51:49.717Z",
-  "pending": 42,
-  "settled": 113,
+  "generatedAt": "2026-12-18T07:26:56.762Z",
+  "pending": 43,
+  "settled": 117,
   "schemaVersion": 3,
-  "generationId": "bbma-cab081bd31b703244e4c",
-  "sourceGeneratedAt": "2026-12-17T02:50:01.708Z"
+  "generationId": "bbma-2984a735aa8ce4459a2b",
+  "sourceGeneratedAt": "2026-12-18T02:43:41.090Z"
 }
