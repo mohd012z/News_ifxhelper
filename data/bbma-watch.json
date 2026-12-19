@@ -1,11 +1,11 @@
 {
   "schemaVersion": 3,
   "generationId": "bbma-1f12bfbba8b2e264df03",
-  "generatedAt": "2026-12-18T23:20:33.890Z",
-  "sourceGeneratedAt": "2026-12-18T23:20:33.890Z",
+  "generatedAt": "2026-12-19T02:24:58.679Z",
+  "sourceGeneratedAt": "2026-12-19T02:24:58.679Z",
   "symbol": "GC=F",
   "provider": "YAHOO_CHART",
-  "httpMs": 261,
+  "httpMs": 289,
   "source": {
     "candles": 6521,
     "valid": 6521,
@@ -23,7 +23,7 @@
       "previous": "55.7",
       "time": "2026-12-18T15:00:00.000Z"
     },
-    "minutes": -500.6
+    "minutes": -685
   },
   "analysis": {
     "M1": {
@@ -359,7 +359,7 @@
     }
   },
   "dashboard": {
-    "generatedAt": "2026-12-18T23:20:33.889Z",
+    "generatedAt": "2026-12-19T02:24:58.679Z",
     "overall": "MIXED",
     "up": 2,
     "down": 1,
