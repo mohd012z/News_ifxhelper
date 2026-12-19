@@ -3803,9 +3803,9 @@
           "key": "W1",
           "minutes": 10080,
           "dueAt": "2026-12-19T08:45:51.549Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-19T13:15:22.316Z",
+          "price": 47269.02,
+          "realizedPct": -0.429
         },
         {
           "key": "MN1",
@@ -3819,7 +3819,7 @@
       "reaction": {
         "state": "OBSERVING",
         "mfePct": 1.228,
-        "maePct": 0.259
+        "maePct": -0.429
       }
     },
     {
