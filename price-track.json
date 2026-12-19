@@ -8511,9 +8511,9 @@
           "key": "H1",
           "minutes": 60,
           "dueAt": "2026-12-18T23:48:49.205Z",
-          "capturedAt": null,
-          "price": null,
-          "realizedPct": null
+          "capturedAt": "2026-12-19T01:46:19.463Z",
+          "price": 47077.49,
+          "realizedPct": 2.612
         },
         {
           "key": "H4",
@@ -8550,7 +8550,7 @@
       ],
       "reaction": {
         "state": "OBSERVING",
-        "mfePct": -0.203,
+        "mfePct": 2.612,
         "maePct": -0.203
       }
     }
