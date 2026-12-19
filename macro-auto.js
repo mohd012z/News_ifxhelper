@@ -4,7 +4,7 @@
  * Regenerate: node build-macro.js (run on the same cron as build-atr.js / build-news.js).
  */
 window.MACRO_AUTO = {
-  "generatedAt": "2026-12-18 23:36:54Z",
+  "generatedAt": "2026-12-19 02:38:36Z",
   "dxy": {
     "label": "DXY",
     "value": "106.44",
